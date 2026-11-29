@@ -1,15 +1,15 @@
 {
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T16:53:28+00:00",
+ "generatedAt": "2026-11-29T23:58:46+00:00",
  "stats": {
   "total": 60,
   "sources": 16,
-  "sourcesOk": 12,
+  "sourcesOk": 14,
   "categories": {
-   "china": 15,
+   "china": 16,
    "world": 15,
-   "tech": 17,
-   "game": 13
+   "tech": 15,
+   "game": 14
   },
   "windowHours": 48
  },
@@ -17,49 +17,1343 @@
   {
    "id": "t1",
    "rank": 1,
-   "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
-   "url": "https://www.ithome.com/1/034/240.htm",
-   "summary": "IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风，这种局面十分罕见。 据报道，有观点认为，三星电机与该巨头在价格谈判中掌握主动权，属公司成立以来首次。三…",
-   "category": "tech",
+   "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
+   "summary": "中新网11月30日电 据英国广播公司(BBC)报道，当地时间11月29日晚，西班牙人民党在社交媒体上宣布将赢得本次议会选举，该党领导人费霍有望成为下一任首相。",
+   "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-11-29T14:27:27.000Z",
-   "heat": 62,
+   "publishedAt": "2026-11-29T22:43:53.000Z",
+   "heat": 74,
    "factors": {
-    "recency": 83,
-    "authority": 75,
-    "coverage": 0,
+    "recency": 86,
+    "authority": 80,
+    "coverage": 57,
     "signal": 62
    },
    "sources": [
     {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/240.htm"
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15387588.html"
     }
    ],
    "keywords": [
-    "mlcc",
-    "曝三",
-    "三星",
-    "星电",
-    "电机",
-    "机首",
-    "首次",
-    "次拒"
+    "西班",
+    "班牙",
+    "牙人",
+    "人民",
+    "民党",
+    "党宣",
+    "宣布",
+    "布赢"
    ]
   },
   {
    "id": "t2",
    "rank": 2,
+   "title": "也门胡塞武装称对停火倡议作出“积极回应”",
+   "url": "https://www.jiemian.com/article/15387692.html",
+   "summary": "也门胡塞武装“最高政治委员会”主席迈赫迪·马沙特11月29日通过该组织控制的马西拉电视台发表声明称，胡塞武装已对一份由阿曼斡旋的与沙特阿拉伯的和平倡议作出“积极回应”，但沙特方面尚未回应。声明称，该倡议要求双方“在陆地、海上和空中全面停火”，“重新开放两国所有机场和港口”，并承诺不对这些设施实施袭击或封锁。倡议还包括，确保也门石油出口不受阻碍、释放双方关押的…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:24:25.000Z",
+   "heat": 66,
+   "factors": {
+    "recency": 94,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 70
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15387692.html"
+    }
+   ],
+   "keywords": [
+    "也门",
+    "门胡",
+    "胡塞",
+    "塞武",
+    "武装",
+    "装称",
+    "称对",
+    "对停"
+   ]
+  },
+  {
+   "id": "t3",
+   "rank": 3,
+   "title": "《中国户外运动产业发展报告（2025—2026）》发布 超5亿人爱上户外运动",
+   "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739814.shtml",
+   "summary": "《中国户外运动产业发展报告(2025—2026)》发布",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:44:50.000Z",
+   "heat": 64,
+   "factors": {
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 46
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739814.shtml"
+    }
+   ],
+   "keywords": [
+    "2025",
+    "2026",
+    "中国",
+    "国户",
+    "户外",
+    "外运",
+    "运动",
+    "动产"
+   ]
+  },
+  {
+   "id": "t4",
+   "rank": 4,
+   "title": "休息日5小时不回工作消息被开除，“在线待命”的边界在哪？",
+   "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739811.shtml",
+   "summary": "“休息日定时查看工作消息”写进员工手册、下班微信秒回不算加班……",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:32:32.000Z",
+   "heat": 61,
+   "factors": {
+    "recency": 95,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 34
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739811.shtml"
+    }
+   ],
+   "keywords": [
+    "休息",
+    "息日",
+    "小时",
+    "时不",
+    "不回",
+    "回工",
+    "工作",
+    "作消"
+   ]
+  },
+  {
+   "id": "t5",
+   "rank": 5,
+   "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
+   "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739808.shtml",
+   "summary": "中新社北京11月30日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:26:59.000Z",
+   "heat": 61,
+   "factors": {
+    "recency": 94,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1211977.shtml"
+    }
+   ],
+   "keywords": [
+    "神二",
+    "二十",
+    "十三",
+    "三飞",
+    "飞船",
+    "船返",
+    "返回",
+    "回舱"
+   ]
+  },
+  {
+   "id": "t6",
+   "rank": 6,
+   "title": "“10元快剪”走红，“小生意”何以越做越大？",
+   "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739810.shtml",
+   "summary": "“每天能剪130多单，农历二月二当天还超过200单。”11月26日，在北京市丰台区某大型超市旁，一家10元快剪店的生意颇为红火，有很多人在排队等待剪发。店员告诉记者，剪发直接扫码即可，10元一位，差不多10分钟就可以剪好。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:26:45.000Z",
+   "heat": 61,
+   "factors": {
+    "recency": 94,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 34
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739810.shtml"
+    }
+   ],
+   "keywords": [
+    "元快",
+    "快剪",
+    "走红",
+    "小生",
+    "生意",
+    "何以",
+    "以越",
+    "越做"
+   ]
+  },
+  {
+   "id": "t7",
+   "rank": 7,
+   "title": "销量惨淡怪评测者：《心之眼》开发商 Build a Rocket Boy 起诉游戏博主要求其支付赔偿金",
+   "url": "https://www.ithome.com/1/034/249.htm",
+   "summary": "IT之家 11 月 30 日消息，由《GTA》系列前制作人 Leslie Benzies 和 Mark Gerhard 共同持有、负责开发《MindsEye（心之眼）》的工作室 Build a Rocket Boy（BARB）如今已进入破产管理程序。 然而，该公司始终认为游戏销量惨淡是各路评测者导致，因此试图起诉他们获取赔偿金。综合外媒 eurogamer…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T22:48:21.000Z",
+   "heat": 61,
+   "factors": {
+    "recency": 91,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/249.htm"
+    }
+   ],
+   "keywords": [
+    "build",
+    "rocket",
+    "boy",
+    "销量",
+    "量惨",
+    "惨淡",
+    "淡怪",
+    "怪评"
+   ]
+  },
+  {
+   "id": "t8",
+   "rank": 8,
+   "title": "消息称 SpaceX 与特斯拉接近达成合并协议，马斯克本人不得参与谈判",
+   "url": "https://www.ithome.com/1/034/255.htm",
+   "summary": "IT之家 11 月 30 日消息，据《华尔街日报》报道，SpaceX 和特斯拉正接近达成一项协议，该协议将整合埃隆 · 马斯克的商业帝国，并成为有史以来最大的企业合并案。 据知情人士透露，这两家由马斯克执掌的公司正在商谈全股票合并方案，有可能在今年年底前或不久之后达成协议，不过知情人士也提醒，谈判也存在延期的可能性。 SpaceX 是全球规模最大的商业火箭发…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:14:08.000Z",
+   "heat": 60,
+   "factors": {
+    "recency": 94,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/255.htm"
+    }
+   ],
+   "keywords": [
+    "spacex",
+    "消息",
+    "息称",
+    "与特",
+    "特斯",
+    "斯拉",
+    "拉接",
+    "接近"
+   ]
+  },
+  {
+   "id": "t9",
+   "rank": 9,
+   "title": "打乱节奏、形成“路障”、诱发“路怒”——“龟速车” 应规束",
+   "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739815.shtml",
+   "summary": "清晨，城市快速路的早高峰车流如织。道路监控画面里，一辆白色轿车以明显低于其他车辆的速度在最左侧车道行驶。后方车流被迫向右变道，刹车灯交替闪烁……",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:50:53.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 98,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739815.shtml"
+    }
+   ],
+   "keywords": [
+    "打乱",
+    "乱节",
+    "节奏",
+    "形成",
+    "路障",
+    "诱发",
+    "路怒",
+    "龟速"
+   ]
+  },
+  {
+   "id": "t10",
+   "rank": 10,
+   "title": "曾推动集团重大转型：原京东首席战略官廖建文去世，享年 59 岁",
+   "url": "https://www.ithome.com/1/034/262.htm",
+   "summary": "IT之家 11 月 30 日消息，据长江商学院美西校友会，原京东首席战略官廖建文于 11 月 22 日去世，享年 59 岁。 2017 年 4 月至 2021 年 7 月，廖建文担任京东首席战略官，负责京东整体战略的规划及实施、企业合作伙伴关系维护、战略投资等工作。2021 年，廖建文因身体原因退休。 ▲ 图源长江商学院美西校友会内部信中，京东集团对于廖建文…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:34:02.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 97,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/262.htm"
+    }
+   ],
+   "keywords": [
+    "曾推",
+    "推动",
+    "动集",
+    "集团",
+    "团重",
+    "重大",
+    "大转",
+    "转型"
+   ]
+  },
+  {
+   "id": "t11",
+   "rank": 11,
+   "title": "AI正悄悄“接管”作业，家长“管不管”？",
+   "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739807.shtml",
+   "summary": "AI正悄悄“接管”作业，家长“管不管”？",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:21:37.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 93,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739807.shtml"
+    }
+   ],
+   "keywords": [
+    "正悄",
+    "悄悄",
+    "接管",
+    "作业",
+    "家长",
+    "管不",
+    "不管"
+   ]
+  },
+  {
+   "id": "t12",
+   "rank": 12,
+   "title": "《GTA 6》99 个令人叫绝的小细节",
+   "url": "https://www.ign.com.cn/grand-theft-auto-6/64313/gta-6-99-ge-ling-ren-jiao-jue-de-xiao-xi-jie",
+   "summary": "细节狂魔",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:03:29.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 94,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/grand-theft-auto-6/64313/gta-6-99-ge-ling-ren-jiao-jue-de-xiao-xi-jie"
+    }
+   ],
+   "keywords": [
+    "gta",
+    "个令",
+    "令人",
+    "人叫",
+    "叫绝",
+    "绝的",
+    "的小",
+    "小细"
+   ]
+  },
+  {
+   "id": "t13",
+   "rank": 13,
+   "title": "沉浸体验的代价：实测玩《GTA 6》时 DualSense 手柄仅撑 4.5 小时，Edge 版更短",
+   "url": "https://www.ithome.com/1/034/248.htm",
+   "summary": "IT之家 11 月 30 日消息，如果你在 PS5 上玩 《GTA 6》 时觉得手柄电量掉得特别快，这并不是手柄出了毛病。真正的原因是 Rockstar Games 把 DualSense 手柄的各种功能用得太充分了，为的是让整体游戏体验更好。 在 Game Informer 近期做的测试中，一块充满电的标准版 DualSense 手柄在玩 《GTA 6》…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T22:48:07.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 91,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 34
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/248.htm"
+    }
+   ],
+   "keywords": [
+    "gta",
+    "dualsense",
+    "4.5",
+    "edge",
+    "沉浸",
+    "浸体",
+    "体验",
+    "验的"
+   ]
+  },
+  {
+   "id": "t14",
+   "rank": 14,
+   "title": "消息称社交旅行平台“墨鱼旅行”陷入公司停摆、创始人失联局面",
+   "url": "https://www.ithome.com/1/034/263.htm",
+   "summary": "IT之家 11 月 30 日消息，据《南方都市报》报道，主打年轻人结伴出游的社交旅行平台“墨鱼旅行”近期被曝陷入公司停摆、创始人失联局面。截至IT之家发稿，目前“墨鱼旅行”的官方网站、App 和小程序均无法打开，App 显示最后一次更新时间为 10 月 19 日。 ▲ 墨鱼旅行在苹果 App Store 尚未下架据报道，这家旅行公司成立 8 年，融资累计近…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:38:44.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/263.htm"
+    }
+   ],
+   "keywords": [
+    "消息",
+    "息称",
+    "称社",
+    "社交",
+    "交旅",
+    "旅行",
+    "行平",
+    "平台"
+   ]
+  },
+  {
+   "id": "t15",
+   "rank": 15,
+   "title": "消息称现款宝马 7 系将持续生产至 2032 年，无二次中期改款",
+   "url": "https://www.ithome.com/1/034/254.htm",
+   "summary": "IT之家 11 月 30 日消息，据外媒 BMWBLOG 援引消息人士透露，现款宝马 7 系将持续生产至 2032 年，届时才会由全新一代车型接替。目前宝马没有为该车推出第二次中期改款的计划，这意味着 2027 款车型所采用的设计，基本就是现款 7 系在整个产品周期内的最终外观。 现款 G70 世代宝马 7 系于 2022 年 4 月发布，如果 2032 年…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:10:53.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 94,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/254.htm"
+    }
+   ],
+   "keywords": [
+    "2032",
+    "消息",
+    "息称",
+    "称现",
+    "现款",
+    "款宝",
+    "宝马",
+    "系将"
+   ]
+  },
+  {
+   "id": "t16",
+   "rank": 16,
+   "title": "佩斯科夫：就乌克兰问题与欧洲国家开展谈判，俄持开放态度",
+   "url": "https://www.jiemian.com/article/15387612.html",
+   "summary": "俄总统新闻秘书佩斯科夫在当地时间11月29日播出的一档节目中表示，俄方希望实现和平，俄总统普京对与欧洲国家就乌克兰问题开展谈判持开放态度，但欧洲国家拒绝以双边方式同俄方进行谈判，只愿加入俄美乌三方谈判并举行四方会谈。佩斯科夫还表示，俄方愿意继续与乌克兰按照阿列什基行动模式开展人道主义行动。（央视新闻）",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:05:07.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 90,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15387612.html"
+    }
+   ],
+   "keywords": [
+    "佩斯",
+    "斯科",
+    "科夫",
+    "就乌",
+    "乌克",
+    "克兰",
+    "兰问",
+    "问题"
+   ]
+  },
+  {
+   "id": "t17",
+   "rank": 17,
+   "title": "受厄尔尼诺现象影响，厄瓜多尔提前举行地方选举",
+   "url": "https://www.jiemian.com/article/15387603.html",
+   "summary": "厄瓜多尔当地时间11月29日提前举行原定于明年初的地方选举，选举将产生23名省长、222名市长及地方各级议会议员等，本次选举还将选出7名厄公民参与和社会监督委员会成员。选举结果将于当天投票结束后陆续公布。受厄尔尼诺现象影响，厄全国选举委员会3月27日正式批准修改选举日程，将原定于2027年2月14日的地方选举投票日提前至今年11月29日，以避免恶劣天气阻碍选…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:04:26.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 90,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15387603.html"
+    }
+   ],
+   "keywords": [
+    "受厄",
+    "厄尔",
+    "尔尼",
+    "尼诺",
+    "诺现",
+    "现象",
+    "象影",
+    "影响"
+   ]
+  },
+  {
+   "id": "t18",
+   "rank": 18,
+   "title": "西班牙首相桑切斯承认在议会选举中落败",
+   "url": "https://www.jiemian.com/article/15387589.html",
+   "summary": "西班牙首相桑切斯当地时间11月29日晚致电人民党领导人费霍，承认在当天举行的议会选举中落败，并祝贺费霍赢得大选。据西班牙内政部公布的80%计票结果，保守派政党人民党在29日举行的西班牙议会选举中仍维持众议院第一大党地位，但没有获得单独组建政府所需绝对多数席位。（央视新闻）",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T22:56:23.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 89,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15387589.html"
+    }
+   ],
+   "keywords": [
+    "西班",
+    "班牙",
+    "牙首",
+    "首相",
+    "相桑",
+    "桑切",
+    "切斯",
+    "斯承"
+   ]
+  },
+  {
+   "id": "t19",
+   "rank": 19,
+   "title": "私改电动自行车，为何屡禁不止",
+   "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739812.shtml",
+   "summary": "照明灯强光刺眼、改装后严重超速——",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:38:30.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739812.shtml"
+    }
+   ],
+   "keywords": [
+    "私改",
+    "改电",
+    "电动",
+    "动自",
+    "自行",
+    "行车",
+    "为何",
+    "何屡"
+   ]
+  },
+  {
+   "id": "t20",
+   "rank": 20,
+   "title": "西班牙首相桑切斯承认败选 特朗普、马克龙、梅洛尼发声",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739813.shtml",
+   "summary": "中新网11月30日电 综合外媒报道，当地时间11月29日，西班牙举行议会选举，初步计票结果显示，中右翼政党人民党获得众议院最多席位，西班牙首相桑切斯已致电人民党领导人费霍，向他表示祝贺并承认败选。美国总统特朗普、法国总统马克龙和意大利总理梅洛尼纷纷就西班牙大选结果发声。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:37:48.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739813.shtml"
+    }
+   ],
+   "keywords": [
+    "西班",
+    "班牙",
+    "牙首",
+    "首相",
+    "相桑",
+    "桑切",
+    "切斯",
+    "斯承"
+   ]
+  },
+  {
+   "id": "t21",
+   "rank": 21,
+   "title": "三十年前的《极品飞车》在 Windows 上重生：支持 144 Hz 与当年被砍掉的月球赛道",
+   "url": "https://www.ithome.com/1/034/253.htm",
+   "summary": "IT之家 11 月 30 日消息，如果你手里还留着一份《极品飞车：特别版》（The Need for Speed Special Edition），也许是时候把它翻出来了。 一位名叫 Bytes & Rust 的独立开发者重写了这款 1996 年赛车游戏的引擎。这个项目名为 Spirited Drive，本月早些时候率先登陆 macOS 平台，随后于 11…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:06:47.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/253.htm"
+    }
+   ],
+   "keywords": [
+    "windows",
+    "144",
+    "三十",
+    "十年",
+    "年前",
+    "前的",
+    "极品",
+    "品飞"
+   ]
+  },
+  {
+   "id": "t22",
+   "rank": 22,
+   "title": "杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能",
+   "url": "https://www.ithome.com/1/034/261.htm",
+   "summary": "IT之家 11 月 30 日消息，知名人工智能研究者杨立昆（Yann LeCun）正在反驳业界对扩大文本型 LLM（大语言模型的简称）规模的严重依赖。他认为，只用书面数据训练系统，永远不可能产生达到人类水平的智能。在近日的一次访谈中，杨立昆用一个简单的计算说明文本数据集相比人类感官经验有多么有限，并称最大的 AI 模型只相当于一个幼儿的视觉输入量。 “一个典…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:33:03.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 97,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/261.htm"
+    }
+   ],
+   "keywords": [
+    "杨立",
+    "立昆",
+    "仅靠",
+    "靠文",
+    "文本",
+    "本训",
+    "训练",
+    "永远"
+   ]
+  },
+  {
+   "id": "t23",
+   "rank": 23,
+   "title": "现货黄金站上3700美元，创近两周新高",
+   "url": "https://www.jiemian.com/article/15387696.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:26:11.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 94,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15387696.html"
+    }
+   ],
+   "keywords": [
+    "3700",
+    "现货",
+    "货黄",
+    "黄金",
+    "金站",
+    "站上",
+    "美元",
+    "创近"
+   ]
+  },
+  {
+   "id": "t24",
+   "rank": 24,
+   "title": "高分红导向获认可，公募REITs近一年收益分配近130亿元",
+   "url": "https://www.jiemian.com/article/15387686.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:21:58.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 93,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15387686.html"
+    }
+   ],
+   "keywords": [
+    "reits",
+    "130",
+    "高分",
+    "分红",
+    "红导",
+    "导向",
+    "向获",
+    "获认"
+   ]
+  },
+  {
+   "id": "t25",
+   "rank": 25,
+   "title": "酷芯香港IPO拟筹资不超4.5亿港元",
+   "url": "https://www.jiemian.com/article/15387689.html",
+   "summary": "港交所文件显示，酷芯香港IPO拟发售343万股股份，最高发售价每股131.2港元，拟筹资不超4.5亿港元，股票预计将于12月8日开始挂牌交易。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:21:11.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 93,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15387689.html"
+    }
+   ],
+   "keywords": [
+    "ipo",
+    "4.5",
+    "酷芯",
+    "芯香",
+    "香港",
+    "拟筹",
+    "筹资",
+    "资不"
+   ]
+  },
+  {
+   "id": "t26",
+   "rank": 26,
+   "title": "《GTA 6》暂无 PC 版，《荒野大镖客 2》Steam 同时在线人数破 10.5 万创新高",
+   "url": "https://www.ithome.com/1/034/260.htm",
+   "summary": "IT之家 11 月 30 日消息，在粉丝们等待 Rockstar Games 推出《GTA 6》的 PC 版之时，《荒野大镖客 2》（Red Dead Redemption 2）在 Steam 上创下了新的同时在线人数纪录。 距离这家开发商把这款备受好评的牛仔模拟游戏带到 PC 已经七年，但这并没有妨碍它在 Steam 上再攀新高。随着万众期待的《GTA 6…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:25:31.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 96,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 8
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/260.htm"
+    }
+   ],
+   "keywords": [
+    "gta",
+    "steam",
+    "10.5",
+    "暂无",
+    "荒野",
+    "野大",
+    "大镖",
+    "镖客"
+   ]
+  },
+  {
+   "id": "t27",
+   "rank": 27,
+   "title": "真・共享单车：中南财经政法大学校园内投放 300 多辆无锁自行车，为“不上锁、不扫码、不收费”性质",
+   "url": "https://www.ithome.com/1/034/259.htm",
+   "summary": "IT之家 11 月 30 日消息，据央视新闻报道，近期中南财经政法大学将毕业生留下的自行车统一整修、喷漆翻新，从中筛选出 306 辆改为免费公益共享单车“小红车”，投放在教学楼、食堂、宿舍沿线，师生不用扫码付费，在校内随取随骑。 车辆投用后，学校搭建了运维保障体系。专职运维人员每日巡检巡修，发现车胎漏气、部件损坏等问题及时处置，故障车辆统一回收维修；校园安保…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:24:25.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 96,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 8
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/259.htm"
+    }
+   ],
+   "keywords": [
+    "300",
+    "共享",
+    "享单",
+    "单车",
+    "中南",
+    "南财",
+    "财经",
+    "经政"
+   ]
+  },
+  {
+   "id": "t28",
+   "rank": 28,
+   "title": "Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份",
+   "url": "https://www.ithome.com/1/034/250.htm",
+   "summary": "IT之家 11 月 30 日消息，就在 Linux 7.4-rc5 版本即将于今天晚些时候发布之前，一份关于内核安全漏洞报告流程的文档刚刚完成了改写。 维利 · 塔罗（Willy Tarreau）重写了 security-bugs.rst 这份文档，内容说明什么情况算安全漏洞、如何为上流内核开发者准备安全漏洞报告、如何在找漏洞时负责任地使用 AI、如何确定应…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T22:55:45.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 92,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 12
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/250.htm"
+    }
+   ],
+   "keywords": [
+    "linux",
+    "7.4",
+    "内核",
+    "核安",
+    "安全",
+    "全漏",
+    "漏洞",
+    "洞报"
+   ]
+  },
+  {
+   "id": "t29",
+   "rank": 29,
+   "title": "全球最轻 iOS 设备？新项目让苹果第七代 iPod nano 吃上初代 iPhone OS 到 iOS 10",
+   "url": "https://www.ithome.com/1/034/256.htm",
+   "summary": "IT之家 11 月 30 日消息，当地时间 28 日，开发者“New Frontier 0x”公布了一项名为「iOS on iPod nano」的项目，能够让第七代 iPod nano 运行从初代 iPhone OS 到 iOS 10 的多个系统版本。不过，越新的系统版本，对这款设备来说越难以胜任。 受限于 iPod nano 狭长的屏幕，移植版的 iOS…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:17:50.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 95,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 4
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/256.htm"
+    }
+   ],
+   "keywords": [
+    "ios",
+    "ipod",
+    "nano",
+    "iphone",
+    "全球",
+    "球最",
+    "最轻",
+    "设备"
+   ]
+  },
+  {
+   "id": "t30",
+   "rank": 30,
+   "title": "PS5 版《GTA6》“错误代码 CE-108255-1”等崩溃情况持续发酵，索尼破例放宽游戏退款政策",
+   "url": "https://www.ithome.com/1/034/251.htm",
+   "summary": "IT之家 11 月 30 日消息，对于部分玩家而言，漫长等待《GTA 6》PS5 版发售的过程最终以失望告终。由于游戏持续崩溃，索尼 PlayStation Store 已开始为部分玩家办理退款。 与 Steam 不同，PlayStation Store 用户很少能够获得数字版游戏退款。Valve 允许玩家在购买游戏后游玩不超过 2 小时、购买时间不超过 1…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T22:59:16.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 8
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/251.htm"
+    }
+   ],
+   "keywords": [
+    "ps5",
+    "gta6",
+    "ce-108255-1",
+    "错误",
+    "误代",
+    "代码",
+    "等崩",
+    "崩溃"
+   ]
+  },
+  {
+   "id": "t31",
+   "rank": 31,
+   "title": "返回舱成功着陆，神舟二十三号载人飞行任务取得圆满成功",
+   "url": "https://www.ithome.com/1/034/246.htm",
+   "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 30 日 5 时 21 分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。 4 时 30 分，北京航天飞行…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T22:39:28.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 90,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/246.htm"
+    }
+   ],
+   "keywords": [
+    "返回",
+    "回舱",
+    "舱成",
+    "成功",
+    "功着",
+    "着陆",
+    "神舟",
+    "舟二"
+   ]
+  },
+  {
+   "id": "t32",
+   "rank": 32,
+   "title": "IT早报 1130：苹果 iPhone Duo 内屏开裂不再默认整机换新；爱玛科技加入华为鸿图计划；张朝阳庆幸搜狐没做大模型；酷态科 10 号 Ultra 充电器补偿方案落地...",
+   "url": "https://www.ithome.com/1/034/258.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 11 月 30 日星期一，今天的重要科技资讯有： 1. iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新 苹果对 iPhone Duo 内屏开裂的售后策略已改变，现在优先维修而非直接换机。维修配件已可订购，涉及内屏、铰链总成及电池。购买 AppleCare+ 的用户仍可付费 99 美元申请快…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-11-29T23:21:46.000Z",
+   "heat": 52,
+   "factors": {
+    "recency": 95,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/034/258.htm"
+    }
+   ],
+   "keywords": [
+    "1130",
+    "iphone",
+    "duo",
+    "ultra",
+    "早报",
+    "苹果",
+    "内屏",
+    "屏开"
+   ]
+  },
+  {
+   "id": "t33",
+   "rank": 33,
+   "title": "Conservative, far-right parties claim victory in Spain's national elections",
+   "url": "https://www.koreatimes.co.kr/world/20261130/conservative-far-right-parties-claim-victory-in-spains-national-elections?utm_source=rss",
+   "summary": "MADRID — Conservative and far-right parties were poised to end Pedro Sánchez’s eight-year tenure as Spain’s prime minister after scoring a victory in Sunday’s national elections, j…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-11-29T23:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261130/conservative-far-right-parties-claim-victory-in-spains-national-elections?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "conservative",
+    "far-right",
+    "parties",
+    "claim",
+    "victory",
+    "spain's",
+    "national",
+    "elections"
+   ]
+  },
+  {
+   "id": "t34",
+   "rank": 34,
+   "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+   "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+   "summary": "",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-11-29T21:34:33.000Z",
+   "heat": 49,
+   "factors": {
+    "recency": 80,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+    }
+   ],
+   "keywords": [
+    "spain",
+    "election",
+    "live",
+    "right-wing",
+    "parties",
+    "course",
+    "win",
+    "parliamentary"
+   ]
+  },
+  {
+   "id": "t35",
+   "rank": 35,
+   "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+   "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+   "summary": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinationa…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-11-29T21:15:54.000Z",
+   "heat": 48,
+   "factors": {
+    "recency": 78,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+    }
+   ],
+   "keywords": [
+    "israel",
+    "authorises",
+    "pilot",
+    "deployment",
+    "gaza",
+    "stabilisation",
+    "force",
+    "disarm"
+   ]
+  },
+  {
+   "id": "t36",
+   "rank": 36,
+   "title": "Sweden’s outgoing PM moves closer to securing second term",
+   "url": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government",
+   "summary": "Sweden’s outgoing conservative prime minister on Sunday took a major step towards forming a new four-party minority government after winning the political support from a kingmaker…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-11-29T20:50:13.000Z",
+   "heat": 47,
+   "factors": {
+    "recency": 75,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261129-sweden-outgoing-pm-kristersson-closer-to-securing-second-term-coalition-minority-government"
+    }
+   ],
+   "keywords": [
+    "sweden",
+    "outgoing",
+    "moves",
+    "closer",
+    "securing",
+    "second",
+    "term"
+   ]
+  },
+  {
+   "id": "t37",
+   "rank": 37,
+   "title": "The PP and the far-right Vox appear likely to secure a parliamentary majority",
+   "url": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority",
+   "summary": "Armen Georgian gives us his analysis.",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-11-29T20:27:56.000Z",
+   "heat": 46,
+   "factors": {
+    "recency": 72,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/the-pp-and-the-far-right-vox-appear-likely-to-secure-a-parliamentary-majority"
+    }
+   ],
+   "keywords": [
+    "the",
+    "and",
+    "far-right",
+    "vox",
+    "appear",
+    "likely",
+    "secure",
+    "parliamentary"
+   ]
+  },
+  {
+   "id": "t38",
+   "rank": 38,
+   "title": "Spain vote count under way in election that could see right unseat Sanchez",
+   "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+   "summary": "Sarah Morris is live from Madrid.",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-11-29T20:23:22.000Z",
+   "heat": 46,
+   "factors": {
+    "recency": 72,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez"
+    }
+   ],
+   "keywords": [
+    "spain",
+    "vote",
+    "count",
+    "under",
+    "way",
+    "election",
+    "that",
+    "could"
+   ]
+  },
+  {
+   "id": "t39",
+   "rank": 39,
+   "title": "Estonia - Closing the Russian Border: Fair or Folly?",
+   "url": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
+   "summary": "Reports of chaotic scenes at the Russian border with Estonia, as queues of people line up to leave before the Tallinn closes the border in 72 hours. Estonia triggered the move afte…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-11-29T20:20:21.000Z",
+   "heat": 46,
+   "factors": {
+    "recency": 71,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly"
+    }
+   ],
+   "keywords": [
+    "estonia",
+    "closing",
+    "the",
+    "russian",
+    "border",
+    "fair",
+    "folly"
+   ]
+  },
+  {
+   "id": "t40",
+   "rank": 40,
    "title": "我在这里干什么呢，我不属于这：读书节目《虚拟偶像爱朵露》Vol.1",
    "url": "https://www.gcores.com/radios/222592",
    "summary": "本期时间轴制作：猪猪米 我们开始读威廉·吉布森的赛博朋克科幻作品《虚拟偶像爱朵露》，这是“桥三部曲”的第二部。在这部作品中，吉布森描绘了一种有趣的处于技术奇点前的人类社会状态，在这里，著名摇滚明星会爱上网络中诞生的智能，高科技低生活的混乱日常，会呈现出不同的质感。 为了理解这一本成书于1996年的作品，我们可能还需要理解威廉·吉布森的文本风格和他的表达特点…",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-11-29T15:00:00.000Z",
-   "heat": 57,
+   "heat": 46,
    "factors": {
-    "recency": 88,
+    "recency": 55,
     "authority": 80,
     "coverage": 0,
     "signal": 30
@@ -80,1297 +1374,6 @@
     "干什",
     "什么",
     "么呢"
-   ]
-  },
-  {
-   "id": "t3",
-   "rank": 3,
-   "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
-   "url": "https://www.ithome.com/1/034/228.htm",
-   "summary": "IT之家 11 月 29 日消息，HMD 现已在印度市场推出 Rise 智能手机。新机面向中低端市场，首发价格为 9,999 卢比（IT之家注：现汇率约合 720.5 元人民币）。 据介绍，这款手机搭载 6.5 英寸水滴屏，背部采用双色设计，拥有 1300 万像素后置主摄。处理器为紫光展锐 SC9863A，搭配 4GB 内存和 64GB 存储空间，支持 mi…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:03:09.000Z",
-   "heat": 57,
-   "factors": {
-    "recency": 80,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 48
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/228.htm"
-    }
-   ],
-   "keywords": [
-    "hmd",
-    "rise",
-    "手机",
-    "机发",
-    "发布",
-    "机内",
-    "助手",
-    "手支"
-   ]
-  },
-  {
-   "id": "t4",
-   "rank": 4,
-   "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-   "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-   "summary": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli so…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-11-29T16:46:57.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 99,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian"
-    }
-   ],
-   "keywords": [
-    "israeli",
-    "far-right",
-    "minister",
-    "hails",
-    "historic",
-    "first",
-    "death",
-    "penalty"
-   ]
-  },
-  {
-   "id": "t5",
-   "rank": 5,
-   "title": "Spain election live: Mass turnout in pivotal vote with far right in sight of power",
-   "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-   "summary": "Spanish voters deliver their verdict on Prime Minister Pedro Sanchez on Sunday in a general election that could topple one of Europe’s last left-wing leaders and usher in Spain’s f…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-11-29T16:40:41.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 98,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
-    }
-   ],
-   "keywords": [
-    "spain",
-    "election",
-    "live",
-    "mass",
-    "turnout",
-    "pivotal",
-    "vote",
-    "with"
-   ]
-  },
-  {
-   "id": "t6",
-   "rank": 6,
-   "title": "《深海迷航2：异星水域》「焦油迷航」更新预告",
-   "url": "https://www.ign.com.cn/shen-hai-mi-hang/64341/shen-hai-mi-hang-2yi-xing-shui-yu-jiao-you-mi-hang-geng-xin-yu-gao",
-   "summary": "揭开更多埋藏于此的故事 《深海迷航2：异星水域》首个大型内容更新「焦油迷航」将于12月2日上线。这一次，你将踏入全新的区域与生态群系，揭开更多埋藏于此的故事。随着冒险深入，你可以为蝌蚪号配备全新的海蛙底盘，跳跃、冲刺、攀爬，在复杂地貌间灵活穿行。还有更多工具与生物模组等你发掘，看看它们能为这趟旅程带来哪些新可能。",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T15:00:40.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 88,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/shen-hai-mi-hang/64341/shen-hai-mi-hang-2yi-xing-shui-yu-jiao-you-mi-hang-geng-xin-yu-gao"
-    }
-   ],
-   "keywords": [
-    "深海",
-    "海迷",
-    "迷航",
-    "异星",
-    "星水",
-    "水域",
-    "焦油",
-    "油迷"
-   ]
-  },
-  {
-   "id": "t7",
-   "rank": 7,
-   "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
-   "summary": "伊拉克最高司法委员会当地时间11月29日发表声明称，伊拉克卡尔赫刑事法院以加入极端组织“伊斯兰国”的罪名，判处该组织7名法国籍成员终身监禁，另外两名法国籍成员被判处15年监禁。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:59:05.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 80,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml"
-    }
-   ],
-   "keywords": [
-    "伊拉",
-    "拉克",
-    "克判",
-    "判处",
-    "名法",
-    "法国",
-    "国籍",
-    "伊斯"
-   ]
-  },
-  {
-   "id": "t8",
-   "rank": 8,
-   "title": "长城 H6L 混动版、插混版发布：手车互联全覆盖，10.59 万元起",
-   "url": "https://www.ithome.com/1/034/214.htm",
-   "summary": "IT之家 11 月 29 日消息，11 月 27 日，长城 H6L 混动版、插混版在 2026 广州车展上市，共推出四款配置，限时换新价 10.59 万元起。 IT之家附价格如下： 混动版 Hi2 电混 Max 版：11.99 万元，限时换新价 10.59 万元； 混动版 Hi2 电混 Ultra 版：13.39 万元，限时换新价 11.99 万元； 插混版…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T12:45:42.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 73,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 48
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/214.htm"
-    }
-   ],
-   "keywords": [
-    "h6l",
-    "10.59",
-    "长城",
-    "混动",
-    "动版",
-    "插混",
-    "混版",
-    "版发"
-   ]
-  },
-  {
-   "id": "t9",
-   "rank": 9,
-   "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
-   "url": "https://www.ithome.com/1/034/245.htm",
-   "summary": "IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分，神舟二十三号载人飞船与空间站组合体成功分离。 分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。 后续，神舟二十三号载人飞船返回舱将…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T16:02:26.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 94,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/245.htm"
-    }
-   ],
-   "keywords": [
-    "神舟",
-    "舟二",
-    "二十",
-    "十三",
-    "三号",
-    "号载",
-    "载人",
-    "人飞"
-   ]
-  },
-  {
-   "id": "t10",
-   "rank": 10,
-   "title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
-   "url": "https://www.ithome.com/1/034/244.htm",
-   "summary": "IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示，他们对这款游戏的开发进展感到满意。 IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T15:16:01.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 88,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 20
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/244.htm"
-    }
-   ],
-   "keywords": [
-    "社陶",
-    "陶德",
-    "德称",
-    "上古",
-    "古卷",
-    "卷轴",
-    "哨兵",
-    "开发"
-   ]
-  },
-  {
-   "id": "t11",
-   "rank": 11,
-   "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
-   "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
-   "summary": "为了躲避监管，骗子不再只诱导线上转账，而是哄骗受害人购买黄金，并把黄金藏在奶粉罐里寄出。近日，湖北武汉一名女子就遭遇了这样的骗局。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T15:02:03.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 81,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 26
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml"
-    }
-   ],
-   "keywords": [
-    "120",
-    "奶粉",
-    "粉罐",
-    "罐里",
-    "里藏",
-    "藏了",
-    "克黄",
-    "黄金"
-   ]
-  },
-  {
-   "id": "t12",
-   "rank": 12,
-   "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
-   "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
-   "summary": "中新网北京11月29日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T15:52:04.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 89,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml"
-    }
-   ],
-   "keywords": [
-    "神舟",
-    "舟二",
-    "二十",
-    "十三",
-    "三号",
-    "号载",
-    "载人",
-    "人飞"
-   ]
-  },
-  {
-   "id": "t13",
-   "rank": 13,
-   "title": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
-   "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
-   "summary": "The Greek island of Crete was hit by an enormous influx of migrants over the weekend as the coast guard rescued some 1,000 people in boats out at sea and around 700 more managed to…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-11-29T15:51:34.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 91,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island"
-    }
-   ],
-   "keywords": [
-    "crete",
-    "hit",
-    "huge",
-    "migrant",
-    "influx",
-    "000",
-    "people",
-    "rescued"
-   ]
-  },
-  {
-   "id": "t14",
-   "rank": 14,
-   "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
-   "url": "https://www.ithome.com/1/034/243.htm",
-   "summary": "IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象，挨家挨户偷走内存，目标是提高 RAM Altman 每个季度的业绩。 据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T15:03:27.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 87,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/243.htm"
-    }
-   ],
-   "keywords": [
-    "openai",
-    "ceo",
-    "奥尔",
-    "尔特",
-    "特曼",
-    "曼被",
-    "被玩",
-    "玩家"
-   ]
-  },
-  {
-   "id": "t15",
-   "rank": 15,
-   "title": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低",
-   "url": "https://www.ithome.com/1/034/242.htm",
-   "summary": "IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。 据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:54:28.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 86,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 20
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/242.htm"
-    }
-   ],
-   "keywords": [
-    "gta6",
-    "ps5",
-    "pro",
-    "xss",
-    "npc",
-    "各大",
-    "大主",
-    "主机"
-   ]
-  },
-  {
-   "id": "t16",
-   "rank": 16,
-   "title": "海贝 HiBy R6 III Ultimate Edition 音乐播放器官宣，12 月登场",
-   "url": "https://www.ithome.com/1/034/219.htm",
-   "summary": "IT之家 11 月 29 日消息，海贝近日在微博官宣 HiBy R6 III Ultimate Edition 音乐播放器，该产品将于 12 月登场。 从官方发布的照片来看，这款播放器延续了 R6 系列的标志性外观，但配色改为金色，凸显其定位。截至目前，海贝暂未公布这款播放器的详细参数。 据IT之家此前报道，海贝 R6 III 系列播放器的最新产品 HiBy…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T13:12:04.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 75,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 38
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/219.htm"
-    }
-   ],
-   "keywords": [
-    "hiby",
-    "iii",
-    "ultimate",
-    "edition",
-    "海贝",
-    "音乐",
-    "乐播",
-    "播放"
-   ]
-  },
-  {
-   "id": "t17",
-   "rank": 17,
-   "title": "泽连斯基：乌方愿沿当前战线停火并与俄方谈判",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml",
-   "summary": "中新网11月29日电 综合《基辅独立报》《乌克兰真理报》等乌媒29日报道，乌克兰总统泽连斯基当天在接受采访时表示，乌方愿意沿军事接触线停火，并转向与俄罗斯进行外交谈判。他表示，这是一种非常重大的妥协，但乌克兰已准备好。",
-   "category": "world",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T11:10:53.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 59,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 62
-   },
-   "sources": [
-    {
-     "id": "chinanews-world",
-     "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml"
-    }
-   ],
-   "keywords": [
-    "泽连",
-    "连斯",
-    "斯基",
-    "乌方",
-    "方愿",
-    "愿沿",
-    "沿当",
-    "当前"
-   ]
-  },
-  {
-   "id": "t18",
-   "rank": 18,
-   "title": "首次担任领跑员，荣耀“闪电”机器人亮相 2026 高百接力赛总决赛",
-   "url": "https://www.ithome.com/1/034/200.htm",
-   "summary": "IT之家 11 月 29 日消息，据新浪科技今天报道，2026 高百接力赛总决赛在上海开跑，赛事首次引入人形机器人担任领跑员。荣耀人形机器人“闪电”在决胜组带领全国 80 余所高校千余名学子完成竞速；通用机器人元气仔也在现场与选手互动，并参与颁奖环节。 IT之家了解到，荣耀“闪电”机器人身高 169cm，有效腿长 0.95 米，搭载荣耀自研一体化关节模组，峰…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T11:10:21.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 64,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 56
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/200.htm"
-    }
-   ],
-   "keywords": [
-    "2026",
-    "首次",
-    "次担",
-    "担任",
-    "任领",
-    "领跑",
-    "跑员",
-    "荣耀"
-   ]
-  },
-  {
-   "id": "t19",
-   "rank": 19,
-   "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
-   "url": "https://www.ithome.com/1/034/229.htm",
-   "summary": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。 IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，也…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:05:40.000Z",
-   "heat": 52,
-   "factors": {
-    "recency": 80,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/229.htm"
-    }
-   ],
-   "keywords": [
-    "iqoo",
-    "gen5",
-    "新机",
-    "机跑",
-    "跑分",
-    "分曝",
-    "曝光",
-    "搭载"
-   ]
-  },
-  {
-   "id": "t20",
-   "rank": 20,
-   "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-   "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
-   "summary": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles a…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-11-29T15:10:56.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 85,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks"
-    }
-   ],
-   "keywords": [
-    "russia",
-    "continues",
-    "hammer",
-    "ukraine",
-    "with",
-    "deadly",
-    "strikes",
-    "kyiv"
-   ]
-  },
-  {
-   "id": "t21",
-   "rank": 21,
-   "title": "张明敏香港首办个人演唱会 唱响《我的中国心》",
-   "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739777.shtml",
-   "summary": "中新网香港11月29日电 (记者 戴小橦)现年70岁的香港歌手张明敏《我的中国心》巡回演唱会香港站，28日晚在香港启德体育园启德体艺馆(竞技场)上演。这是张明敏出道40余年首次在香港举办个人专场演唱会。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:47:52.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 78,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739777.shtml"
-    }
-   ],
-   "keywords": [
-    "张明",
-    "明敏",
-    "敏香",
-    "香港",
-    "港首",
-    "首办",
-    "办个",
-    "个人"
-   ]
-  },
-  {
-   "id": "t22",
-   "rank": 22,
-   "title": "LVG 二阶段 0-3 出局，中国战队告别《CS2》PGL Major 新加坡 2026",
-   "url": "https://www.ithome.com/1/034/227.htm",
-   "summary": "IT之家 11 月 29 日消息，《CS2》PGL Major 新加坡 2026 今日展开了第二阶段的次日争夺，唯一一支中国战队 LVG 以 0:2 的比分不敌 Eternal Fire，累计三负被淘汰出局。 LVG 在本次 Major 的第一阶段以 3-2 的战绩涉险晋级。而在第二阶段中，该战队首先 9:13 负于同为亚太赛区的 The MongolZ，此…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:00:08.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 80,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 20
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/227.htm"
-    }
-   ],
-   "keywords": [
-    "lvg",
-    "0-3",
-    "cs2",
-    "pgl",
-    "major",
-    "2026",
-    "二阶",
-    "阶段"
-   ]
-  },
-  {
-   "id": "t23",
-   "rank": 23,
-   "title": "新一届云南省委领导班子选举产生 莫高义当选省委书记",
-   "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml",
-   "summary": "中新网昆明11月29日电 (记者 陈静 缪超)中共云南省委十二届一次全会29日在昆明举行。会议选举莫高义为省委书记，刘奇凡、刘洪建为省委副书记。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T13:10:47.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 65,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml"
-    }
-   ],
-   "keywords": [
-    "新一",
-    "一届",
-    "届云",
-    "云南",
-    "南省",
-    "省委",
-    "委领",
-    "领导"
-   ]
-  },
-  {
-   "id": "t24",
-   "rank": 24,
-   "title": "To run or not to run ? That is the question facing François Hollande",
-   "url": "https://www.france24.com/en/video/20261129-to-run-or-not-to-run-that-is-the-question-facing-fran%C3%A7ois-hollande",
-   "summary": "Former Socialist President François Hollande has also said he is considering putting his name forward.",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-11-29T14:45:21.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 82,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261129-to-run-or-not-to-run-that-is-the-question-facing-fran%C3%A7ois-hollande"
-    }
-   ],
-   "keywords": [
-    "run",
-    "not",
-    "that",
-    "the",
-    "question",
-    "facing",
-    "fran",
-    "ois"
-   ]
-  },
-  {
-   "id": "t25",
-   "rank": 25,
-   "title": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米",
-   "url": "https://www.ithome.com/1/034/239.htm",
-   "summary": "IT之家 11 月 29 日消息，中国计算机学会（CCF）宣布，CCF 计算机博物馆（CCM）今日在浙江东阳横店正式开馆。博物馆占地约 120 亩，建筑面积约 6 万平方米，是目前全球规模最大的计算机专题博物馆。 IT之家获悉，计算机博物馆首创性提出了历史馆（相当于美国计算机历史博物馆 CHM）、科普馆（相当于计算机科学中心）、未来馆（相当于计算机主题乐园）…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:23:48.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 82,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 12
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/239.htm"
-    }
-   ],
-   "keywords": [
-    "ccf",
-    "全球",
-    "球规",
-    "规模",
-    "模最",
-    "最大",
-    "计算",
-    "算机"
-   ]
-  },
-  {
-   "id": "t26",
-   "rank": 26,
-   "title": "短道速滑世巡赛上海站收官 荷兰队获5金成最大赢家",
-   "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739765.shtml",
-   "summary": "中新社上海11月29日电 (记者 缪璐)2026—2027赛季国际滑联短道速滑世界巡回赛上海站29日收官。本站赛事共产生9枚金牌，荷兰队获得男子和女子500米、男子1000米个人单项、男子5000米接力、2000米混合团体接力5枚金牌，成为最大赢家。中国队本站在男子500米个人单项和女子3000米接力项目中均收获铜牌。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T13:56:22.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 71,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739765.shtml"
-    }
-   ],
-   "keywords": [
-    "短道",
-    "道速",
-    "速滑",
-    "滑世",
-    "世巡",
-    "巡赛",
-    "赛上",
-    "上海"
-   ]
-  },
-  {
-   "id": "t27",
-   "rank": 27,
-   "title": "优派“VA1653-3”15.6 英寸便携显示器开售：1080P 60Hz，554 元",
-   "url": "https://www.ithome.com/1/034/222.htm",
-   "summary": "IT之家 11 月 29 日消息，优派“VA1653-3”15.6 英寸便携显示器现已开售，标价 554 元，政府补贴到手价 499 元。 这款显示器搭载了一块 15.6 英寸 IPS 面板，分辨率 1920×1080，刷新率 60Hz，亮度 250 尼特，色域覆盖 45% NTSC；重约 0.7kg，采用三边窄边框设计，自带一体隐形支架设计，倾斜角度可在…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T13:32:57.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 77,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 20
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/222.htm"
-    }
-   ],
-   "keywords": [
-    "va1653-3",
-    "15.6",
-    "1080p",
-    "60hz",
-    "554",
-    "优派",
-    "英寸",
-    "寸便"
-   ]
-  },
-  {
-   "id": "t28",
-   "rank": 28,
-   "title": "“我们衢州见”2026中美民间友好交流活动在北京举行",
-   "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739755.shtml",
-   "summary": "中新网北京11月29日电 (刘梦青 蓝晨)血火铸友谊，携手向未来——“我们衢州见(See You in Quzhou)”2026中美民间友好交流活动29日在北京外交学院举行。约180位中美民间友好人士、学者、文艺工作者和青年学生代表齐聚北京，共赴一场跨越时空的友谊之约。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T13:22:16.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 67,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739755.shtml"
-    }
-   ],
-   "keywords": [
-    "2026",
-    "我们",
-    "们衢",
-    "衢州",
-    "州见",
-    "中美",
-    "美民",
-    "民间"
-   ]
-  },
-  {
-   "id": "t29",
-   "rank": 29,
-   "title": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪",
-   "url": "https://www.ithome.com/1/034/207.htm",
-   "summary": "IT之家 11 月 29 日消息，据央视新闻报道，11 月 29 日，记者从酒泉卫星发射中心了解到，目前东风着陆场各项准备工作已经就绪，将于近日迎接张志远、黎家盈、穆罕默德 · 齐尚 · 阿里 3 名航天员乘神舟二十三号载人飞船返回。 这将是东风着陆场首次迎回外籍航天员。 “这次搜救处置工作主要是在暗夜低温条件下开展，需重点做好现场的照明保暖工作。”酒泉卫星…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T11:44:00.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 67,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/207.htm"
-    }
-   ],
-   "keywords": [
-    "东风",
-    "风着",
-    "着陆",
-    "陆场",
-    "场将",
-    "将首",
-    "首次",
-    "次迎"
-   ]
-  },
-  {
-   "id": "t30",
-   "rank": 30,
-   "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
-   "url": "https://www.ithome.com/1/034/241.htm",
-   "summary": "IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。 IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。 据介绍，之前 Qo…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:48:38.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 85,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/241.htm"
-    }
-   ],
-   "keywords": [
-    "qoder",
-    "ide",
-    "v1.42",
-    "ios",
-    "阿里",
-    "手机",
-    "机远",
-    "远程"
-   ]
-  },
-  {
-   "id": "t31",
-   "rank": 31,
-   "title": "奥运冠军侯志慧：精神的力量能够推动人突破自我",
-   "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml",
-   "summary": "中新网北京11月29日电(记者 岳川)“中华体育精神是‘顽强拼搏’背后无数次‘再顶一下’的坚持，是‘科学求实’前提下拼尽全力却不盲目硬扛的清醒，更是一代代体育人薪火相传的‘为国争光’的信念与担当。”举重奥运冠军侯志慧这样阐述她对中华体育精神的理解。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:33:50.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 76,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739776.shtml"
-    }
-   ],
-   "keywords": [
-    "奥运",
-    "运冠",
-    "冠军",
-    "军侯",
-    "侯志",
-    "志慧",
-    "精神",
-    "神的"
-   ]
-  },
-  {
-   "id": "t32",
-   "rank": 32,
-   "title": "国际乒联混团世界杯成都开赛 中国队一日双赛轻松晋级",
-   "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
-   "summary": "中新社成都11月29日电 (王利文)2026年成都国际乒联混合团体世界杯(“成都混团世界杯”)29日开赛。中国队一日双赛，在小组赛中先后以8:1战胜巴西队、印度队，取得两连胜。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:31:34.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 76,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml"
-    }
-   ],
-   "keywords": [
-    "国际",
-    "际乒",
-    "乒联",
-    "联混",
-    "混团",
-    "团世",
-    "世界",
-    "界杯"
-   ]
-  },
-  {
-   "id": "t33",
-   "rank": 33,
-   "title": "Spanish election dominated by concerns over housing affordability",
-   "url": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
-   "summary": "Millions of Spaniards are voting Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first tim…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-11-29T14:20:45.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 79,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability"
-    }
-   ],
-   "keywords": [
-    "spanish",
-    "election",
-    "dominated",
-    "concerns",
-    "over",
-    "housing",
-    "affordability"
-   ]
-  },
-  {
-   "id": "t34",
-   "rank": 34,
-   "title": "冰雪季当心：寒冷环境警惕代谢“收支错位”",
-   "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076339.shtml",
-   "summary": "冬季冰雪运动、户外赏雪时不少人在户外不觉得饿，回到暖和屋里就想吃高热量食物，这种现象本质是人体体温调节优先级高于摄食调节，在激素、血液重新分布的共同作用下，能量消耗与食欲信号出现了时间差，从而形成代谢“收支错位”。在青海等高海拔地区，这一现象会更为明显。如何在低温环境下避免这种代谢“收支错位”？记者前往国家区域医疗中心(青海)西安交通大学第一附属医院青海医院…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:02:15.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 72,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076339.shtml"
-    }
-   ],
-   "keywords": [
-    "冰雪",
-    "雪季",
-    "季当",
-    "当心",
-    "寒冷",
-    "冷环",
-    "环境",
-    "境警"
-   ]
-  },
-  {
-   "id": "t35",
-   "rank": 35,
-   "title": "圭亚那：在“世界针灸周”遇见“中国”",
-   "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739768.shtml",
-   "summary": "中新网圭亚那乔治敦11月29日电 (林春茵 洪顾麒 周树林)一枚银针、一碟药膳、一只中药香囊、一套太极拳……近日，第22批中国援圭亚那医疗队在圭亚那首都乔治敦驻地举办“世界针灸周”主题文化交流活动。中国驻圭亚那大使杨扬、圭亚那大学孔子学院师生及当地外交、医疗等领域人士共襄盛举。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T14:00:40.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 72,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739768.shtml"
-    }
-   ],
-   "keywords": [
-    "圭亚",
-    "亚那",
-    "世界",
-    "界针",
-    "针灸",
-    "灸周",
-    "遇见",
-    "中国"
-   ]
-  },
-  {
-   "id": "t36",
-   "rank": 36,
-   "title": "第四届“中医药前沿交叉技术”博士后学术交流活动在漳州开幕",
-   "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml",
-   "summary": "中新网漳州11月29日电 (张金川 林昕蓉 杨婉真)11月29日，以“数智技术驱动中医药研究范式变革”为主题的第四届“中医药前沿交叉技术”博士后学术交流活动在福建漳州开幕。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T13:55:30.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 71,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml"
-    }
-   ],
-   "keywords": [
-    "第四",
-    "四届",
-    "中医",
-    "医药",
-    "药前",
-    "前沿",
-    "沿交",
-    "交叉"
-   ]
-  },
-  {
-   "id": "t37",
-   "rank": 37,
-   "title": "“人工智能+” 战略：一道加法题，云南怎么做？",
-   "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
-   "summary": "中新网昆明11月29日电 (记者 缪超 陈静)正在昆明召开的中国共产党云南省第十二次代表大会，把深入实施“人工智能+”战略写进未来五年“必须”做的规划中。观察这道题，云南拟从两端同时落笔：一端把绿电和矿产变成算力底座；另一端，让算力和智能体走进车间、飞向天空。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T13:36:51.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 68,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml"
-    }
-   ],
-   "keywords": [
-    "人工",
-    "工智",
-    "智能",
-    "战略",
-    "一道",
-    "道加",
-    "加法",
-    "法题"
-   ]
-  },
-  {
-   "id": "t38",
-   "rank": 38,
-   "title": "少数用户设备遭勒索病毒攻击：极空间私有云发布重要安全提醒，称务必检查并关闭 DMZ",
-   "url": "https://www.ithome.com/1/034/211.htm",
-   "summary": "IT之家 11 月 29 日消息，极空间私有云刚刚发布重要安全提醒：请务必检查并关闭 DMZ，切勿将设备直接暴露在公网！ 极空间私有云称，近期发现极少数用户设备遭勒索病毒攻击。排查后发现，出现问题的设备几乎 100% 都在路由器 / 光猫中开启了 DMZ，或者直接给设备配置了公网 IP，使整机直接暴露在了公网上。IT之家附自查流程、内容如下： 设备直接暴露在…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T12:22:30.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 71,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 26
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/211.htm"
-    }
-   ],
-   "keywords": [
-    "dmz",
-    "少数",
-    "数用",
-    "用户",
-    "户设",
-    "设备",
-    "备遭",
-    "遭勒"
-   ]
-  },
-  {
-   "id": "t39",
-   "rank": 39,
-   "title": "NixOS 26.11 系统发布：搭载 GNOME 51、KDE Plasma 6.8",
-   "url": "https://www.ithome.com/1/034/197.htm",
-   "summary": "IT之家 11 月 29 日消息，据科技媒体 Linuxiac 今天报道，NixOS 26.11 操作系统现已发布，搭载 GNOME 51 和 KDE Plasma 6.8 桌面环境，用户也可以安装 Cinnamon、Xfce、MATE、LXQt 等其他桌面环境。 IT之家从原报道获悉，NixOS 如今可在不运行后台守护进程的情况下使用 Nix，允许直接执行…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-11-29T10:46:46.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 62,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 38
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/034/197.htm"
-    }
-   ],
-   "keywords": [
-    "nixos",
-    "26.11",
-    "gnome",
-    "kde",
-    "plasma",
-    "6.8",
-    "系统",
-    "统发"
-   ]
-  },
-  {
-   "id": "t40",
-   "rank": 40,
-   "title": "Fatal Fury: City of the Wolves DLC character Reina launches December 17; Season 4 announced",
-   "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced",
-   "summary": "Fatal Fury: City of the Wolves Season 3 downloadable content character Reina from the Tekken …",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-11-29T15:48:37.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 93,
-    "authority": 60,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gematsu",
-     "name": "Gematsu",
-     "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
-    }
-   ],
-   "keywords": [
-    "fatal",
-    "fury",
-    "city",
-    "the",
-    "wolves",
-    "dlc",
-    "character",
-    "reina"
    ]
   }
  ]
