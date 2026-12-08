@@ -4,13 +4,13 @@
   "name": "热点聚合",
   "tagline": "中外要闻 · 游戏前线"
  },
- "generatedAt": "2026-12-07T15:02:06+00:00",
- "generatedAtMs": 1796655726767,
- "date": "2026-12-07",
+ "generatedAt": "2026-12-08T04:56:41+00:00",
+ "generatedAtMs": 1796705801814,
+ "date": "2026-12-08",
  "stats": {
   "total": 60,
   "sources": 16,
-  "sourcesOk": 13,
+  "sourcesOk": 15,
   "categories": {
    "china": 15,
    "world": 15,
@@ -41,185 +41,117 @@
   {
    "id": "t1",
    "rank": 1,
-   "title": "泰国曼谷及周边7府发布涨潮洪水预警",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744573.shtml",
-   "summary": "中新社曼谷12月7日电 (王茜 李映民)泰国国家水资源办公室7日发布预警称，受泰国湾及泰国南部东北季风影响，12月8日至15日，曼谷及周边7个府部分沿河低洼地区可能面临涨潮及河水上涨风险，相关部门要加强监测并做好防洪准备。",
-   "category": "world",
+   "title": "《枪火重生》DLC“月海弦音”12月8日正式发售",
+   "url": "https://www.gcores.com/articles/223234",
+   "summary": "2026年12月8日，冒险闯关FPS游戏《枪火重生》全新DLC“月海弦音”正式发售！两位新英雄与四把新武器同步登场，同日上线的本体免费更新还将带来全新大关“古燧烛洲”、全新BOSS与第九赛季“玄符造化”。 “月海弦音”首发购买可享9折优惠，同时游戏本体开启55折史低特惠。本DLC需在拥有《枪火重生》本体的基础上购买与游玩，各位玩家不妨趁首发优惠入手，与浪谣…",
+   "category": "game",
    "lang": "zh",
-   "publishedAt": "2026-12-07T14:56:45.000Z",
-   "heat": 64,
+   "publishedAt": "2026-12-08T04:00:00.000Z",
+   "heat": 65,
    "factors": {
-    "recency": 99,
-    "authority": 75,
+    "recency": 94,
+    "authority": 80,
     "coverage": 0,
-    "signal": 48
+    "signal": 56
    },
    "sources": [
     {
-     "id": "chinanews-world",
-     "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744573.shtml"
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223234"
     }
    ],
    "keywords": [
-    "泰国",
-    "国曼",
-    "曼谷",
-    "谷及",
-    "及周",
-    "周边",
-    "府发",
-    "发布"
+    "dlc",
+    "枪火",
+    "火重",
+    "重生",
+    "月海",
+    "海弦",
+    "弦音",
+    "日正"
    ]
   },
   {
    "id": "t2",
    "rank": 2,
-   "title": "中国科学院发布网传“游客有偿进入‘中国天眼’基地参观”调查结果",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744550.shtml",
-   "summary": "中新社北京12月7日电 中国科学院7日通过官网发布情况通报称，今年10月10日，有网民反映游客付费入住特定酒店可进入“中国天眼”基地参观，引起广泛关注，该院迅速成立调查工作组赴现场核查。",
-   "category": "china",
+   "title": "《天外世界2》“保证产生副作用”DLC发售宣传视频",
+   "url": "https://www.ign.com.cn/the-outer-worlds-2/64550/tian-wai-shi-jie-2-bao-zheng-chan-sheng-fu-zuo-yong-dlcfa-shou-xuan-chuan-shi-pin",
+   "summary": "这注定不会顺风顺水的 《天外世界2》“保证产生副作用（Side Effects Guaranteed）”DLC将讲述一群惶恐不安的保护国臣民正在挣扎求生，而另一帮道德存疑的法外之徒正在争夺权力的故事。这注定不会顺风顺水的，对吧？这套叙事DLC共分为两部分，“保证产生副作用”是其中的第一部分，其剧情也会对第二部分产生影响。DLC现正在PS5、XBOX Seri…",
+   "category": "game",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:59:30.000Z",
-   "heat": 61,
+   "publishedAt": "2026-12-08T02:52:11.000Z",
+   "heat": 62,
    "factors": {
-    "recency": 89,
-    "authority": 80,
+    "recency": 87,
+    "authority": 75,
     "coverage": 0,
-    "signal": 44
+    "signal": 56
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744550.shtml"
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/the-outer-worlds-2/64550/tian-wai-shi-jie-2-bao-zheng-chan-sheng-fu-zuo-yong-dlcfa-shou-xuan-chuan-shi-pin"
     }
    ],
    "keywords": [
-    "中国",
-    "国科",
-    "科学",
-    "学院",
-    "院发",
-    "发布",
-    "布网",
-    "网传"
+    "dlc",
+    "天外",
+    "外世",
+    "世界",
+    "保证",
+    "证产",
+    "产生",
+    "生副"
    ]
   },
   {
    "id": "t3",
    "rank": 3,
-   "title": "中国首次为重复使用火箭立标准",
-   "url": "https://www.jiemian.com/article/15418218.html",
-   "summary": "重复使用运载火箭是发展新质生产力、建设航天强国的关键基础设施。",
-   "category": "china",
+   "title": "《战锤40K：暗潮》“见习修女”发售宣传视频",
+   "url": "https://www.ign.com.cn/w40kdarktide/64546/zhan-chui-40kan-chao-jian-xi-xiu-nu-fa-shou-xuan-chuan-shi-pin",
+   "summary": "击溃一切胆敢反抗神皇之人 见习修女严阵以待，誓要击溃一切胆敢反抗神皇之人。这些信仰坚定、使命神圣、满怀正义狂热的战士，将把祂的怒火降在不信者身上。她们虽尚未获准成为战斗修女会的正式修女，但地位从来不是衡量她们力量的标准。《战锤40K：暗潮》“见习修女”DLC现已推出。",
+   "category": "game",
    "lang": "zh",
-   "publishedAt": "2026-12-07T14:46:06.000Z",
-   "heat": 60,
+   "publishedAt": "2026-12-08T02:51:57.000Z",
+   "heat": 62,
    "factors": {
-    "recency": 97,
-    "authority": 70,
+    "recency": 87,
+    "authority": 75,
     "coverage": 0,
-    "signal": 36
+    "signal": 56
    },
    "sources": [
     {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15418218.html"
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/w40kdarktide/64546/zhan-chui-40kan-chao-jian-xi-xiu-nu-fa-shou-xuan-chuan-shi-pin"
     }
    ],
    "keywords": [
-    "中国",
-    "国首",
-    "首次",
-    "次为",
-    "为重",
-    "重复",
-    "复使",
-    "使用"
+    "40k",
+    "战锤",
+    "暗潮",
+    "见习",
+    "习修",
+    "修女",
+    "发售",
+    "售宣"
    ]
   },
   {
    "id": "t4",
    "rank": 4,
-   "title": "微软大幅调整 Win11 笔记本现代待机，承认“自适应休眠”此前表现不佳",
-   "url": "https://www.ithome.com/1/038/298.htm",
-   "summary": "IT之家 12 月 7 日消息，据科技媒体 Windows Central 今天报道，微软已全面调整 Win11 笔记本合盖后的运行机制，让笔记本不使用时能更可靠地进入睡眠状态，获得更好的电池续航表现。 微软近期宣布，针对 Windows 11 睡眠机制的改进现已开始向所有用户推送。此次调整让运行最新版 Windows 的笔记本能更可靠地从睡眠状态唤醒，合上…",
+   "title": "发售 5 年后，谷歌正式终止 Pixel 6 / 6 Pro 手机软件更新支持",
+   "url": "https://www.ithome.com/1/038/487.htm",
+   "summary": "IT之家 12 月 8 日消息，Pixel 6 和 Pixel 6 Pro 是谷歌首批搭载自研 Tensor 芯片的手机，也是最早承诺五年更新支持的机型，不过最初仅包含安全更新；2024 年，谷歌把它们连同 Pixel Fold、Pixel 7 系列的系统大版本更新期限一并延长到五年。 IT之家注意到，本周谷歌支持页面已经把这两款机型归入“不再接收 Andr…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T14:34:51.000Z",
-   "heat": 60,
+   "publishedAt": "2026-12-08T04:16:34.000Z",
+   "heat": 61,
    "factors": {
-    "recency": 97,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/298.htm"
-    }
-   ],
-   "keywords": [
-    "win11",
-    "微软",
-    "软大",
-    "大幅",
-    "幅调",
-    "调整",
-    "笔记",
-    "记本"
-   ]
-  },
-  {
-   "id": "t5",
-   "rank": 5,
-   "title": "“一带一路·七彩云南”汽车拉力赛收官 跨四国行程逾7000公里",
-   "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744567.shtml",
-   "summary": "中新网西双版纳12月7日电 (杨睿)第九届“一带一路·七彩云南”汽车拉力赛7日在云南省西双版纳州收官。19天来，38辆参赛车辆、110名参赛人员从昆明出发，途经中国、老挝、泰国、马来西亚四国，总行程约7000公里。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:29:25.000Z",
-   "heat": 60,
-   "factors": {
-    "recency": 94,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744567.shtml"
-    }
-   ],
-   "keywords": [
-    "7000",
-    "一带",
-    "带一",
-    "一路",
-    "七彩",
-    "彩云",
-    "云南",
-    "汽车"
-   ]
-  },
-  {
-   "id": "t6",
-   "rank": 6,
-   "title": "小米手表 6 预热：支持连续手势操控、新增每日状态评估，12 月 10 日发布",
-   "url": "https://www.ithome.com/1/038/294.htm",
-   "summary": "IT之家 12 月 7 日消息，小米手表 6 将于 12 月 10 日晚 7 点发布，官方现已公布新品部分规格。 据介绍，新品采用高端材质、先进工艺打造，包括航天级钛金属中框、人工蓝宝石玻璃，LIPO 封装工艺带来 1.46mm 超窄边。 功能上，新品带来系统级交互升级，常用功能一步直达；左滑直达组件中心，右滑查看智能摘要；连续手势操控，单手轻松启用表端功能…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:15:33.000Z",
-   "heat": 60,
-   "factors": {
-    "recency": 94,
+    "recency": 95,
     "authority": 75,
     "coverage": 0,
     "signal": 38
@@ -228,139 +160,270 @@
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/294.htm"
+     "url": "https://www.ithome.com/1/038/487.htm"
     }
    ],
    "keywords": [
-    "小米",
-    "米手",
-    "手表",
-    "预热",
-    "支持",
-    "持连",
-    "连续",
-    "续手"
+    "pixel",
+    "pro",
+    "发售",
+    "年后",
+    "谷歌",
+    "歌正",
+    "正式",
+    "式终"
    ]
   },
   {
-   "id": "t7",
-   "rank": 7,
-   "title": "宋涛会见2026两岸企业家峰会年会与会台湾企业家代表",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744563.shtml",
-   "summary": "中新社厦门12月7日电 中共中央台办、国务院台办主任宋涛7日在福建厦门会见2026两岸企业家峰会年会与会台湾企业家代表。",
+   "id": "t5",
+   "rank": 5,
+   "title": "海光信息本月将发布国产高端GPU深算四号，性能有望对标海外大厂旗舰产品",
+   "url": "https://www.jiemian.com/article/15421061.html",
+   "summary": "",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:39:28.000Z",
+   "publishedAt": "2026-12-08T04:38:40.000Z",
    "heat": 60,
    "factors": {
-    "recency": 85,
-    "authority": 80,
+    "recency": 97,
+    "authority": 70,
     "coverage": 0,
-    "signal": 48
+    "signal": 36
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744563.shtml"
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15421061.html"
     }
    ],
    "keywords": [
-    "2026",
-    "宋涛",
-    "涛会",
-    "会见",
-    "两岸",
-    "岸企",
-    "企业",
-    "业家"
+    "gpu",
+    "海光",
+    "光信",
+    "信息",
+    "息本",
+    "本月",
+    "月将",
+    "将发"
    ]
   },
   {
-   "id": "t8",
-   "rank": 8,
-   "title": "中国科学院通报“中国天眼”付费参观：全面停止有偿参观，15 人被处理",
-   "url": "https://www.ithome.com/1/038/272.htm",
-   "summary": "IT之家 12 月 7 日消息，据央视新闻报道，今天，中国科学院发布情况通报。 今年 10 月 10 日，有网民反映游客付费入住特定酒店可进入“中国天眼”基地参观，引起广泛关注。中国科学院高度重视，迅速成立调查工作组赴现场核查。 经查，国家天文台管理监督失职，所属天宇公司违规允许游客有偿进入“中国天眼”基地参观。“中国天眼”基地办公室执行参观审批、安检制度不…",
-   "category": "tech",
+   "id": "t6",
+   "rank": 6,
+   "title": "《火焰纹章：万缕千丝》第2弹新增内容将于12月16日发布",
+   "url": "https://www.gcores.com/articles/223240",
+   "summary": "任天堂宣布，《火焰纹章：万缕千丝》第2弹新增内容将于12月16日发布。免费更新1.2.0版本也将同步上线，未购买扩充票的玩家同样可以体验免费更新内容。 付费扩充票第2弹内容 在挑战魔神霸罗尔的救世篇中，玩家可以将统治鞑古扎之地的3位神祇纳为同伴。这些神祇受到等级固定、兵种固定以及无法使用据点设施等限制，但拥有相应的战斗实力。 星与航海之神欧若拉会在玩家通关救…",
+   "category": "game",
    "lang": "zh",
-   "publishedAt": "2026-12-07T12:30:20.000Z",
+   "publishedAt": "2026-12-08T01:10:00.000Z",
    "heat": 60,
    "factors": {
-    "recency": 82,
-    "authority": 75,
+    "recency": 78,
+    "authority": 80,
     "coverage": 0,
     "signal": 56
    },
    "sources": [
     {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/272.htm"
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223240"
     }
    ],
    "keywords": [
-    "中国",
-    "国科",
-    "科学",
-    "学院",
-    "院通",
-    "通报",
-    "国天",
-    "天眼"
+    "火焰",
+    "焰纹",
+    "纹章",
+    "万缕",
+    "缕千",
+    "千丝",
+    "弹新",
+    "新增"
+   ]
+  },
+  {
+   "id": "t7",
+   "rank": 7,
+   "title": "《守望先锋》第六赛季“逐风探影”上线预告",
+   "url": "https://www.ign.com.cn/swxfgame/64549/shou-wang-xian-feng-di-liu-sai-ji-zhu-feng-tan-ying-shang-xian-yu-gao",
+   "summary": "与全新输出英雄哈德逊一同追寻真相 与全新输出英雄哈德逊一同追寻真相，参与“雪国谜境”主题活动，畅玩回归的“魔法淘气包仙境”！更有6v6职责预选竞技比赛、焕新升级的暴雪世界，以及全新神话皮肤与神话武器皮肤等你体验。《守望先锋》第六赛季“逐风探影”将于12月9日上线。",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T02:52:07.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 87,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 44
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/swxfgame/64549/shou-wang-xian-feng-di-liu-sai-ji-zhu-feng-tan-ying-shang-xian-yu-gao"
+    }
+   ],
+   "keywords": [
+    "守望",
+    "望先",
+    "先锋",
+    "第六",
+    "六赛",
+    "赛季",
+    "逐风",
+    "风探"
+   ]
+  },
+  {
+   "id": "t8",
+   "rank": 8,
+   "title": "点击解谜游戏《老奶奶侦探社》定于27年3月4日发售",
+   "url": "https://www.gcores.com/articles/223243",
+   "summary": "由法国独立游戏团队Team Empreintes 开发的点击解谜游戏《老奶奶侦探社》定于2027年3月4日发售。在这款主打银发族与下午茶的零命案侦探游戏中，暗中调查街坊邻居，摸清大家的底细和职业，揪出所有深藏的秘密。 观察与推理 闲坐窗前观察街景，拍下过往路人，追踪可疑行径并收集线索，借此推断大家的身份、职业以及邻里间的错综关系。最重要的是……查明那些紧闭的…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T00:55:00.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 76,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 56
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223243"
+    }
+   ],
+   "keywords": [
+    "点击",
+    "击解",
+    "解谜",
+    "谜游",
+    "游戏",
+    "老奶",
+    "奶奶",
+    "奶侦"
    ]
   },
   {
    "id": "t9",
    "rank": 9,
-   "title": "安徽省人大常委会原党组成员、秘书长杜延安被“双开”",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744530.shtml",
-   "summary": "中新网合肥12月7日电 (记者 赵强)据安徽纪检监察网7日消息，日前，经中共安徽省委批准，安徽省纪委监委对省人大常委会原党组成员、秘书长杜延安严重违纪违法问题进行了立案审查调查。",
-   "category": "china",
+   "title": "《塔罗斯的法则3》定于27年3月12日发售",
+   "url": "https://www.gcores.com/articles/223242",
+   "summary": "《塔罗斯的法则3》定于2027年3月12日发售。作为三部曲的终章，塔罗斯原班创作团队（约拿·基拉泽斯，维蕾娜·基拉泽斯和汤姆·朱伯特）将会带来一场以角色为中心的生命、死亡与崇高之旅，邀请玩家踏上这段充满哲思的道路。 本作中，玩家仿佛从一场纷乱的梦中醒来，发现自己身处一个奇异而矛盾的世界：神殿摇摇欲坠，科学前哨已被废弃，这里就是“异域”，物理法则在这里已经完全…",
+   "category": "game",
    "lang": "zh",
-   "publishedAt": "2026-12-07T12:30:32.000Z",
+   "publishedAt": "2026-12-08T00:45:00.000Z",
    "heat": 59,
    "factors": {
-    "recency": 75,
-    "authority": 75,
-    "coverage": 57,
-    "signal": 18
+    "recency": 76,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 56
    },
    "sources": [
     {
-     "id": "chinanews-china",
-     "name": "中新网·国内",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744530.shtml"
-    },
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15418684.html"
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223242"
     }
    ],
    "keywords": [
-    "安徽",
-    "徽省",
-    "省人",
-    "人大",
-    "大常",
-    "常委",
-    "委会",
-    "会原"
+    "塔罗",
+    "罗斯",
+    "斯的",
+    "的法",
+    "法则",
+    "定于",
+    "日发",
+    "发售"
    ]
   },
   {
    "id": "t10",
    "rank": 10,
-   "title": "2026年开放数据状况报告：个人选择及工作环境均影响数据共享",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml",
-   "summary": "中新网北京12月7日电 (记者 孙自法)国际科研出版机构施普林格·自然12月7日向媒体通报说，近日发布的《2026年开放数据状况报告：将进展转化为社群实践》认为，个人选择及工作环境均影响数据共享。",
+   "title": "习语丨“让中华优秀传统文化成为文艺创新的重要源泉”",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744748.shtml",
+   "summary": "“学古不泥古、破法不悖法，让中华优秀传统文化成为文艺创新的重要源泉”。习近平总书记高度重视文艺工作，多次寄语文艺工作者。谆谆话语，饱含期待。(人民日报客户端原创新闻作品)",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-07T14:32:17.000Z",
+   "publishedAt": "2026-12-08T04:38:10.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744748.shtml"
+    }
+   ],
+   "keywords": [
+    "习语",
+    "语丨",
+    "让中",
+    "中华",
+    "华优",
+    "优秀",
+    "秀传",
+    "传统"
+   ]
+  },
+  {
+   "id": "t11",
+   "rank": 11,
+   "title": "又一只“肉签”来了！猎奇智能涨397%，中一签赚超19万元",
+   "url": "https://www.jiemian.com/article/15420202.html",
+   "summary": "从全年市场整体情况看，A股新股上市首日的赚钱效应正处于近年高位。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:23:30.000Z",
    "heat": 58,
    "factors": {
     "recency": 94,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 34
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15420202.html"
+    }
+   ],
+   "keywords": [
+    "397",
+    "又一",
+    "一只",
+    "肉签",
+    "来了",
+    "猎奇",
+    "奇智",
+    "智能"
+   ]
+  },
+  {
+   "id": "t12",
+   "rank": 12,
+   "title": "前三季度上海可数字化交付服务贸易进出口总额超900亿美元",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744747.shtml",
+   "summary": "中新社上海12月8日电 (记者 姜煜)上海市商务委员会主任申卫华8日透露，今年前三季度，上海可数字化交付服务贸易进出口总额达905.1亿美元，同比增长6.5%，延续稳健上行态势。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:19:00.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 93,
     "authority": 80,
     "coverage": 0,
     "signal": 22
@@ -369,63 +432,131 @@
     {
      "id": "chinanews",
      "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml"
+     "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744747.shtml"
     }
    ],
    "keywords": [
-    "2026",
-    "年开",
-    "开放",
-    "放数",
-    "数据",
-    "据状",
-    "状况",
-    "况报"
+    "900",
+    "前三",
+    "三季",
+    "季度",
+    "度上",
+    "上海",
+    "海可",
+    "可数"
    ]
   },
   {
-   "id": "t11",
-   "rank": 11,
-   "title": "江西赣州全南一企业被指偷排稀土废液入桃江？官方通报",
-   "url": "https://www.jiemian.com/article/15418820.html",
-   "summary": "全南县生态环境局通报：12月7日，有网民反映我县一企业涉嫌偷排问题。我们立即会同该网民一起前往现场执法检查，并在第一时间成立了由全南县生态环境局、公安局、水利局、工业园区管委会等部门组成的联合调查组进行调查处置。目前，相关涉嫌人员已被控制，偷排行为已被制止，涉案车辆已被查扣，后续将根据调查结果依法依规严肃处理，并将举一反三开展集中整治，严防类似问题再次发生。…",
+   "id": "t13",
+   "rank": 13,
+   "title": "今年前11月两岸进出口贸易额同比增32.7%",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744745.shtml",
+   "summary": "中新社北京12月8日电 海关总署8日公布的最新统计数据显示，今年前11个月，大陆与台湾进出口贸易额同比增长32.7%，内地与香港进出口贸易额同比增长54.5%。",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-07T14:12:23.000Z",
+   "publishedAt": "2026-12-08T04:18:56.000Z",
    "heat": 58,
    "factors": {
-    "recency": 91,
+    "recency": 93,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744745.shtml"
+    }
+   ],
+   "keywords": [
+    "32.7",
+    "今年",
+    "年前",
+    "月两",
+    "两岸",
+    "岸进",
+    "进出",
+    "出口"
+   ]
+  },
+  {
+   "id": "t14",
+   "rank": 14,
+   "title": "韩国发布公共机构招考防AI作弊指南",
+   "url": "https://www.jiemian.com/article/15421018.html",
+   "summary": "近期，韩国发生多起在全国性考试中利用人工智能（AI）工具作弊事件，引发各界广泛担忧。韩国企划财政部7日发布《公共机构考试防AI作弊指南》，以加强防范公共机构招聘流程中的作弊行为。据韩联社报道，这份指南涉及招聘流程各阶段，包括考试前和考试后的相关措施，并结合了各机构的具体情况。指南在发布后立即生效。（新华社）",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:17:43.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 93,
     "authority": 70,
     "coverage": 0,
-    "signal": 40
+    "signal": 36
    },
    "sources": [
     {
      "id": "jiemian",
      "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15418820.html"
+     "url": "https://www.jiemian.com/article/15421018.html"
     }
    ],
    "keywords": [
-    "江西",
-    "西赣",
-    "赣州",
-    "州全",
-    "全南",
-    "南一",
-    "一企",
-    "企业"
+    "韩国",
+    "国发",
+    "发布",
+    "布公",
+    "公共",
+    "共机",
+    "机构",
+    "构招"
    ]
   },
   {
-   "id": "t12",
-   "rank": 12,
-   "title": "SQLite 已发布最后一个纯人工编写版本，项目将引入 AI 协作",
-   "url": "https://www.ithome.com/1/038/289.htm",
-   "summary": "IT之家 12 月 7 日消息，SQLite 作者 Richard Hipp 上周接受 HackerNoon 专访时表示，2026 年 10 月 16 日发布的 SQLite 3.54.1，是最后一个纯人类编写的 SQLite，未来他们的开发工作将引入 AI 模型协助。 据官方发布说明，SQLite 3.54.1 本身是一个小修复版本，主要解决了 32 位构…",
+   "id": "t15",
+   "rank": 15,
+   "title": "粉丝们希望《GTA 6》做出的改动",
+   "url": "https://www.ign.com.cn/grand-theft-auto-6/64557/fen-si-men-xi-wang-gta-6-zuo-chu-de-gai-dong",
+   "summary": "愿望清单",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:53:18.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/grand-theft-auto-6/64557/fen-si-men-xi-wang-gta-6-zuo-chu-de-gai-dong"
+    }
+   ],
+   "keywords": [
+    "gta",
+    "粉丝",
+    "丝们",
+    "们希",
+    "希望",
+    "做出",
+    "出的",
+    "的改"
+   ]
+  },
+  {
+   "id": "t16",
+   "rank": 16,
+   "title": "季报提交期限临近，消息称英伟达部分董事会成员倾向再度延期",
+   "url": "https://www.ithome.com/1/038/430.htm",
+   "summary": "IT之家 12 月 8 日消息，据 Semafor 报道，知情人士透露，英伟达的部分董事会成员对赶在监管期限前提交公司延迟的季度申报文件持谨慎态度，他们更愿意花更多时间，彻底解决围绕公司财务报告和内部控制的一系列质疑。 部分知情人士称，英伟达财务团队仍在赶工，目前预估当地时间周三完成申报；但整个流程尚有变数，最终文件仍在拟定中。 需要调整的范围尚未确定，可能…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:32:19.000Z",
+   "publishedAt": "2026-12-08T03:29:40.000Z",
    "heat": 58,
    "factors": {
     "recency": 89,
@@ -437,63 +568,131 @@
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/289.htm"
+     "url": "https://www.ithome.com/1/038/430.htm"
     }
    ],
    "keywords": [
-    "sqlite",
-    "已发",
-    "发布",
-    "布最",
-    "最后",
-    "后一",
-    "一个",
-    "个纯"
+    "季报",
+    "报提",
+    "提交",
+    "交期",
+    "期限",
+    "限临",
+    "临近",
+    "消息"
    ]
   },
   {
-   "id": "t13",
-   "rank": 13,
-   "title": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命",
-   "url": "https://www.ithome.com/1/038/278.htm",
-   "summary": "IT之家 12 月 7 日消息，12 月 7 日，SpaceX 在提交给美国证券交易委员会的文件中披露，公司董事会特别委员会此前一直在评估与特斯拉潜在合并的可能性，但双方经过讨论后，未能就交易价格及其他条款达成一致。因此，特别委员会决定终止对与特斯拉合并方案的评估，SpaceX 董事会已解散该委员会。 SpaceX 表示，公司将继续专注于执行独立运营的战略与…",
+   "id": "t17",
+   "rank": 17,
+   "title": "昔日“技术旗舰”落幕，宝马 iX 纯电 SUV 本月结束生产",
+   "url": "https://www.ithome.com/1/038/489.htm",
+   "summary": "IT之家 12 月 8 日消息，当地时间 7 日，宝马发言人向外媒 BMW BLOG 确认，iX 将于本月结束生产。目前，（海外市场）经销商仍有少量现车可供购买，不过不再接受新订单。 在欧洲多个市场，消费者已无法在线选配 iX。此前，宝马宣布停止接受美国市场的 iX 新订单，该车型也随之退出美国市场。欧洲消费者目前仍有机会买到 iX，选择仅限经销商现车。 报…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T12:43:21.000Z",
-   "heat": 58,
+   "publishedAt": "2026-12-08T04:31:48.000Z",
+   "heat": 57,
    "factors": {
-    "recency": 84,
+    "recency": 97,
     "authority": 75,
     "coverage": 0,
-    "signal": 46
+    "signal": 18
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/278.htm"
+     "url": "https://www.ithome.com/1/038/489.htm"
     }
    ],
    "keywords": [
-    "spacex",
-    "3.5",
-    "回应",
-    "与特",
-    "特斯",
-    "斯拉",
-    "万亿",
-    "亿美"
+    "suv",
+    "昔日",
+    "技术",
+    "术旗",
+    "旗舰",
+    "落幕",
+    "宝马",
+    "纯电"
    ]
   },
   {
-   "id": "t14",
-   "rank": 14,
-   "title": "AG600“鲲龙”亮相第十六届中国航展开展投水演示",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744548.shtml",
-   "summary": "中新网广东珠海12月7日电 (记者 邓媛雯)第十六届中国国际航空航天博览会7日在广东珠海开幕，由中国自主研发的大型水陆两栖飞机AG600“鲲龙”亮相本届航展，在航展期间开展投水演示，展示优异的低空低速性能与灭火任务系统效能。",
+   "id": "t18",
+   "rank": 18,
+   "title": "中国冰岛建交55周年：两张合影见证中冰民间友谊",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744738.shtml",
+   "summary": "中新社成都12月8日电 题：中国冰岛建交55周年：两张合影见证中冰民间友谊",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:58:39.000Z",
+   "publishedAt": "2026-12-08T04:13:52.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 92,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744738.shtml"
+    }
+   ],
+   "keywords": [
+    "中国",
+    "国冰",
+    "冰岛",
+    "岛建",
+    "建交",
+    "周年",
+    "两张",
+    "张合"
+   ]
+  },
+  {
+   "id": "t19",
+   "rank": 19,
+   "title": "万斯回应美军机坠毁：美国尚未进入大规模作战行动阶段",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744712.shtml",
+   "summary": "中新网12月8日电 据路透社报道，美国副总统万斯当地时间7日表示，美国空军一架F-16战机4日在霍尔木兹海峡附近坠毁，显示该地区活动有所加剧，但美国“目前尚未进入大规模作战行动阶段”。",
+   "category": "world",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:09:35.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 85,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "chinanews-world",
+     "name": "中新网·国际",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744712.shtml"
+    }
+   ],
+   "keywords": [
+    "万斯",
+    "斯回",
+    "回应",
+    "应美",
+    "美军",
+    "军机",
+    "机坠",
+    "坠毁"
+   ]
+  },
+  {
+   "id": "t20",
+   "rank": 20,
+   "title": "都市开放世界RPG 《无限大》公开8分钟实机演示，PS5版同步开放预约",
+   "url": "https://www.gcores.com/articles/223252",
+   "summary": "网易游戏与Naked Rain 工作室于2026 年12 月8 日公开《无限大》全新8分钟实机玩法演示，带领玩家深入探索独具特色的都市开放世界。在全球玩家的高度期待下，《无限大》全球预约人数已突破2500万，热度持续攀升。游戏将于2027 年1 月15 日在PlayStation 5、PC 及行动平台推出。 PlayStation 5 版本现已开放预购，预购…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:05:10.000Z",
    "heat": 57,
    "factors": {
     "recency": 88,
@@ -503,238 +702,136 @@
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744548.shtml"
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223252"
     }
    ],
    "keywords": [
-    "ag600",
-    "鲲龙",
-    "亮相",
-    "相第",
-    "第十",
-    "十六",
-    "六届",
-    "届中"
-   ]
-  },
-  {
-   "id": "t15",
-   "rank": 15,
-   "title": "新版冷热饮水机国家标准发布，新增即热式饮水机升温时间考核等",
-   "url": "https://www.ithome.com/1/038/285.htm",
-   "summary": "IT之家 12 月 7 日消息，市场监管总局今日发文称，冷热饮水机凭借安装灵活、取水便捷的优势，市场规模稳步增长。近日，市场监管总局（国家标准委）修订发布《冷热饮水机》（GB/T 22090—2026）国家标准，规定了冷热饮水机的性能要求和试验方法，将推动产品提质升级，持续改善消费体验。IT之家附主要内容如下： 强化产品核心性能。更新热水、冷水出水温度指标…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T13:10:17.000Z",
-   "heat": 57,
-   "factors": {
-    "recency": 86,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/285.htm"
-    }
-   ],
-   "keywords": [
-    "新版",
-    "版冷",
-    "冷热",
-    "热饮",
-    "饮水",
-    "水机",
-    "机国",
-    "国家"
-   ]
-  },
-  {
-   "id": "t16",
-   "rank": 16,
-   "title": "特斯拉与SpaceX终止合并谈判 特斯拉盘前一度跌约9%",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744460.shtml",
-   "summary": "中新网12月7日电 据美国《华尔街日报》、英国《卫报》等外媒报道，特斯拉与SpaceX未能就潜在业务合并的相关条款达成一致，分歧涉及估值等问题。",
-   "category": "world",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T12:28:59.000Z",
-   "heat": 57,
-   "factors": {
-    "recency": 79,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 48
-   },
-   "sources": [
-    {
-     "id": "chinanews-world",
-     "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744460.shtml"
-    }
-   ],
-   "keywords": [
-    "spacex",
-    "特斯",
-    "斯拉",
-    "拉与",
-    "终止",
-    "止合",
-    "合并",
-    "并谈"
-   ]
-  },
-  {
-   "id": "t17",
-   "rank": 17,
-   "title": "第四届海峡两岸美食嘉年华活动在福建沙县启动",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744572.shtml",
-   "summary": "中新社福建沙县12月7日电 (雷朝良)第四届海峡两岸美食嘉年华活动7日晚在福建省三明市沙县区启动。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:37:38.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 95,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744572.shtml"
-    }
-   ],
-   "keywords": [
-    "第四",
-    "四届",
-    "届海",
-    "海峡",
-    "峡两",
-    "两岸",
-    "岸美",
-    "美食"
-   ]
-  },
-  {
-   "id": "t18",
-   "rank": 18,
-   "title": "香港与白俄罗斯签署刑事事宜相互法律协助协定",
-   "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744571.shtml",
-   "summary": "中新社香港12月7日电 香港特区政府保安局7日与白俄罗斯司法部在香港签署关于刑事事宜相互法律协助的协定。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:36:19.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 95,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744571.shtml"
-    }
-   ],
-   "keywords": [
-    "香港",
-    "港与",
-    "与白",
-    "白俄",
-    "俄罗",
-    "罗斯",
-    "斯签",
-    "签署"
-   ]
-  },
-  {
-   "id": "t19",
-   "rank": 19,
-   "title": "尽量替代老头乐！崔东树建议推出经济型电动车标准和C7驾照",
-   "url": "https://www.jiemian.com/article/15417957.html",
-   "summary": "崔东树认为，微型和小型纯电车不是“低端”的代名词，它是解决城市乡村通勤痛点的最优解。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:23:00.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 93,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 26
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15417957.html"
-    }
-   ],
-   "keywords": [
-    "尽量",
-    "量替",
-    "替代",
-    "代老",
-    "老头",
-    "头乐",
-    "崔东",
-    "东树"
-   ]
-  },
-  {
-   "id": "t20",
-   "rank": 20,
-   "title": "古代中国“达人秀”在中国国家博物馆“上演”",
-   "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213177.shtml",
-   "summary": "",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:18:32.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 92,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213177.shtml"
-    }
-   ],
-   "keywords": [
-    "古代",
-    "代中",
-    "中国",
-    "达人",
-    "人秀",
-    "在中",
-    "国国",
-    "国家"
+    "rpg",
+    "ps5",
+    "都市",
+    "市开",
+    "开放",
+    "放世",
+    "世界",
+    "无限"
    ]
   },
   {
    "id": "t21",
    "rank": 21,
-   "title": "全球在研商载最大货运无人机“亮相”中国航展",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744565.shtml",
-   "summary": "中新社广东珠海12月7日电 (记者 阮煜琳)中国国产大型货运无人机重明100(CM100)样机揭幕式7日在位于珠海的第十六届中国国际航空航天博览会(中国航展)现场举行。",
+   "title": "特朗普：永远不会忘记日本偷袭珍珠港",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
+   "summary": "中新网12月8日电 综合报道，85年前的12月7日，日本偷袭美国海军基地珍珠港，并同时对东南亚多地发动攻击，太平洋战争全面爆发。当地时间7日，美国总统特朗普就日本偷袭美国珍珠港在社交媒体发文称，永远不会忘记85年前遭遇的这一惨烈袭击。",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-07T14:11:36.000Z",
+   "publishedAt": "2026-12-08T04:41:02.000Z",
    "heat": 56,
    "factors": {
-    "recency": 91,
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml"
+    }
+   ],
+   "keywords": [
+    "特朗",
+    "朗普",
+    "永远",
+    "远不",
+    "不会",
+    "会忘",
+    "忘记",
+    "记日"
+   ]
+  },
+  {
+   "id": "t22",
+   "rank": 22,
+   "title": "天天学习｜十年嘱托的深沉回响",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744750.shtml",
+   "summary": "｜天天学习｜“文艺是国民精神所发的火光，同时也是引导国民精神的前途的灯火。”2016年，在中国文联十大、中国作协九大开幕式上，习近平总书记援引鲁迅先生的这一论断，对广大文艺工作者提出四点殷切希望——",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:38:14.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744750.shtml"
+    }
+   ],
+   "keywords": [
+    "天天",
+    "天学",
+    "学习",
+    "十年",
+    "年嘱",
+    "嘱托",
+    "托的",
+    "的深"
+   ]
+  },
+  {
+   "id": "t23",
+   "rank": 23,
+   "title": "时政微观察丨为人民抒怀 为时代放歌",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744744.shtml",
+   "summary": "文化是民族的精神命脉，文艺是时代的号角。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:38:02.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744744.shtml"
+    }
+   ],
+   "keywords": [
+    "时政",
+    "政微",
+    "微观",
+    "观察",
+    "察丨",
+    "丨为",
+    "为人",
+    "人民"
+   ]
+  },
+  {
+   "id": "t24",
+   "rank": 24,
+   "title": "台湾青年的武汉“茶”事与幸事",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744742.shtml",
+   "summary": "中新社武汉12月8日电 题：台湾青年的武汉“茶”事与幸事",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:14:06.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 92,
     "authority": 80,
     "coverage": 0,
     "signal": 18
@@ -743,202 +840,506 @@
     {
      "id": "chinanews",
      "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744565.shtml"
+     "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744742.shtml"
     }
    ],
    "keywords": [
-    "全球",
-    "球在",
-    "在研",
-    "研商",
-    "商载",
-    "载最",
-    "最大",
-    "大货"
-   ]
-  },
-  {
-   "id": "t22",
-   "rank": 22,
-   "title": "浙江12月最高气温纪录连续三天改写",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744561.shtml",
-   "summary": "中新网杭州12月7日电(记者 王逸飞)7日是大雪节气，浙江的气温却依然延续了冲高势头。该省有43地打破当地12月最高气温纪录，其中台州仙居达33.7℃，该省12月最高气温纪录连续三天被刷新。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:07:22.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 90,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744561.shtml"
-    }
-   ],
-   "keywords": [
-    "浙江",
-    "月最",
-    "最高",
-    "高气",
-    "气温",
-    "温纪",
-    "纪录",
-    "录连"
-   ]
-  },
-  {
-   "id": "t23",
-   "rank": 23,
-   "title": "河北宽城：雪后的“水下长城”有多美？",
-   "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744533.shtml",
-   "summary": "12月7日，河北省承德市宽城满族自治县境内的潘家口水库，一段独特的水下长城在皑皑白雪映衬下尽显雄浑诗意。此段长城为明长城遗址，20世纪70年代因建设水利枢纽工程，部分长城隐没水下，从而形成“水下长城”景观。司泽民 摄 12月7日，河北省承德市宽城满族自治县境内的潘家口水库，一段独特的水下长城在皑皑白雪映衬下尽显雄浑诗意。此段长城为明长城遗址，20世纪70年代…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:02:04.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 89,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744533.shtml"
-    }
-   ],
-   "keywords": [
-    "河北",
-    "北宽",
-    "宽城",
-    "雪后",
-    "后的",
-    "水下",
-    "下长",
-    "长城"
-   ]
-  },
-  {
-   "id": "t24",
-   "rank": 24,
-   "title": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10%",
-   "url": "https://www.ithome.com/1/038/259.htm",
-   "summary": "IT之家 12 月 7 日消息，特斯拉 12 月 7 日向美国证券交易委员会（SEC）提交 8-K 文件，宣布终止与 SpaceX 就潜在业务合并的谈判，双方未能就估值等交易条款达成一致。截至IT之家发文，特斯拉美股盘前一度跌超 10%。 据文件披露，特斯拉董事会此前成立特别委员会，目的是探索通过业务合并等方式深化与 SpaceX 的关系；两家公司各自的特别…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T11:58:41.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 79,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 42
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/259.htm"
-    }
-   ],
-   "keywords": [
-    "spacex",
-    "人类",
-    "类史",
-    "史上",
-    "上最",
-    "最大",
-    "大并",
-    "并购"
+    "台湾",
+    "湾青",
+    "青年",
+    "年的",
+    "的武",
+    "武汉",
+    "事与",
+    "与幸"
    ]
   },
   {
    "id": "t25",
    "rank": 25,
-   "title": "唯卓仕预告 Pro 镜头新品，12 月 10 日发布",
-   "url": "https://www.ithome.com/1/038/250.htm",
-   "summary": "IT之家 12 月 7 日消息，唯卓仕今日在公众号平台发文，预告 Pro 系列新镜头。新品将在 12 月 10 日 19:30 正式发布，号称“打 Pro 常规”。 唯卓仕官方后续在留言区表示，这款镜头是“最小最轻的 Pro”。 不过截至目前，唯卓仕并没有公布这款镜头的更多信息。IT之家将保持关注，第一时间带来最新消息。",
+   "title": "索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验",
+   "url": "https://www.ithome.com/1/038/482.htm",
+   "summary": "IT之家 12 月 8 日消息，科技媒体 Wccftech 昨日（12 月 7 日）发布博文，报道称索尼互动娱乐（SIE）获批公示一项新专利，描述了自适应超分辨率技术系统，未来有望让 PlayStation 6 游戏主机实现 4K 120FPS。 该专利编号为 US 2026/0388001 A1，描述构想了名为“自适应超分辨率”的图像增强技术。IT之家翻译…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T11:21:56.000Z",
+   "publishedAt": "2026-12-08T03:53:28.000Z",
    "heat": 56,
    "factors": {
-    "recency": 75,
+    "recency": 92,
     "authority": 75,
     "coverage": 0,
-    "signal": 48
+    "signal": 22
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/250.htm"
+     "url": "https://www.ithome.com/1/038/482.htm"
     }
    ],
    "keywords": [
-    "pro",
-    "唯卓",
-    "卓仕",
-    "仕预",
-    "预告",
-    "镜头",
-    "头新",
-    "新品"
+    "ps6",
+    "120fps",
+    "索尼",
+    "尼新",
+    "新专",
+    "专利",
+    "利曝",
+    "曝光"
    ]
   },
   {
    "id": "t26",
    "rank": 26,
-   "title": "《无人深空》游戏 XBOX 版将迎重大升级：AMD FSR 4 即将登场，VRR、120Hz 等也在列",
-   "url": "https://www.ithome.com/1/038/302.htm",
-   "summary": "IT之家 12 月 7 日消息，开发商 Hello Games 最近确认，《无人深空》游戏 XBOX 版将迎来重大更新，未来将支持 AMD FSR 4。 据介绍，XBOX 版《无人深空》还将支持 VRR（IT之家注：可变刷新率）和 120Hz 模式，两项功能目前已经登陆 PS5 版。 作为参考，《无人深空》最初发售于 2016 年 8 月，陆续登陆 PS4…",
+   "title": "映泰推出 EdgeComp MS-U304 无风扇工业边缘计算系统",
+   "url": "https://www.ithome.com/1/038/481.htm",
+   "summary": "IT之家 12 月 8 日消息，映泰 (BIOSTAR) 昨日宣布推出 EdgeComp MS-U304 无风扇工业边缘计算系统。 其基于英特尔 \"Wildcat Lake\" 酷睿 3 处理器 304，三维 167×135×60 (mm)，质量 1.2kg，支持−20~+50℃ 工作温度、5~90% 工作相对湿度，采用 9~24V 宽幅 DC 供电。 Edg…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T14:54:26.000Z",
-   "heat": 55,
+   "publishedAt": "2026-12-08T03:49:00.000Z",
+   "heat": 56,
    "factors": {
-    "recency": 99,
+    "recency": 92,
     "authority": 75,
     "coverage": 0,
-    "signal": 8
+    "signal": 22
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/302.htm"
+     "url": "https://www.ithome.com/1/038/481.htm"
     }
    ],
    "keywords": [
-    "xbox",
-    "amd",
-    "fsr",
-    "vrr",
-    "120hz",
-    "无人",
-    "人深",
-    "深空"
+    "edgecomp",
+    "ms-u304",
+    "映泰",
+    "泰推",
+    "推出",
+    "无风",
+    "风扇",
+    "扇工"
    ]
   },
   {
    "id": "t27",
    "rank": 27,
-   "title": "视频生成模型 MAGI-2 API 上线：1080P 每秒 0.5 元，Batch API 每秒 0.3 元",
-   "url": "https://www.ithome.com/1/038/287.htm",
-   "summary": "IT之家 12 月 7 日消息，Sand.ai 三呆科技今日宣布面向国内开发者、AI 创作平台及企业客户开放 MAGI-2 标准 API 和 Batch API（离线批量生成接口）。 IT之家获悉，标准 API 定价为每秒 0.5 元，Batch API 每秒 0.3 元，为标准 API 的 6 折，进一步降低规模化视频生产成本。 高清音画生成：支持单次生成…",
-   "category": "tech",
+   "title": "《复仇者联盟5》导演确认唐尼是“唯一的毁灭博士”",
+   "url": "https://www.ign.com.cn/fu-chou-zhe-lian-meng-5hui-mie-zhi-ri/64553/fu-chou-zhe-lian-meng-5-dao-yan-que-ren-tang-ni-shi-wei-yi-de-hui-mie-bo-shi",
+   "summary": "终结有关基里安·墨菲的猜测",
+   "category": "game",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:24:22.000Z",
-   "heat": 55,
+   "publishedAt": "2026-12-08T03:03:38.000Z",
+   "heat": 56,
    "factors": {
     "recency": 88,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/fu-chou-zhe-lian-meng-5hui-mie-zhi-ri/64553/fu-chou-zhe-lian-meng-5-dao-yan-que-ren-tang-ni-shi-wei-yi-de-hui-mie-bo-shi"
+    }
+   ],
+   "keywords": [
+    "复仇",
+    "仇者",
+    "者联",
+    "联盟",
+    "导演",
+    "演确",
+    "确认",
+    "认唐"
+   ]
+  },
+  {
+   "id": "t28",
+   "rank": 28,
+   "title": "《街头霸王6》“本田”装扮4预告",
+   "url": "https://www.ign.com.cn/street-fighter-6/64545/jie-tou-ba-wang-6-ben-tian-zhuang-ban-4yu-gao",
+   "summary": "将一切阻挡在前方的敌人悉数轰飞 炽热铁掌裹挟着喷射推进带来的爆发性推力，将一切阻挡在前方的敌人悉数轰飞。公开本田的装扮4“机械本田”游玩画面！本次更特别邀请超人气硬摇滚/重金属乐队“Seikima-II”为“机械本田”打造全新原创歌曲 《Os - will smash ideologies –》，作为本次合作主题曲登场！将与艾德和莉莉的装扮4同步于12月17…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T02:51:53.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 87,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/street-fighter-6/64545/jie-tou-ba-wang-6-ben-tian-zhuang-ban-4yu-gao"
+    }
+   ],
+   "keywords": [
+    "街头",
+    "头霸",
+    "霸王",
+    "本田",
+    "装扮",
+    "预告"
+   ]
+  },
+  {
+   "id": "t29",
+   "rank": 29,
+   "title": "TGA 2026“玩家之声奖”第三轮提名名单",
+   "url": "https://www.ign.com.cn/tga2020/64544/tga-2026wan-jia-zhi-sheng-jiang-di-san-lun-ti-ming-ming-dan",
+   "summary": "颁奖活动将于北京时间12月11日早上8点30分开始 TGA 2026“玩家之声奖”入围第三轮的5款提名游戏现已公布，投票通道也已经同步开启。颁奖活动将于北京时间12月11日早上8点30分开始。",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T02:51:49.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 87,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/tga2020/64544/tga-2026wan-jia-zhi-sheng-jiang-di-san-lun-ti-ming-ming-dan"
+    }
+   ],
+   "keywords": [
+    "tga",
+    "2026",
+    "玩家",
+    "家之",
+    "之声",
+    "声奖",
+    "第三",
+    "三轮"
+   ]
+  },
+  {
+   "id": "t30",
+   "rank": 30,
+   "title": "频繁召回的品胜，会是下一个罗马仕吗？",
+   "url": "https://www.jiemian.com/article/15421060.html",
+   "summary": "产品可以重新上架，消费者信心怎么修复？",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:48:31.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 98,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 14
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15421060.html"
+    }
+   ],
+   "keywords": [
+    "频繁",
+    "繁召",
+    "召回",
+    "回的",
+    "的品",
+    "品胜",
+    "会是",
+    "是下"
+   ]
+  },
+  {
+   "id": "t31",
+   "rank": 31,
+   "title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
+   "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+   "summary": "US President Donald Trump threatened Monday to pull American troops from Asia and Europe and to further cut funding to Ukraine if Congress fails to avert a government shutdown over…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-08T04:23:41.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 95,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
+    }
+   ],
+   "keywords": [
+    "live",
+    "trump",
+    "threatens",
+    "troop",
+    "ukraine",
+    "cuts",
+    "government",
+    "shuts"
+   ]
+  },
+  {
+   "id": "t32",
+   "rank": 32,
+   "title": "STEPX Neo升级支持微信A2A能力",
+   "url": "https://www.jiemian.com/article/15421020.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:21:08.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 93,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15421020.html"
+    }
+   ],
+   "keywords": [
+    "stepx",
+    "neo",
+    "a2a",
+    "升级",
+    "级支",
+    "支持",
+    "持微",
+    "微信"
+   ]
+  },
+  {
+   "id": "t33",
+   "rank": 33,
+   "title": "漫威在伦敦的粉丝活动上致敬帕特里克·斯图尔特",
+   "url": "https://www.ign.com.cn/fu-chou-zhe-lian-meng-5hui-mie-zhi-ri/64560/man-wei-zai-lun-dun-de-fen-si-huo-dong-shang-zhi-jing-pa-te-li-ke-si-tu-er-te",
+   "summary": "永远的X教授",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:19:19.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 96,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/fu-chou-zhe-lian-meng-5hui-mie-zhi-ri/64560/man-wei-zai-lun-dun-de-fen-si-huo-dong-shang-zhi-jing-pa-te-li-ke-si-tu-er-te"
+    }
+   ],
+   "keywords": [
+    "漫威",
+    "威在",
+    "在伦",
+    "伦敦",
+    "敦的",
+    "的粉",
+    "粉丝",
+    "丝活"
+   ]
+  },
+  {
+   "id": "t34",
+   "rank": 34,
+   "title": "《识质存在》主演第一次听到戴安娜声音时，真的从椅子上摔下来了",
+   "url": "https://www.ign.com.cn/pragmata/64556/shi-zhi-cun-zai-zhu-yan-di-yi-ci-ting-dao-dai-an-nuo-sheng-yin-shi-zhen-de-cong-yi-zi-shang-shuai-xi",
+   "summary": "怎么这么像",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:42:06.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 92,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/pragmata/64556/shi-zhi-cun-zai-zhu-yan-di-yi-ci-ting-dao-dai-an-nuo-sheng-yin-shi-zhen-de-cong-yi-zi-shang-shuai-xi"
+    }
+   ],
+   "keywords": [
+    "识质",
+    "质存",
+    "存在",
+    "主演",
+    "演第",
+    "第一",
+    "一次",
+    "次听"
+   ]
+  },
+  {
+   "id": "t35",
+   "rank": 35,
+   "title": "12项重点任务 我国开展综合医院中西医协同能力提升行动",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744717.shtml",
+   "summary": "中新网12月8日电 据国家卫健委网站消息，12月8日，国家卫生健康委、国家中医药局、国家疾控局发布《综合医院中西医协同能力提升行动方案(2026—2030年)》(以下简称《行动方案》)，决定联合在全国开展为期五年的综合医院中西医协同能力提升行动。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:40:46.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 86,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744717.shtml"
+    }
+   ],
+   "keywords": [
+    "项重",
+    "重点",
+    "点任",
+    "任务",
+    "我国",
+    "国开",
+    "开展",
+    "展综"
+   ]
+  },
+  {
+   "id": "t36",
+   "rank": 36,
+   "title": "智界汽车第20万台车辆交付，三年构建覆盖轿车、SUV、MPV的产品矩阵",
+   "url": "https://www.ithome.com/1/038/450.htm",
+   "summary": "IT之家 12 月 8 日消息，12 月 8 日，智界在超级工厂举行第 20 万台车辆交付仪式。本次交付，中国奥运游泳冠军张雨霏等作为车主代表出席，在现场完成了交车仪式。 此前 11 月 26 日，第 20 万台整车已经在智界超级工厂下线。再之前的 11 月 18 日，工业和信息化部发布公告，同意奇瑞集团增加成员企业安徽智界新能源汽车有限公司，智界取得道路机…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:36:59.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 90,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/038/450.htm"
+    }
+   ],
+   "keywords": [
+    "suv",
+    "mpv",
+    "智界",
+    "界汽",
+    "汽车",
+    "车第",
+    "万台",
+    "台车"
+   ]
+  },
+  {
+   "id": "t37",
+   "rank": 37,
+   "title": "英国向三家本土人工智能芯片初创企业授予 1.468 亿英镑合同",
+   "url": "https://www.ithome.com/1/038/419.htm",
+   "summary": "IT之家 12 月 8 日消息，英国政府当地时间昨日宣布向三家本土人工智能芯片初创企业提供合计 1.468 亿英镑（IT之家注：现汇率约合 12.73 亿元人民币）的合同。英国政府将作为早期客户支持这些企业的商业化发展。 IT之家了解到，三家获得政府合同的英国企业分别是 Fractile、OLIX 、Lumai。其中 Fractile 采用模拟内存计算技术路…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:27:01.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 89,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/038/419.htm"
+    }
+   ],
+   "keywords": [
+    "1.468",
+    "英国",
+    "国向",
+    "向三",
+    "三家",
+    "家本",
+    "本土",
+    "土人"
+   ]
+  },
+  {
+   "id": "t38",
+   "rank": 38,
+   "title": "暴雪嘉年华将跳过2027年，于2028年回归",
+   "url": "https://www.ign.com.cn/bxyl/64554/bao-xue-jia-nian-hua-jiang-tiao-guo-2027nian-yu-2028nian-hui-gui",
+   "summary": "但明年会有一场线上展示会",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:15:51.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 89,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/bxyl/64554/bao-xue-jia-nian-hua-jiang-tiao-guo-2027nian-yu-2028nian-hui-gui"
+    }
+   ],
+   "keywords": [
+    "2027",
+    "2028",
+    "暴雪",
+    "雪嘉",
+    "嘉年",
+    "年华",
+    "华将",
+    "将跳"
+   ]
+  },
+  {
+   "id": "t39",
+   "rank": 39,
+   "title": "原生 Wayland 文件管理器 Luciole 1.0 发布：C++23 编写，主打流畅体验",
+   "url": "https://www.ithome.com/1/038/410.htm",
+   "summary": "IT之家 12 月 8 日消息，Noctalia 团队昨日（12 月 7 日）发布 Luciole 1.0，这是面向 Linux 的原生 Wayland 文件管理器，不依赖 GTK 或 Qt 图形工具包，采用 C++23 编写，基于 MIT 许可证开源。 Luciole 1.0 是该项目的首个稳定版本，通过直接 Wayland 通信和 OpenGL ES 实…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:13:52.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 87,
     "authority": 75,
     "coverage": 0,
     "signal": 26
@@ -947,300 +1348,199 @@
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/287.htm"
+     "url": "https://www.ithome.com/1/038/410.htm"
     }
    ],
    "keywords": [
-    "magi-2",
-    "api",
-    "1080p",
-    "0.5",
-    "batch",
-    "0.3",
-    "视频",
-    "频生"
+    "wayland",
+    "luciole",
+    "1.0",
+    "原生",
+    "文件",
+    "件管",
+    "管理",
+    "理器"
    ]
   },
   {
-   "id": "t28",
-   "rank": 28,
-   "title": "Nintendo Takes $30 Off Switch 2 Bundle For The Holidays And $20 Off A Bunch Of Games",
-   "url": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
-   "summary": "Nintendo's Black Friday Switch 2 bundle may be gone, but the company has now announced another holiday bundle for the console, and it's coming very soon. From December 13-19, Ninte…",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-07T15:01:10.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 100,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/"
-    }
-   ],
-   "keywords": [
-    "nintendo",
-    "takes",
-    "off",
-    "switch",
-    "bundle",
-    "for",
-    "the",
-    "holidays"
-   ]
-  },
-  {
-   "id": "t29",
-   "rank": 29,
-   "title": "French billionaire Vincent Bolloré slapped as he enters court for trial",
-   "url": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial",
-   "summary": "French ⁠media tycoon ​Vincent Bolloré was slapped by an unidentified white-haired ​man as he entered court on Monday to stand trial on corruption and breach of trust charges. \"You…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-07T14:21:48.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 94,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial"
-    }
-   ],
-   "keywords": [
-    "french",
-    "billionaire",
-    "vincent",
-    "bollor",
-    "slapped",
-    "enters",
-    "court",
-    "for"
-   ]
-  },
-  {
-   "id": "t30",
-   "rank": 30,
-   "title": "Who is Vincent Bolloré, the French billionaire standing trial?",
-   "url": "https://www.france24.com/en/video/20261207-who-is-vincent-bollor%C3%A9-the-french-billionaire-standing-trial",
-   "summary": "Conservative French media tycoon Vincent Bolloré will stand trial in Paris today. He and two of his executives are accused of corruption and breach of trust charges related to elec…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-07T14:20:41.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 94,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-who-is-vincent-bollor%C3%A9-the-french-billionaire-standing-trial"
-    }
-   ],
-   "keywords": [
-    "who",
-    "vincent",
-    "bollor",
-    "the",
-    "french",
-    "billionaire",
-    "standing",
-    "trial"
-   ]
-  },
-  {
-   "id": "t31",
-   "rank": 31,
-   "title": "Italy sees fewer migrants and more deportations - but at what price?",
-   "url": "https://www.france24.com/en/video/20261207-italy-sees-fewer-migrants-and-more-deportations-but-at-what-price",
-   "summary": "Combatting illegal immigration was one of Giorgia Meloni’s major election promises. Four years after her arrival in power, the head of the Italian government wants her immigration…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-07T14:18:39.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 93,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-italy-sees-fewer-migrants-and-more-deportations-but-at-what-price"
-    }
-   ],
-   "keywords": [
-    "italy",
-    "sees",
-    "fewer",
-    "migrants",
-    "and",
-    "more",
-    "deportations",
-    "but"
-   ]
-  },
-  {
-   "id": "t32",
-   "rank": 32,
-   "title": "Will first rally see Glucksmann’s bid for French presidency achieve lift-off?",
-   "url": "https://www.france24.com/en/video/20261207-will-first-rally-see-glucksmann-s-bid-for-french-presidency-achieve-lift-off",
-   "summary": "With France's presidential election fast approaching, Centre-left candidate Raphael Glucksmann is looking to build new momentum. His support has been stagnating at around 10 to 12…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-07T14:17:09.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 93,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-will-first-rally-see-glucksmann-s-bid-for-french-presidency-achieve-lift-off"
-    }
-   ],
-   "keywords": [
-    "will",
-    "first",
-    "rally",
-    "see",
-    "glucksmann",
-    "bid",
-    "for",
-    "french"
-   ]
-  },
-  {
-   "id": "t33",
-   "rank": 33,
-   "title": "Epic CEO 斯威尼回怼《堡垒之夜》使用 AI 素材争议：我们全面拥抱 AI",
-   "url": "https://www.ithome.com/1/038/295.htm",
-   "summary": "IT之家 12 月 7 日消息，据游戏媒体 MP1ST 今天报道，《堡垒之夜》游戏最新赛季引发玩家质疑，有玩家发现新赛季战斗通行证和 Barrier Bay 地图存在生成式 AI 的痕迹。 随着批评声音不断，经常分享《堡垒之夜》相关新闻的 Fortnite Underground 声称，Epic Games 内部正讨论如何应对玩家对生成式 AI 的不满。 E…",
+   "id": "t40",
+   "rank": 40,
+   "title": "2026 年小米汽车“Ultra 年度之夜”定档 12 月 26 日",
+   "url": "https://www.ithome.com/1/038/399.htm",
+   "summary": "IT之家 12 月 8 日消息，@小米汽车 官微今天（8 日）上午宣布，2026 年小米汽车“Ultra 年度之夜”将在 12 月 26 日于上海国际赛车场正式启动。届时，小米汽车将邀请 100 名 SU7 Ultra 车主参与活动。 根据预热，此次活动将包含赛道体验、巡游、车聚等项目，除此之外的其他信息目前不得而知。 据IT之家此前报道，就在 11 月 2…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T14:15:41.000Z",
-   "heat": 54,
+   "publishedAt": "2026-12-08T02:42:49.000Z",
+   "heat": 55,
    "factors": {
-    "recency": 94,
+    "recency": 84,
     "authority": 75,
     "coverage": 0,
-    "signal": 8
+    "signal": 30
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/295.htm"
+     "url": "https://www.ithome.com/1/038/399.htm"
     }
    ],
    "keywords": [
-    "epic",
-    "ceo",
-    "斯威",
-    "威尼",
-    "尼回",
-    "回怼",
-    "堡垒",
-    "垒之"
+    "2026",
+    "ultra",
+    "年小",
+    "小米",
+    "米汽",
+    "汽车",
+    "年度",
+    "度之"
    ]
   },
   {
-   "id": "t34",
-   "rank": 34,
-   "title": "Israel's Eisenkot a 'beleaguered, embattled leader going in'",
-   "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in",
-   "summary": "Israel’s Gadi Eisenkot rushed Monday to build broader support before a parliamentary vote, as the far right attacked him for working with Arab lawmakers. After four weeks of negoti…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-07T14:10:13.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 92,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in"
-    }
-   ],
-   "keywords": [
-    "israel's",
-    "eisenkot",
-    "beleaguered",
-    "embattled",
-    "leader",
-    "going",
-    "in'"
-   ]
-  },
-  {
-   "id": "t35",
-   "rank": 35,
-   "title": "What are the charges facing French billionaire Bolloré?",
-   "url": "https://www.france24.com/en/video/20261207-what-are-the-charges-facing-french-billionaire-bollor%C3%A9",
-   "summary": "Conservative French billionaire Vincent Bolloré is set to stand trial from Monday charged with corrupting Togo's president between 2009 and 2011 in exchange for port contracts. Fre…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-07T14:08:28.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 92,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-what-are-the-charges-facing-french-billionaire-bollor%C3%A9"
-    }
-   ],
-   "keywords": [
-    "what",
-    "are",
-    "the",
-    "charges",
-    "facing",
-    "french",
-    "billionaire",
-    "bollor"
-   ]
-  },
-  {
-   "id": "t36",
-   "rank": 36,
-   "title": "CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元",
-   "url": "https://www.ithome.com/1/038/291.htm",
-   "summary": "IT之家 12 月 7 日消息，AI 云服务商 CoreWeave 今日向美国证券交易委员会（SEC）提交初步招股说明书补充文件，计划发行 700 万股 A 类普通股、5000 万份可分离认股权证，以及 4300 万份预融资认股权证，相关证券及认股权证行权后可发行的股票合计涉及 9300 万股。 每份可分离认股权证可按每股 95 美元（IT之家注：现汇率约合…",
+   "id": "t41",
+   "rank": 41,
+   "title": "微软发布 Sico-GUI 本地 AI 模型：基于阿里千问 3.5，可自主操作安卓应用",
+   "url": "https://www.ithome.com/1/038/385.htm",
+   "summary": "IT之家 12 月 8 日消息，微软当地时间 12 月 5 日发布了一套本地 AI 模型，能够替用户操作安卓应用。这套模型统一命名为 Sico-GUI，一共有四种参数规格，参数量分别为 8 亿、20 亿、40 亿和 90 亿。 比较特别的是，Sico-GUI 没有基于自家 Phi Silica 或 MAI 系列，而是以阿里 Qwen3.5 模型为基础开发。早…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:57:04.000Z",
+   "publishedAt": "2026-12-08T02:05:20.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 80,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 38
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/038/385.htm"
+    }
+   ],
+   "keywords": [
+    "sico-gui",
+    "3.5",
+    "微软",
+    "软发",
+    "发布",
+    "本地",
+    "模型",
+    "基于"
+   ]
+  },
+  {
+   "id": "t42",
+   "rank": 42,
+   "title": "北约秘书长：俄要求北约撤出东欧“绝对不可接受”",
+   "url": "https://www.jiemian.com/article/15421011.html",
+   "summary": "据多家媒体报道，北约秘书长吕特12月7日接受采访时称，俄乌和平谈判不会涉及北约在其东部成员国的军事部署问题，俄罗斯要求北约撤出东欧“绝对不可接受”。《政治报·欧洲版》报道说，吕特称，俄方这一诉求“不会被提上议程”，北约在东翼前沿地区的军队和武器部署情况“不在谈判范围内”。（新华社）",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:16:28.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 92,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15421011.html"
+    }
+   ],
+   "keywords": [
+    "北约",
+    "约秘",
+    "秘书",
+    "书长",
+    "俄要",
+    "要求",
+    "求北",
+    "约撤"
+   ]
+  },
+  {
+   "id": "t43",
+   "rank": 43,
+   "title": "原特斯拉高管孔艳双加入小米后职位确定，担任汽车销交服部零售运营部负责人",
+   "url": "https://www.ithome.com/1/038/485.htm",
+   "summary": "IT之家 12 月 8 日消息，据新浪科技今日报道，小米近日宣布人事任命，原特斯拉中国区域总经理孔艳双入职小米后的职位得到正式确定，担任汽车销交服部零售运营部负责人，向汽车销交服部总经理夏志国汇报。 界面新闻今年 4 月报道称，特斯拉中国区原总经理孔艳双已入职小米，将接替原小米汽车总监李晓锐，负责汽车销售方面工作。 公开资料显示，孔艳双是特斯拉中国区核心高管…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T04:01:12.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/038/485.htm"
+    }
+   ],
+   "keywords": [
+    "原特",
+    "特斯",
+    "斯拉",
+    "拉高",
+    "高管",
+    "管孔",
+    "孔艳",
+    "艳双"
+   ]
+  },
+  {
+   "id": "t44",
+   "rank": 44,
+   "title": "鸿蒙智行首款科技豪华硬派 SUV：享界 G9 累计交付量突破 10000 台",
+   "url": "https://www.ithome.com/1/038/484.htm",
+   "summary": "IT之家 12 月 8 日消息，今天（8 日）上午，享界汽车宣布：鸿蒙智行首款科技豪华硬派 SUV—— 享界 G9 的累计交付量突破 10000 台。 就在本月 4 日，华为智选车产品总监（享界系列）彭磊今天（4 日）上午宣布，享界 G9 第 10000 辆在该周完成下线，又达成一个里程碑。 鸿蒙智行首款科技豪华硬派 SUV 享界 G9 已于今年 8 月上市…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:59:00.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 12
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/038/484.htm"
+    }
+   ],
+   "keywords": [
+    "suv",
+    "10000",
+    "鸿蒙",
+    "蒙智",
+    "智行",
+    "行首",
+    "首款",
+    "款科"
+   ]
+  },
+  {
+   "id": "t45",
+   "rank": 45,
+   "title": "2027 款岚图泰山上市：120 度宁德时代电池、后轮转向加持，42.99 万元",
+   "url": "https://www.ithome.com/1/038/480.htm",
+   "summary": "IT之家 12 月 8 日消息，2027 款岚图泰山于今天（8 日）上午正式上市，新车提供 1 款配置，上市指导价 42.99 万元。 据IT之家了解，2027 款岚图泰山定位中式豪华大六座 SUV，采用 6 座布局，拥有 108L 电动前备厢，后排升级 LC 智能调光车窗，前排换用全新双联屏设计，搭载华为鸿蒙座舱 HarmonySpace 6。新车车身尺寸…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-08T03:48:39.000Z",
    "heat": 54,
    "factors": {
     "recency": 92,
@@ -1252,97 +1552,97 @@
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/291.htm"
+     "url": "https://www.ithome.com/1/038/480.htm"
     }
    ],
    "keywords": [
-    "coreweave",
-    "拟以",
-    "以每",
-    "每股",
-    "美元",
-    "元组",
-    "组合",
-    "合价"
+    "2027",
+    "120",
+    "42.99",
+    "款岚",
+    "岚图",
+    "图泰",
+    "泰山",
+    "山上"
    ]
   },
   {
-   "id": "t37",
-   "rank": 37,
-   "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744515.shtml",
-   "summary": "中新社北京12月7日电 摩加迪沙消息：索马里南部城市拜多阿(Baidoa)当地居民和部落长老7日透露，当地时间12月6日，该地区爆发激烈武装冲突，交战双方为索马里联邦政府军队与效忠于前地方领导人的民兵武装。目前，此次冲突已造成至少40人死亡。",
-   "category": "world",
+   "id": "t46",
+   "rank": 46,
+   "title": "抓获 226 名犯罪嫌疑人，中老警方取得联合打击电诈新战果",
+   "url": "https://www.ithome.com/1/038/409.htm",
+   "summary": "IT之家 12 月 8 日消息，据央视新闻今日报道，2026 年 10 月以来，在国际打击电信网络诈骗联盟框架下，中国和老挝两国警方紧密合作，通过中方提供线索、老方组织打击的方式，成功捣毁老挝万象、占巴塞省等地 14 处电诈窝点，抓获 226 名犯罪嫌疑人，查获一批用于实施诈骗的手机、电脑等设备。这是在联盟框架下国际打诈合作取得的又一重大战果。 据IT之家此…",
+   "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:26:46.000Z",
+   "publishedAt": "2026-12-08T03:12:27.000Z",
    "heat": 54,
    "factors": {
-    "recency": 86,
+    "recency": 87,
     "authority": 75,
     "coverage": 0,
     "signal": 22
    },
    "sources": [
     {
-     "id": "chinanews-world",
-     "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744515.shtml"
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/038/409.htm"
     }
    ],
    "keywords": [
-    "索马",
-    "马里",
-    "里南",
-    "南部",
-    "部城",
-    "城市",
-    "市拜",
-    "拜多"
+    "226",
+    "抓获",
+    "名犯",
+    "犯罪",
+    "罪嫌",
+    "嫌疑",
+    "疑人",
+    "中老"
    ]
   },
   {
-   "id": "t38",
-   "rank": 38,
-   "title": "机构调查称英国房价11月环比回升",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744444.shtml",
-   "summary": "中新网伦敦12月7日电 (记者 欧阳开宇)英国大型抵押贷款机构劳埃德银行7日发布数据称，英国11月房价环比小幅上涨0.2%，是今年6月以来首次出现月度上涨；但同比仍下跌0.7%。",
-   "category": "world",
+   "id": "t47",
+   "rank": 47,
+   "title": "《无畏契约》首部动画短片定档 2027 年 1 月，《英雄联盟：双城之战》同制作方",
+   "url": "https://www.ithome.com/1/038/407.htm",
+   "summary": "IT之家 12 月 8 日消息，《无畏契约》(VALORANT) 官方昨日宣布，这款战术射击游戏的首部动画短片将于 2027 年 1 月正式发布。 IT之家了解到，该动画短片时长为 24 分钟，由《英雄联盟：双城之战》(Arcane) 动画制作团队 Fortiche 工作室打造，预告片将于 12 月 10~11 日发布（由于时差存在时区差异）。",
+   "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:24:46.000Z",
+   "publishedAt": "2026-12-08T03:07:53.000Z",
    "heat": 54,
    "factors": {
-    "recency": 86,
+    "recency": 87,
     "authority": 75,
     "coverage": 0,
-    "signal": 22
+    "signal": 20
    },
    "sources": [
     {
-     "id": "chinanews-world",
-     "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744444.shtml"
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/038/407.htm"
     }
    ],
    "keywords": [
-    "机构",
-    "构调",
-    "调查",
-    "查称",
-    "称英",
-    "英国",
-    "国房",
-    "房价"
+    "2027",
+    "无畏",
+    "畏契",
+    "契约",
+    "首部",
+    "部动",
+    "动画",
+    "画短"
    ]
   },
   {
-   "id": "t39",
-   "rank": 39,
-   "title": "《GTA 6》的火箭发射器上哪找",
-   "url": "https://www.ign.com.cn/grand-theft-auto-6/64537/gta-6-de-huo-jian-fa-she-qi-shang-na-zhao",
-   "summary": "拿去爽两把再回档 想在《GTA 6》里大搞破坏？手雷炸得不够过瘾？开坦克又太招摇？就想来点扛在肩上的重火力？系好安全带，我们今天就为大家带来一份快速指南，盘点游戏里三处火箭筒的获取位置——其中一些开局就能直接白嫖。",
-   "category": "game",
+   "id": "t48",
+   "rank": 48,
+   "title": "2026年“中华文化大乐园”印度尼西亚泗水园开幕",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744699.shtml",
+   "summary": "中新网雅加达12月8日电 当地时间12月7日，2026年“中华文化大乐园”印度尼西亚泗水园正式开幕。",
+   "category": "world",
    "lang": "zh",
-   "publishedAt": "2026-12-07T12:09:50.000Z",
+   "publishedAt": "2026-12-08T02:59:56.000Z",
    "heat": 54,
    "factors": {
     "recency": 83,
@@ -1352,841 +1652,541 @@
    },
    "sources": [
     {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/grand-theft-auto-6/64537/gta-6-de-huo-jian-fa-she-qi-shang-na-zhao"
-    }
-   ],
-   "keywords": [
-    "gta",
-    "的火",
-    "火箭",
-    "箭发",
-    "发射",
-    "射器",
-    "器上",
-    "上哪"
-   ]
-  },
-  {
-   "id": "t40",
-   "rank": 40,
-   "title": "哈佛研究：美国仅 2.9% 消费者为 AI 付费，OpenAI ChatGPT、谷歌 Gemini 等一年留存率暴跌超 5 成",
-   "url": "https://www.ithome.com/1/038/300.htm",
-   "summary": "IT之家 12 月 7 日消息，据《财富》杂志 12 月 6 日报道，哈佛商学院教授马克 · 伊根（Mark Egan）等人于今年十月发表了 NBER 工作论文《生成式 AI 的竞争：来自消费者需求的证据》（Competition in Generative AI: Evidence from Consumer Demand）。 尽管该论文尚未经过同行评审…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:45:09.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 98,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/300.htm"
-    }
-   ],
-   "keywords": [
-    "2.9",
-    "openai",
-    "chatgpt",
-    "gemini",
-    "哈佛",
-    "佛研",
-    "研究",
-    "美国"
-   ]
-  },
-  {
-   "id": "t41",
-   "rank": 41,
-   "title": "Meta 旗下 AI 智能体应用 Muse 登陆欧盟地区 App Store",
-   "url": "https://www.ithome.com/1/038/299.htm",
-   "summary": "IT之家 12 月 7 日消息，据科技媒体 Macrumors 今天报道，Meta 旗下 Muse AI 智能体应用现已登陆欧盟地区的 App Store。 作为参考，Muse 于今年 9 月在美国上线，并于 11 月 24 日进入英国市场。欧盟委员会曾在上月表示，Meta 已向其通报 Muse 即将发布的消息，Muse 目前尚未被列为《数字市场法》（DMA…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T14:42:15.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 97,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/038/299.htm"
-    }
-   ],
-   "keywords": [
-    "meta",
-    "muse",
-    "app",
-    "store",
-    "旗下",
-    "智能",
-    "能体",
-    "体应"
-   ]
-  },
-  {
-   "id": "t42",
-   "rank": 42,
-   "title": "A love letter to arcades: How I helped make Arcade Dreams",
-   "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-   "summary": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
-   "category": "tech",
-   "lang": "en",
-   "publishedAt": "2026-12-07T14:37:31.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 97,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "arstechnica",
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/"
-    }
-   ],
-   "keywords": [
-    "love",
-    "letter",
-    "arcades",
-    "how",
-    "helped",
-    "make",
-    "arcade",
-    "dreams"
-   ]
-  },
-  {
-   "id": "t43",
-   "rank": 43,
-   "title": "“声临其境：苏州评弹雅韵与生态智慧”跨文化展在悉尼举行",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744470.shtml",
-   "summary": "中新网悉尼12月7日电 “声临其境：苏州评弹雅韵与生态智慧”跨文化展近日在澳大利亚悉尼举行。",
-   "category": "world",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T13:25:22.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 86,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
      "id": "chinanews-world",
      "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744470.shtml"
+     "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744699.shtml"
     }
    ],
    "keywords": [
-    "声临",
-    "临其",
-    "其境",
-    "苏州",
-    "州评",
-    "评弹",
-    "弹雅",
-    "雅韵"
-   ]
-  },
-  {
-   "id": "t44",
-   "rank": 44,
-   "title": "地下城主的魔物书丨第三页：迷宫里的饭",
-   "url": "https://www.gcores.com/radios/221865",
-   "summary": "本期时间轴制作：Tcho_tcho 欢迎来到《地下城主的魔物书》！ 在这里我们将用最直白，不拐弯，不绕弯子的方法，介绍给你各种流行文化中的神奇怪物源起：他们的演变和趣事。 今天这页魔物书，我们将把主题转到九井谅子老师的作品《迷宫饭》。这部作品里数次给冒险者们带来麻烦的怪物又有什么说法？将几种怪物糅合在一起的「融合兽」，又是怎么写入到奇幻文本里的？",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T13:00:00.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 87,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/radios/221865"
-    }
-   ],
-   "keywords": [
-    "地下",
-    "下城",
-    "城主",
-    "主的",
-    "的魔",
-    "魔物",
-    "物书",
-    "书丨"
-   ]
-  },
-  {
-   "id": "t45",
-   "rank": 45,
-   "title": "韩国发布公共机构考试防AI作弊指南：金属探测扫考生，智能眼镜等都收",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744446.shtml",
-   "summary": "中新网12月7日电 据韩联社7日报道，韩国政府将针对公共机构招聘考试应考生实施金属探测器检查，以#8204;防止#8204;考生利用智能电子设备和人工智能(AI)技术#8204;进行#8204;作弊#8204;的行为#8204;。",
-   "category": "world",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T11:52:41.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 75,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "chinanews-world",
-     "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744446.shtml"
-    }
-   ],
-   "keywords": [
-    "韩国",
-    "国发",
-    "发布",
-    "布公",
-    "公共",
-    "共机",
-    "机构",
-    "构考"
-   ]
-  },
-  {
-   "id": "t46",
-   "rank": 46,
-   "title": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
-   "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
-   "summary": "Epic Games CEO Tim Sweeney has responded to a rumor that the Fortnite studio is planning to change its pro-AI stance for game development, saying that's not true whatsoever. He mad…",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-07T14:05:19.000Z",
-   "heat": 52,
-   "factors": {
-    "recency": 94,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/"
-    }
-   ],
-   "keywords": [
-    "epic",
-    "games",
-    "boss",
-    "doubles",
-    "down",
-    "use",
-    "fortnite",
-    "amid"
-   ]
-  },
-  {
-   "id": "t47",
-   "rank": 47,
-   "title": "‘Clock is ticking: While all eyes are on 2027, France still needs to be governed and needs a budget’",
-   "url": "https://www.france24.com/en/clock-is-ticking-while-all-eyes-are-on-2027-france-still-needs-to-be-governed-and-needs-a-budget",
-   "summary": "Rochelle Ferguson Bouyahi is pleased to welcome Andrew Smith, Historian of Modern France and Lecturer in Liberal Arts at Queen Mary University of London. “Even while all eyes are o…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-07T13:45:53.000Z",
-   "heat": 52,
-   "factors": {
-    "recency": 89,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/clock-is-ticking-while-all-eyes-are-on-2027-france-still-needs-to-be-governed-and-needs-a-budget"
-    }
-   ],
-   "keywords": [
-    "clock",
-    "ticking",
-    "while",
-    "all",
-    "eyes",
-    "are",
-    "2027",
-    "france"
-   ]
-  },
-  {
-   "id": "t48",
-   "rank": 48,
-   "title": "🔴French media tycoon Bolloré slapped in courthouse as Togo bribery trial opens",
-   "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
-   "summary": "",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-07T13:27:06.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 86,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections"
-    }
-   ],
-   "keywords": [
-    "french",
-    "media",
-    "tycoon",
-    "bollor",
-    "slapped",
-    "courthouse",
-    "togo",
-    "bribery"
+    "2026",
+    "中华",
+    "华文",
+    "文化",
+    "化大",
+    "大乐",
+    "乐园",
+    "印度"
    ]
   },
   {
    "id": "t49",
    "rank": 49,
-   "title": "第十五届悉尼华商年度晚宴在悉尼举行",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744485.shtml",
-   "summary": "中新网悉尼12月7日电 由澳中商业峰会主办的第十五届悉尼华商年度晚宴6日晚在澳大利亚悉尼举行。澳大利亚政界、工商界、侨界等领域代表约200人出席。",
+   "title": "英国巨石阵2027年将对外开放婚礼服务",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744637.shtml",
+   "summary": "中新网伦敦12月8日电 (记者 欧阳开宇)英国著名世界文化遗产巨石阵将首次对外开放婚礼仪式服务，自2027年1月1日起正式接受婚礼预订，首个可用婚礼档期定于当年5月。",
    "category": "world",
    "lang": "zh",
-   "publishedAt": "2026-12-07T13:26:04.000Z",
-   "heat": 51,
+   "publishedAt": "2026-12-08T02:58:50.000Z",
+   "heat": 53,
    "factors": {
-    "recency": 86,
+    "recency": 83,
     "authority": 75,
     "coverage": 0,
-    "signal": 10
+    "signal": 22
    },
    "sources": [
     {
      "id": "chinanews-world",
      "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744485.shtml"
+     "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744637.shtml"
     }
    ],
    "keywords": [
-    "第十",
-    "十五",
-    "五届",
-    "届悉",
-    "悉尼",
-    "尼华",
-    "华商",
-    "商年"
+    "2027",
+    "英国",
+    "国巨",
+    "巨石",
+    "石阵",
+    "年将",
+    "将对",
+    "对外"
    ]
   },
   {
    "id": "t50",
    "rank": 50,
-   "title": "读书与闲聊：特里·普拉切特的《给圣诞老人写信的电脑》，录音笔VOL.841",
-   "url": "https://www.gcores.com/radios/223223",
-   "summary": "【录音笔】是GPASS推出的一档会员专享节目，内容来自机核办公室日程生活和工作中的一些短小记录，每期时长十几分钟左右（大概吧）。内容也许是一些不成体统的碎碎念，也许是一些突然发疯的暴言，还有可能是哪个缺德的把办公室里真实的日常对话（dui ma）偷偷录了下来，总之就连我们自己现在也不知道每期会有哪些人参与，会录些什么。",
-   "category": "game",
+   "title": "中国德国商会报告：在华德企“在中国，为全球”战略重要性持续上升",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744692.shtml",
+   "summary": "中新网北京12月8日电 (记者 苏婧欣)中国德国商会7日发布的2026/2027年度在华德企商业信心调查报告显示，在华德企的战略布局正在发生变化，“在中国，为全球”战略的重要性持续上升。",
+   "category": "world",
    "lang": "zh",
-   "publishedAt": "2026-12-07T09:00:00.000Z",
-   "heat": 48,
+   "publishedAt": "2026-12-08T02:59:46.000Z",
+   "heat": 52,
    "factors": {
-    "recency": 67,
-    "authority": 80,
+    "recency": 83,
+    "authority": 75,
     "coverage": 0,
-    "signal": 20
+    "signal": 18
    },
    "sources": [
     {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/radios/223223"
+     "id": "chinanews-world",
+     "name": "中新网·国际",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744692.shtml"
     }
    ],
    "keywords": [
-    "vol.841",
-    "读书",
-    "书与",
-    "与闲",
-    "闲聊",
-    "特里",
-    "普拉",
-    "拉切"
+    "中国",
+    "国德",
+    "德国",
+    "国商",
+    "商会",
+    "会报",
+    "报告",
+    "在华"
    ]
   },
   {
    "id": "t51",
    "rank": 51,
-   "title": "Mortal Kombat’s Next Game Could Go In Four Very Different Directions",
-   "url": "https://www.gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions/",
-   "summary": "NetherRealm Studios boss and Mortal Kombat co-creator Ed Boon has teased what's next for the fighting game franchise, shooting down rumors that the violent brawler could be reboote…",
-   "category": "game",
+   "title": "Why would the US government shut down?",
+   "url": "https://www.koreatimes.co.kr/world/20261208/why-would-the-us-government-shut-down?utm_source=rss",
+   "summary": "WASHINGTON — Large portions of the US government could be forced to shut down as soon as Saturday if Republicans and Democrats in Congress do not pass funding legislation to contin…",
+   "category": "world",
    "lang": "en",
-   "publishedAt": "2026-12-07T11:56:13.000Z",
-   "heat": 47,
+   "publishedAt": "2026-12-08T04:52:03.000Z",
+   "heat": 51,
    "factors": {
-    "recency": 81,
-    "authority": 75,
+    "recency": 99,
+    "authority": 60,
     "coverage": 0,
-    "signal": 0
+    "signal": 4
    },
    "sources": [
     {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions/"
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261208/why-would-the-us-government-shut-down?utm_source=rss"
     }
    ],
    "keywords": [
-    "mortal",
-    "kombat",
-    "next",
-    "game",
-    "could",
-    "four",
-    "very",
-    "different"
+    "why",
+    "would",
+    "the",
+    "government",
+    "shut",
+    "down"
    ]
   },
   {
    "id": "t52",
    "rank": 52,
-   "title": "《光环》联合创作者愿协助新开发商打造系列新作",
-   "url": "https://www.ign.com.cn/halo-campaign-evolved/64534/guang-huan-lian-he-chuang-zuo-zhe-yuan-xie-zhu-xin-kai-fa-shang-da-zao-xi-lie-xin-zuo",
-   "summary": "从最初的起点开始",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T09:22:24.000Z",
-   "heat": 47,
+   "title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+   "url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+   "summary": "Ukrainian President Volodymyr Zelensky urged Washington on Monday to pressure Moscow to end the war as US President Donald Trump threatened to cut aid to Kyiv. Zelensky is seeking…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-08T03:12:40.000Z",
+   "heat": 51,
    "factors": {
-    "recency": 69,
-    "authority": 75,
+    "recency": 85,
+    "authority": 85,
     "coverage": 0,
-    "signal": 18
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/halo-campaign-evolved/64534/guang-huan-lian-he-chuang-zuo-zhe-yuan-xie-zhu-xin-kai-fa-shang-da-zao-xi-lie-xin-zuo"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war"
     }
    ],
    "keywords": [
-    "光环",
-    "联合",
-    "合创",
-    "创作",
-    "作者",
-    "者愿",
-    "愿协",
-    "协助"
+    "zelensky",
+    "urges",
+    "pressure",
+    "russia",
+    "trump",
+    "threatens",
+    "slash",
+    "ukraine"
    ]
   },
   {
    "id": "t53",
    "rank": 53,
-   "title": "疗愈自然：治愈模拟游戏《绿意新生》现已上线",
-   "url": "https://www.gcores.com/articles/223216",
-   "summary": "发行商Gamirror Games宣布，由Positive Impact Games开发的治愈系种植模拟游戏《绿意新生》现已在Steam平台上线，目前好评率高达94%。 <内嵌内容，请前往机核查看> 在《绿意新生》中，你可以种植植物，为回归的野生动物创造栖息地，可以升级再造材料，与古老精灵交朋友，而且最重要的是，可以拥抱所有动物！ 沉浸在温暖的民间童话中 《…",
-   "category": "game",
+   "title": "日本政府拟大幅增加防卫费 “扩军胃口”远超财政承受力",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744696.shtml",
+   "summary": "虽然日本未来五年的防卫费规模仍未敲定，但据多家日本媒体披露，日本防卫省目前希望将2027至2031财年防卫费提高至70万亿至80万亿日元，财务省则提出50万亿至60万亿日元的相对保守方案。",
+   "category": "world",
    "lang": "zh",
-   "publishedAt": "2026-12-07T03:45:37.000Z",
-   "heat": 46,
+   "publishedAt": "2026-12-08T02:49:42.000Z",
+   "heat": 51,
    "factors": {
-    "recency": 48,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 44
-   },
-   "sources": [
-    {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/articles/223216"
-    }
-   ],
-   "keywords": [
-    "疗愈",
-    "愈自",
-    "自然",
-    "治愈",
-    "愈模",
-    "模拟",
-    "拟游",
-    "游戏"
-   ]
-  },
-  {
-   "id": "t54",
-   "rank": 54,
-   "title": "电影《蜘蛛侠：超越宇宙》预告",
-   "url": "https://www.ign.com.cn/spider-man-beyond-the-spider-verse/64532/dian-ying-zhi-zhu-xia-chao-yue-yu-zhou-yu-gao",
-   "summary": "腹背受敌的迈尔斯该如何抉择？ 「小黑蛛」迈尔斯为救父亲闯入陌生宇宙，却陷入「黑化版」自己与蜘蛛联盟的双重围剿，蜘蛛格温集结初代蜘蛛天团开启跨宇宙营救。面对英雄宿命与多元宇宙的安危，腹背受敌的迈尔斯该如何抉择？电影《蜘蛛侠：超越宇宙》将于2027年6月18日登陆北美院线。",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T08:35:52.000Z",
-   "heat": 45,
-   "factors": {
-    "recency": 65,
+    "recency": 82,
     "authority": 75,
     "coverage": 0,
     "signal": 18
    },
    "sources": [
     {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/spider-man-beyond-the-spider-verse/64532/dian-ying-zhi-zhu-xia-chao-yue-yu-zhou-yu-gao"
+     "id": "chinanews-world",
+     "name": "中新网·国际",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744696.shtml"
     }
    ],
    "keywords": [
-    "电影",
-    "蜘蛛",
-    "蛛侠",
-    "超越",
-    "越宇",
-    "宇宙",
-    "预告"
+    "日本",
+    "本政",
+    "政府",
+    "府拟",
+    "拟大",
+    "大幅",
+    "幅增",
+    "增加"
    ]
   },
   {
-   "id": "t55",
-   "rank": 55,
-   "title": "Duskfade free DLC ‘Coliseum’ now available for PC, coming soon for consoles",
-   "url": "https://www.gematsu.com/2026/12/duskfade-free-dlc-coliseum-now-available-for-pc-coming-soon-for-consoles",
-   "summary": "Publisher Fireshine Games and developer Weird Beluga Studio have released the free downloadable content “Coliseum” …",
-   "category": "game",
+   "id": "t54",
+   "rank": 54,
+   "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+   "url": "https://www.koreatimes.co.kr/world/20261208/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat?utm_source=rss",
+   "summary": "WASHINGTON — The U.S. Congress appeared split on Monday over how to avert a partial government shutdown at the end of this week, as Republicans in the House of Representatives read…",
+   "category": "world",
    "lang": "en",
-   "publishedAt": "2026-12-07T12:15:14.000Z",
-   "heat": 44,
+   "publishedAt": "2026-12-08T04:52:03.000Z",
+   "heat": 50,
    "factors": {
-    "recency": 83,
+    "recency": 99,
     "authority": 60,
     "coverage": 0,
     "signal": 0
    },
    "sources": [
     {
-     "id": "gematsu",
-     "name": "Gematsu",
-     "url": "https://www.gematsu.com/2026/12/duskfade-free-dlc-coliseum-now-available-for-pc-coming-soon-for-consoles"
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261208/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat?utm_source=rss"
     }
    ],
    "keywords": [
-    "duskfade",
-    "free",
-    "dlc",
-    "coliseum",
-    "now",
-    "available",
-    "for",
-    "coming"
+    "shutdown",
+    "approaches",
+    "house",
+    "and",
+    "senate",
+    "split",
+    "over",
+    "how"
+   ]
+  },
+  {
+   "id": "t55",
+   "rank": 55,
+   "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
+   "url": "https://www.koreatimes.co.kr/world/20261208/vance-says-us-told-nvidias-jensen-huang-he-is-not-under-investigation?utm_source=rss",
+   "summary": "WASHINGTON — Vice President JD Vance said on Monday that the U.S. government told Nvidia CEO Jensen Huang that he was not under investigation, and encouraged Congress to take actio…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-08T04:52:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 99,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261208/vance-says-us-told-nvidias-jensen-huang-he-is-not-under-investigation?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "vance",
+    "says",
+    "told",
+    "nvidia's",
+    "jensen",
+    "huang",
+    "not",
+    "under"
    ]
   },
   {
    "id": "t56",
    "rank": 56,
-   "title": "《泥面人》评测",
-   "url": "https://www.ign.com.cn/movies/64531/ni-mian-ren-ping-ce",
-   "summary": "DC的B级实验 《泥面人》虽然不是一部面面俱到的电影，但它至少证明了DCU仍然拥有足够丰富的角色资源与类型开发潜力。DC漫画中那些性格复杂、命运各异的角色，显然在当下的创作环境中，能够提供更多可能。",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T05:09:11.000Z",
-   "heat": 44,
+   "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
+   "url": "https://www.koreatimes.co.kr/world/20261208/gunmen-attack-bolivia-clinic-in-bid-to-free-crime-boss?utm_source=rss",
+   "summary": "LA PAZ —Dozens of gunmen staged a brazen raid on a hospital in Bolivia on Monday aimed at freeing the leader of a powerful organized crime gang from neighboring Brazil who faces ex…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-08T04:52:03.000Z",
+   "heat": 50,
    "factors": {
-    "recency": 52,
-    "authority": 75,
+    "recency": 99,
+    "authority": 60,
     "coverage": 0,
-    "signal": 34
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/movies/64531/ni-mian-ren-ping-ce"
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261208/gunmen-attack-bolivia-clinic-in-bid-to-free-crime-boss?utm_source=rss"
     }
    ],
    "keywords": [
-    "泥面",
-    "面人",
-    "评测"
+    "gunmen",
+    "attack",
+    "bolivia",
+    "clinic",
+    "bid",
+    "free",
+    "crime",
+    "boss"
    ]
   },
   {
    "id": "t57",
    "rank": 57,
-   "title": "《守护阿瓦隆》发售日预告",
-   "url": "https://www.ign.com.cn/wardens-of-avalon/64523/shou-hu-a-wa-long-fa-shou-ri-yu-gao",
-   "summary": "圆桌骑士已全员堕落 圆桌骑士已全员堕落，无一例外。他们曾经辉煌的封地如今化为废墟，而亚瑟王恐怕也并非吟游诗人歌颂的那般传奇英明。你被摩根·潘德拉贡选中，成为新的暮光骑士，肩负重建卡美洛的使命，让这片领地无愧于古老的圆桌骑士之名。挥舞钢剑与圣光斩杀敌人，探索阿瓦隆，将盘踞此地的一众黑暗势力斩草除根。《守护阿瓦隆（Wardens of Avalon）》将于202…",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T03:12:50.000Z",
-   "heat": 44,
+   "title": "US defense tech boom heads for shakeout as startups fight for Pentagon dollars",
+   "url": "https://www.koreatimes.co.kr/world/20261208/us-defense-tech-boom-heads-for-shakeout-as-startups-fight-for-pentagon-dollars?utm_source=rss",
+   "summary": "SIMI VALLEY, California — The flood of Silicon Valley money into U.S. defense technology companies is setting the stage for a wave of consolidation, with industry executives and in…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-08T04:52:03.000Z",
+   "heat": 50,
    "factors": {
-    "recency": 46,
-    "authority": 75,
+    "recency": 99,
+    "authority": 60,
     "coverage": 0,
-    "signal": 44
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/wardens-of-avalon/64523/shou-hu-a-wa-long-fa-shou-ri-yu-gao"
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261208/us-defense-tech-boom-heads-for-shakeout-as-startups-fight-for-pentagon-dollars?utm_source=rss"
     }
    ],
    "keywords": [
-    "守护",
-    "护阿",
-    "阿瓦",
-    "瓦隆",
-    "发售",
-    "售日",
-    "日预",
-    "预告"
+    "defense",
+    "tech",
+    "boom",
+    "heads",
+    "for",
+    "shakeout",
+    "startups",
+    "fight"
    ]
   },
   {
    "id": "t58",
    "rank": 58,
-   "title": "《GTA 6》的幽灵船彩蛋",
-   "url": "https://www.ign.com.cn/grand-theft-auto-6/64530/gta-6-de-you-ling-chuan-cai-dan",
-   "summary": "还有一把诅咒匕首 《GTA 6》里塞满了各种疯狂的彩蛋，有些彩蛋能给你带来属性加成或是一个奖杯，有些则会送你一件酷炫道具，比如我们本期视频要说的闹鬼灯塔与幽灵船彩蛋里的诅咒匕首。接下来我们就来说一下，怎么触发这个彩蛋，以及获取这把绿色的匕首。",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T04:44:51.000Z",
-   "heat": 43,
+   "title": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds",
+   "url": "https://www.koreatimes.co.kr/world/20261208/trump-approval-holds-steady-rating-on-economy-edges-higher-reutersipsos-poll-finds?utm_source=rss",
+   "summary": "WASHINGTON — Americans' confidence in President Donald Trump's economic stewardship edged higher this month, a sign that falling gasoline prices are easing political pressure on hi…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-08T04:52:03.000Z",
+   "heat": 50,
    "factors": {
-    "recency": 51,
-    "authority": 75,
+    "recency": 99,
+    "authority": 60,
     "coverage": 0,
-    "signal": 30
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/grand-theft-auto-6/64530/gta-6-de-you-ling-chuan-cai-dan"
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261208/trump-approval-holds-steady-rating-on-economy-edges-higher-reutersipsos-poll-finds?utm_source=rss"
     }
    ],
    "keywords": [
-    "gta",
-    "的幽",
-    "幽灵",
-    "灵船",
-    "船彩",
-    "彩蛋"
+    "trump",
+    "approval",
+    "holds",
+    "steady",
+    "rating",
+    "economy",
+    "edges",
+    "higher"
    ]
   },
   {
    "id": "t59",
    "rank": 59,
-   "title": "贝塞斯达邀请患绝症粉丝提前试玩《上古卷轴6》",
-   "url": "https://www.ign.com.cn/the-elder-scrolls-6/64529/bei-sai-si-da-yao-qing-huan-jue-zheng-fen-si-ti-qian-shi-wan-shang-gu-juan-zhou-6",
-   "summary": "「我会竭尽全力活到那一天」",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T03:55:02.000Z",
-   "heat": 42,
+   "title": "Koreans in US rally behind slain Chinese chef, voice fears over anti-Asian violence",
+   "url": "https://www.koreatimes.co.kr/world/20261208/koreans-in-us-rally-behind-slain-chinese-chef-voice-fears-over-anti-asian-violence?utm_source=rss",
+   "summary": "SEATTLE — The fatal beating of a Chinese immigrant chef in New York City has sparked an outpouring of grief and anger among Koreans in the U.S., with online communities mobilizing…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-08T04:52:03.000Z",
+   "heat": 50,
    "factors": {
-    "recency": 48,
-    "authority": 75,
+    "recency": 99,
+    "authority": 60,
     "coverage": 0,
-    "signal": 30
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/the-elder-scrolls-6/64529/bei-sai-si-da-yao-qing-huan-jue-zheng-fen-si-ti-qian-shi-wan-shang-gu-juan-zhou-6"
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261208/koreans-in-us-rally-behind-slain-chinese-chef-voice-fears-over-anti-asian-violence?utm_source=rss"
     }
    ],
    "keywords": [
-    "贝塞",
-    "塞斯",
-    "斯达",
-    "达邀",
-    "邀请",
-    "请患",
-    "患绝",
-    "绝症"
+    "koreans",
+    "rally",
+    "behind",
+    "slain",
+    "chinese",
+    "chef",
+    "voice",
+    "fears"
    ]
   },
   {
    "id": "t60",
    "rank": 60,
-   "title": "维伦纽瓦「正在考虑」弗洛伦丝·皮尤想演007反派的提议",
-   "url": "https://www.ign.com.cn/james-bond-26/64528/wei-lun-niu-wa-zheng-zai-kao-lu-fu-luo-lun-si-pi-you-xiang-yan-007fan-pai-de-ti-yi",
-   "summary": "「一件事一件事来」",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-07T03:46:31.000Z",
-   "heat": 42,
+   "title": "Vance: US not in major combat with Iran after jet downed near Hormuz",
+   "url": "https://www.koreatimes.co.kr/world/20261208/vance-us-not-in-major-combat-with-iran-after-jet-downed-near-hormuz?utm_source=rss",
+   "summary": "WASHINGTON — U.S. Vice President JD Vance said on Monday that a downed U.S. Air Force F-16 jet near the Strait of Hormuz on Friday reflected an acceleration of activity in the regi…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-08T04:52:03.000Z",
+   "heat": 50,
    "factors": {
-    "recency": 48,
-    "authority": 75,
+    "recency": 99,
+    "authority": 60,
     "coverage": 0,
-    "signal": 30
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/james-bond-26/64528/wei-lun-niu-wa-zheng-zai-kao-lu-fu-luo-lun-si-pi-you-xiang-yan-007fan-pai-de-ti-yi"
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261208/vance-us-not-in-major-combat-with-iran-after-jet-downed-near-hormuz?utm_source=rss"
     }
    ],
    "keywords": [
-    "007",
-    "维伦",
-    "伦纽",
-    "纽瓦",
-    "正在",
-    "在考",
-    "考虑",
-    "弗洛"
+    "vance",
+    "not",
+    "major",
+    "combat",
+    "with",
+    "iran",
+    "after",
+    "jet"
    ]
   }
  ],
  "flashes": [
   {
-   "id": "t28",
-   "title": "Nintendo Takes $30 Off Switch 2 Bundle For The Holidays And $20 Off A Bunch Of Games",
-   "url": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
-   "category": "game",
-   "source": "GameSpot",
-   "publishedAt": "2026-12-07T15:01:10.000Z"
-  },
-  {
-   "id": "t1",
-   "title": "泰国曼谷及周边7府发布涨潮洪水预警",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744573.shtml",
+   "id": "t51",
+   "title": "Why would the US government shut down?",
+   "url": "https://www.koreatimes.co.kr/world/20261208/why-would-the-us-government-shut-down?utm_source=rss",
    "category": "world",
-   "source": "中新网·国际",
-   "publishedAt": "2026-12-07T14:56:45.000Z"
+   "source": "Korea Times",
+   "publishedAt": "2026-12-08T04:52:03.000Z"
   },
   {
-   "id": "t26",
-   "title": "《无人深空》游戏 XBOX 版将迎重大升级：AMD FSR 4 即将登场，VRR、120Hz 等也在列",
-   "url": "https://www.ithome.com/1/038/302.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-07T14:54:26.000Z"
-  },
-  {
-   "id": "t3",
-   "title": "中国首次为重复使用火箭立标准",
-   "url": "https://www.jiemian.com/article/15418218.html",
-   "category": "china",
-   "source": "界面新闻",
-   "publishedAt": "2026-12-07T14:46:06.000Z"
-  },
-  {
-   "id": "t40",
-   "title": "哈佛研究：美国仅 2.9% 消费者为 AI 付费，OpenAI ChatGPT、谷歌 Gemini 等一年留存率暴跌超 5 成",
-   "url": "https://www.ithome.com/1/038/300.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-07T14:45:09.000Z"
-  },
-  {
-   "id": "t41",
-   "title": "Meta 旗下 AI 智能体应用 Muse 登陆欧盟地区 App Store",
-   "url": "https://www.ithome.com/1/038/299.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-07T14:42:15.000Z"
-  },
-  {
-   "id": "t17",
-   "title": "第四届海峡两岸美食嘉年华活动在福建沙县启动",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744572.shtml",
-   "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-07T14:37:38.000Z"
-  },
-  {
-   "id": "t42",
-   "title": "A love letter to arcades: How I helped make Arcade Dreams",
-   "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
-   "category": "tech",
-   "source": "Ars Technica",
-   "publishedAt": "2026-12-07T14:37:31.000Z"
-  },
-  {
-   "id": "t18",
-   "title": "香港与白俄罗斯签署刑事事宜相互法律协助协定",
-   "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744571.shtml",
-   "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-07T14:36:19.000Z"
-  },
-  {
-   "id": "t10",
-   "title": "2026年开放数据状况报告：个人选择及工作环境均影响数据共享",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml",
-   "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-07T14:32:17.000Z"
-  },
-  {
-   "id": "t29",
-   "title": "French billionaire Vincent Bolloré slapped as he enters court for trial",
-   "url": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial",
+   "id": "t54",
+   "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+   "url": "https://www.koreatimes.co.kr/world/20261208/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat?utm_source=rss",
    "category": "world",
-   "source": "France 24",
-   "publishedAt": "2026-12-07T14:21:48.000Z"
+   "source": "Korea Times",
+   "publishedAt": "2026-12-08T04:52:03.000Z"
+  },
+  {
+   "id": "t55",
+   "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
+   "url": "https://www.koreatimes.co.kr/world/20261208/vance-says-us-told-nvidias-jensen-huang-he-is-not-under-investigation?utm_source=rss",
+   "category": "world",
+   "source": "Korea Times",
+   "publishedAt": "2026-12-08T04:52:03.000Z"
+  },
+  {
+   "id": "t56",
+   "title": "Gunmen attack Bolivia clinic in bid to free crime boss",
+   "url": "https://www.koreatimes.co.kr/world/20261208/gunmen-attack-bolivia-clinic-in-bid-to-free-crime-boss?utm_source=rss",
+   "category": "world",
+   "source": "Korea Times",
+   "publishedAt": "2026-12-08T04:52:03.000Z"
   },
   {
    "id": "t30",
-   "title": "Who is Vincent Bolloré, the French billionaire standing trial?",
-   "url": "https://www.france24.com/en/video/20261207-who-is-vincent-bollor%C3%A9-the-french-billionaire-standing-trial",
-   "category": "world",
-   "source": "France 24",
-   "publishedAt": "2026-12-07T14:20:41.000Z"
+   "title": "频繁召回的品胜，会是下一个罗马仕吗？",
+   "url": "https://www.jiemian.com/article/15421060.html",
+   "category": "china",
+   "source": "界面新闻",
+   "publishedAt": "2026-12-08T04:48:31.000Z"
   },
   {
-   "id": "t31",
-   "title": "Italy sees fewer migrants and more deportations - but at what price?",
-   "url": "https://www.france24.com/en/video/20261207-italy-sees-fewer-migrants-and-more-deportations-but-at-what-price",
-   "category": "world",
-   "source": "France 24",
-   "publishedAt": "2026-12-07T14:18:39.000Z"
+   "id": "t21",
+   "title": "特朗普：永远不会忘记日本偷袭珍珠港",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
+   "category": "china",
+   "source": "中国新闻网",
+   "publishedAt": "2026-12-08T04:41:02.000Z"
   },
   {
-   "id": "t46",
-   "title": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
-   "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
+   "id": "t5",
+   "title": "海光信息本月将发布国产高端GPU深算四号，性能有望对标海外大厂旗舰产品",
+   "url": "https://www.jiemian.com/article/15421061.html",
+   "category": "china",
+   "source": "界面新闻",
+   "publishedAt": "2026-12-08T04:38:40.000Z"
+  },
+  {
+   "id": "t22",
+   "title": "天天学习｜十年嘱托的深沉回响",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744750.shtml",
+   "category": "china",
+   "source": "中国新闻网",
+   "publishedAt": "2026-12-08T04:38:14.000Z"
+  },
+  {
+   "id": "t17",
+   "title": "昔日“技术旗舰”落幕，宝马 iX 纯电 SUV 本月结束生产",
+   "url": "https://www.ithome.com/1/038/489.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-08T04:31:48.000Z"
+  },
+  {
+   "id": "t33",
+   "title": "漫威在伦敦的粉丝活动上致敬帕特里克·斯图尔特",
+   "url": "https://www.ign.com.cn/fu-chou-zhe-lian-meng-5hui-mie-zhi-ri/64560/man-wei-zai-lun-dun-de-fen-si-huo-dong-shang-zhi-jing-pa-te-li-ke-si-tu-er-te",
    "category": "game",
-   "source": "GameSpot",
-   "publishedAt": "2026-12-07T14:05:19.000Z"
+   "source": "IGN 中国",
+   "publishedAt": "2026-12-08T04:19:19.000Z"
+  },
+  {
+   "id": "t4",
+   "title": "发售 5 年后，谷歌正式终止 Pixel 6 / 6 Pro 手机软件更新支持",
+   "url": "https://www.ithome.com/1/038/487.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-08T04:16:34.000Z"
+  },
+  {
+   "id": "t43",
+   "title": "原特斯拉高管孔艳双加入小米后职位确定，担任汽车销交服部零售运营部负责人",
+   "url": "https://www.ithome.com/1/038/485.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-08T04:01:12.000Z"
+  },
+  {
+   "id": "t1",
+   "title": "《枪火重生》DLC“月海弦音”12月8日正式发售",
+   "url": "https://www.gcores.com/articles/223234",
+   "category": "game",
+   "source": "机核 GCORES",
+   "publishedAt": "2026-12-08T04:00:00.000Z"
+  },
+  {
+   "id": "t44",
+   "title": "鸿蒙智行首款科技豪华硬派 SUV：享界 G9 累计交付量突破 10000 台",
+   "url": "https://www.ithome.com/1/038/484.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-08T03:59:00.000Z"
   }
  ],
  "sourceStatus": [
@@ -2197,7 +2197,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 814,
+   "ms": 1239,
    "error": null
   },
   {
@@ -2207,7 +2207,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 781,
+   "ms": 1203,
    "error": null
   },
   {
@@ -2217,7 +2217,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 1682,
+   "ms": 2374,
    "error": null
   },
   {
@@ -2227,7 +2227,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 775,
+   "ms": 1209,
    "error": null
   },
   {
@@ -2237,7 +2237,7 @@
    "lang": "en",
    "ok": true,
    "count": 24,
-   "ms": 827,
+   "ms": 1311,
    "error": null
   },
   {
@@ -2247,7 +2247,7 @@
    "lang": "en",
    "ok": false,
    "count": 0,
-   "ms": 724,
+   "ms": 746,
    "error": "HTTP 403"
   },
   {
@@ -2255,10 +2255,10 @@
    "name": "Korea Times",
    "category": "world",
    "lang": "en",
-   "ok": false,
-   "count": 0,
-   "ms": 1269,
-   "error": "窗口期内无内容"
+   "ok": true,
+   "count": 15,
+   "ms": 2267,
+   "error": null
   },
   {
    "id": "ithome",
@@ -2267,7 +2267,7 @@
    "lang": "zh",
    "ok": true,
    "count": 60,
-   "ms": 617,
+   "ms": 450,
    "error": null
   },
   {
@@ -2276,8 +2276,8 @@
    "category": "tech",
    "lang": "zh",
    "ok": true,
-   "count": 5,
-   "ms": 2171,
+   "count": 7,
+   "ms": 1380,
    "error": null
   },
   {
@@ -2285,10 +2285,10 @@
    "name": "极客公园",
    "category": "tech",
    "lang": "zh",
-   "ok": false,
-   "count": 0,
-   "ms": 30605,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "count": 5,
+   "ms": 16890,
+   "error": null
   },
   {
    "id": "tmtpost",
@@ -2296,8 +2296,8 @@
    "category": "tech",
    "lang": "zh",
    "ok": true,
-   "count": 16,
-   "ms": 2508,
+   "count": 19,
+   "ms": 1990,
    "error": null
   },
   {
@@ -2306,8 +2306,8 @@
    "category": "tech",
    "lang": "en",
    "ok": true,
-   "count": 7,
-   "ms": 99,
+   "count": 15,
+   "ms": 97,
    "error": null
   },
   {
@@ -2316,8 +2316,8 @@
    "category": "game",
    "lang": "zh",
    "ok": true,
-   "count": 12,
-   "ms": 1310,
+   "count": 17,
+   "ms": 1108,
    "error": null
   },
   {
@@ -2326,8 +2326,8 @@
    "category": "game",
    "lang": "zh",
    "ok": true,
-   "count": 30,
-   "ms": 748,
+   "count": 40,
+   "ms": 973,
    "error": null
   },
   {
@@ -2336,8 +2336,8 @@
    "category": "game",
    "lang": "en",
    "ok": true,
-   "count": 4,
-   "ms": 154,
+   "count": 13,
+   "ms": 132,
    "error": null
   },
   {
@@ -2346,8 +2346,8 @@
    "category": "game",
    "lang": "en",
    "ok": true,
-   "count": 13,
-   "ms": 214,
+   "count": 16,
+   "ms": 225,
    "error": null
   }
  ]
