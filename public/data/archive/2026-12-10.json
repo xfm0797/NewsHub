@@ -1,0 +1,1383 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T07:32:05+00:00",
+ "stats": {
+  "total": 60,
+  "sources": 16,
+  "sourcesOk": 14,
+  "categories": {
+   "china": 15,
+   "world": 15,
+   "tech": 15,
+   "game": 15
+  },
+  "windowHours": 48
+ },
+ "topics": [
+  {
+   "id": "t1",
+   "rank": 1,
+   "title": "中国关税总水平降至7.3%，低于加入世贸组织承诺",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746154.shtml",
+   "summary": "新华社北京12月10日电(记者王聿昊、潘洁)记者从10日举行的国新办新闻发布会上获悉，中国加入世界贸易组织25年来，关税总水平从15.3%降至7.3%，低于9.8%的加入世贸组织承诺。服务贸易实际开放近120个分部门，增值电信、生物技术等服务业领域开放试点有序推进，金融、制造业领域准入限制已全部“清零”。(完）",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:08:01.000Z",
+   "heat": 68,
+   "factors": {
+    "recency": 95,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746154.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15431562.html"
+    }
+   ],
+   "keywords": [
+    "7.3",
+    "中国",
+    "国关",
+    "关税",
+    "税总",
+    "总水",
+    "水平",
+    "平降"
+   ]
+  },
+  {
+   "id": "t2",
+   "rank": 2,
+   "title": "体感音乐游戏《旋转音律》今日起永久免费，3.0版本同步上线",
+   "url": "https://www.gcores.com/articles/223346",
+   "summary": "12月10日，由Dream Engine Games开发、心动发行的体感音乐游戏《旋转音律》（Rotaeno）正式迎来了3.0版本更新。除了全新的主线故事、赛季活动以及一系列新增曲目之外，此次更新还有一个值得玩家们关注的好消息：从即日起，游戏本体将转为永久免费下载。 转动手机，开启一场星际音乐之旅 在移动端的音乐游戏中，《旋转音律》算是一款颇有辨识度的作品。…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:12:56.000Z",
+   "heat": 67,
+   "factors": {
+    "recency": 98,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 56
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223346"
+    }
+   ],
+   "keywords": [
+    "3.0",
+    "体感",
+    "感音",
+    "音乐",
+    "乐游",
+    "游戏",
+    "旋转",
+    "转音"
+   ]
+  },
+  {
+   "id": "t3",
+   "rank": 3,
+   "title": "英伟达回应 1.17TB 数据泄露：绝大部分信息来自第三方供应商",
+   "url": "https://www.ithome.com/1/039/770.htm",
+   "summary": "IT之家 12 月 10 日消息，路透社今天（12 月 10 日）发布博文，针对近期某网络勒索组织公布的数据泄露，英伟达回应称大部分来自第三方供应商网络，目前没有迹象显示黑客掌握了英伟达的客户或员工数据。 据网络犯罪研究平台 eCrime.ch 梳理的时间线，该事件关联名为 The Gentlemen 的组织，该组织 11 月 18 日在其网站发帖，声称窃取…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:24:38.000Z",
+   "heat": 67,
+   "factors": {
+    "recency": 92,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 74
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/770.htm"
+    }
+   ],
+   "keywords": [
+    "1.17tb",
+    "英伟",
+    "伟达",
+    "达回",
+    "回应",
+    "数据",
+    "据泄",
+    "泄露"
+   ]
+  },
+  {
+   "id": "t4",
+   "rank": 4,
+   "title": "ROG玩家国度官宣成为《流浪地球3》电脑行业战略合作伙伴",
+   "url": "https://www.gcores.com/articles/223345",
+   "summary": "ROG玩家国度官宣成为《流浪地球3》电脑行业战略合作伙伴。官方表示，如果希望就在未知的方向，那就向未知出发。据悉，ROG此次以“逐梦同行者”身份参与，为影片美术组提供拍摄期所需的硬件、AI算力与生产力支持，而非简单的品牌露出。 <内嵌内容，请前往机核查看> 在《流浪地球2》中，ROG 双屏笔记本曾作为道具出镜，用于连接水下根服务器。到第三部则升级为拍摄期的算…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:55:32.000Z",
+   "heat": 66,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 56
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223345"
+    }
+   ],
+   "keywords": [
+    "rog",
+    "玩家",
+    "家国",
+    "国度",
+    "度官",
+    "官宣",
+    "宣成",
+    "成为"
+   ]
+  },
+  {
+   "id": "t5",
+   "rank": 5,
+   "title": "消息称《王国之心 4》将亮相 TGA 2026，预计 2027 年末发售",
+   "url": "https://www.ithome.com/1/039/817.htm",
+   "summary": "IT之家 12 月 10 日消息，今日有网友在社交媒体询问爆料人士 NateTheHate：“《王国之心 4》是否会在 TGA 2026 亮相？”NateTheHate 给出了肯定的答复：“我听说这款游戏将会登场。” IT之家注意到，迪士尼旗下流媒体平台 Disney+ 将直播本届 TGA，因此迪士尼 IP 及其合作项目预计会在颁奖现场占据相当大的比重。本作…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:49:25.000Z",
+   "heat": 65,
+   "factors": {
+    "recency": 95,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 56
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/817.htm"
+    }
+   ],
+   "keywords": [
+    "tga",
+    "2026",
+    "2027",
+    "消息",
+    "息称",
+    "王国",
+    "国之",
+    "之心"
+   ]
+  },
+  {
+   "id": "t6",
+   "rank": 6,
+   "title": "外交部回应日本提出所谓“拒止能力”：必须高度警惕，坚决遏制",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746161.shtml",
+   "summary": "12月10日，外交部发言人毛宁主持例行记者会。有记者提问：据报道，日本政府计划在本月修订的“安保三文件”中，将“拒止能力”确立为防卫力量建设的核心支柱。这一动向在日本国内遭遇民众质疑与反对，中方对此有何评论?",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:22:27.000Z",
+   "heat": 64,
+   "factors": {
+    "recency": 98,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 44
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746161.shtml"
+    }
+   ],
+   "keywords": [
+    "外交",
+    "交部",
+    "部回",
+    "回应",
+    "应日",
+    "日本",
+    "本提",
+    "提出"
+   ]
+  },
+  {
+   "id": "t7",
+   "rank": 7,
+   "title": "苏州外贸进出口额单年首次突破4万亿元",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746130.shtml",
+   "summary": "中新网苏州12月10日电 (记者 钟升)苏州海关10日公布，今年前11个月，苏州累计进出口达4.01万亿元，单年首次突破4万亿元大关，同比增长57.5%。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:36:37.000Z",
+   "heat": 62,
+   "factors": {
+    "recency": 90,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746130.shtml"
+    }
+   ],
+   "keywords": [
+    "苏州",
+    "州外",
+    "外贸",
+    "贸进",
+    "进出",
+    "出口",
+    "口额",
+    "额单"
+   ]
+  },
+  {
+   "id": "t8",
+   "rank": 8,
+   "title": "我国汽车 1 至 11 月出口量首次突破千万辆，新能源汽车占比过半",
+   "url": "https://www.ithome.com/1/039/765.htm",
+   "summary": "IT之家 12 月 10 日消息，据央视新闻报道，记者今天（10 日）从中国汽车工业协会获悉，今年 1 至 11 月，我国汽车出口量首次突破 1000 万辆，其中新能源汽车出口占比过半，我国汽车出海实现了数量和结构的双突破。 IT之家从最新数据获悉，今年 1 至 11 月，我国汽车出口 1030.3 万辆，同比增长 62.4%。 从整体规模看，五年前的 20…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:07:23.000Z",
+   "heat": 61,
+   "factors": {
+    "recency": 90,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/765.htm"
+    }
+   ],
+   "keywords": [
+    "我国",
+    "国汽",
+    "汽车",
+    "月出",
+    "出口",
+    "口量",
+    "量首",
+    "首次"
+   ]
+  },
+  {
+   "id": "t9",
+   "rank": 9,
+   "title": "物理狩猎生存游戏《狩力全开》现已发售",
+   "url": "https://www.gcores.com/articles/223344",
+   "summary": "北京时间12月10日，物理狩猎生存游戏《狩力全开》正式登陆Steam。本作由Lazy Turtle Games开发、Polden Publishing发行，支持1至4人在线合作，Windows平台同步上线。本体定价29元，首发期间7折特惠，持续至12月23日；此外还有一份7.05元的支持者礼包，包含全部武器的24K黄金皮肤、一只金色腕表和一副金色墨镜。 一次…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T05:42:32.000Z",
+   "heat": 61,
+   "factors": {
+    "recency": 89,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 44
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223344"
+    }
+   ],
+   "keywords": [
+    "物理",
+    "理狩",
+    "狩猎",
+    "猎生",
+    "生存",
+    "存游",
+    "游戏",
+    "狩力"
+   ]
+  },
+  {
+   "id": "t10",
+   "rank": 10,
+   "title": "超600亿元金融“活水”赋能“十五五”广东林业发展",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746149.shtml",
+   "summary": "中新网广州12月10日电 (程景伟 林荫)广东省林业局近日分别与国家开发银行广东省分行、中国农业发展银行广东省分行、中国农业银行广东省分行共同发布《金融赋能广东林业高质量发展行动方案》。三家银行均把“十五五”期间支持广东林业的融资规模设在200亿元以上，合计超600亿元。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:12:53.000Z",
+   "heat": 60,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746149.shtml"
+    }
+   ],
+   "keywords": [
+    "600",
+    "亿元",
+    "元金",
+    "金融",
+    "活水",
+    "赋能",
+    "十五",
+    "五五"
+   ]
+  },
+  {
+   "id": "t11",
+   "rank": 11,
+   "title": "登顶全球最佳购物城市，上海凭什么“被全球买”？",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746155.shtml",
+   "summary": "观察｜登顶全球最佳购物城市，上海凭什么“被全球买”？",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:11:27.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746155.shtml"
+    }
+   ],
+   "keywords": [
+    "登顶",
+    "顶全",
+    "全球",
+    "球最",
+    "最佳",
+    "佳购",
+    "购物",
+    "物城"
+   ]
+  },
+  {
+   "id": "t12",
+   "rank": 12,
+   "title": "世界首个 350 兆瓦压缩空气储能电站“能储一号”山东泰安并网发电",
+   "url": "https://www.ithome.com/1/039/858.htm",
+   "summary": "IT之家 12 月 10 日消息，据央视新闻今日报道，记者从中国能建获悉，世界首个 350 兆瓦级压缩空气储能电站 ——“能储一号”山东泰安项目首次并网成功，标志着 350 兆瓦压缩空气储能全套技术路线成功打通，为我国长时储能工程化、规模化应用提供了工程样本。 压缩空气储能电站可简单理解为给电网建一个“地下储能空间”。用电低谷时，电力驱动压缩机将空气压缩后送…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:02:55.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 96,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/858.htm"
+    }
+   ],
+   "keywords": [
+    "350",
+    "世界",
+    "界首",
+    "首个",
+    "兆瓦",
+    "瓦压",
+    "压缩",
+    "缩空"
+   ]
+  },
+  {
+   "id": "t13",
+   "rank": 13,
+   "title": "12月10日“农产品批发价格200指数”比前一天上升0.18个点",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746136.shtml",
+   "summary": "中新网12月10日电 据农业农村部网站消息，农业农村部监测数据显示，12月10日“农产品批发价格200指数”为114.63，比昨天上升0.18个点，“菜篮子”产品批发价格指数为114.79，比昨天上升0.21个点。截至今日14:00时，全国农产品批发市场猪肉平均价格为15.18元/公斤，比昨天下降1.0%；牛肉75.83元/公斤，比昨天上升0.4%；羊肉67…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:48:21.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 92,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746136.shtml"
+    }
+   ],
+   "keywords": [
+    "200",
+    "0.18",
+    "农产",
+    "产品",
+    "品批",
+    "批发",
+    "发价",
+    "价格"
+   ]
+  },
+  {
+   "id": "t14",
+   "rank": 14,
+   "title": "“十四五”以来贵州累计增殖放流鱼苗1.26亿尾",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746137.shtml",
+   "summary": "中新网贵阳12月10日电 (石小杰)贵州省政府新闻办10日举行贵州省长江流域“十年禁渔”工作新闻发布会。“十四五”以来，贵州省累计增殖放流鱼苗1.26亿尾，其中珍稀鱼类470万尾。监测显示，赤水河、乌江鱼类种类由禁渔前的118种、55种，分别增至123种、83种。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:45:45.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 91,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746137.shtml"
+    }
+   ],
+   "keywords": [
+    "1.26",
+    "十四",
+    "四五",
+    "以来",
+    "来贵",
+    "贵州",
+    "州累",
+    "累计"
+   ]
+  },
+  {
+   "id": "t15",
+   "rank": 15,
+   "title": "因检测到“可疑活动”，日本国税厅官网暂停服务",
+   "url": "https://www.ithome.com/1/039/755.htm",
+   "summary": "IT之家 12 月 10 日消息，当地时间 12 月 9 日晚上 11 时后，日本国税厅宣布官方网站暂时停止服务，电子申报系统 e-Tax 的综合门户网站“e-Tax 主页”也无法访问。 当地时间今天（10 日）上午 10 时许，日本国税厅公布的原因是检测到了可疑通信，目前正对设备进行维护。 不过，纳税申报表制作工具和网页版 e-Tax 软件仍可使用。用户可…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T05:47:04.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 87,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 44
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/755.htm"
+    }
+   ],
+   "keywords": [
+    "因检",
+    "检测",
+    "测到",
+    "可疑",
+    "疑活",
+    "活动",
+    "日本",
+    "本国"
+   ]
+  },
+  {
+   "id": "t16",
+   "rank": 16,
+   "title": "赌石赌到开灵视，珠宝工坊经营游戏《地渊珠宝匠》现已正式发售！",
+   "url": "https://www.gcores.com/articles/223340",
+   "summary": "10月新品节备受关注的克苏鲁题材珠宝工坊经营游戏——《地渊珠宝匠》现已正式发售，原价55元。自12月10日起，游戏首发两周内享88折优惠，折后价48.4元。 此外，《地渊珠宝匠》分别与《深空当铺》、《维修物语》及《渊舟蚀影》推出了联动捆绑包，提供额外9折优惠，已拥有上述任意作品的玩家到手价最低仅为43.56 元。 Steam商店页：https://store…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T04:06:52.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 80,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223340"
+    }
+   ],
+   "keywords": [
+    "赌石",
+    "石赌",
+    "赌到",
+    "到开",
+    "开灵",
+    "灵视",
+    "珠宝",
+    "宝工"
+   ]
+  },
+  {
+   "id": "t17",
+   "rank": 17,
+   "title": "四川新增4家“国字号”制造业中试平台",
+   "url": "https://www.jiemian.com/article/15431611.html",
+   "summary": "四川省经济和信息化厅官微消息，近日，工业和信息化部公布第三批工业和信息化部重点培育中试平台名单，四川省创新核素偶联中试平台（成都通瑞生物制药公司）、多肽原料药及制剂中试平台（成都圣诺生物制药公司）、高性能模拟及数模混合芯片中试平台（天府新区科创和人才服务公司）、白酒智能酿造装备中试平台（泸州智通公司）等4家平台成功入选。至此，四川省获工业和信息化部重点培育的…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:12:45.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 96,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15431611.html"
+    }
+   ],
+   "keywords": [
+    "四川",
+    "川新",
+    "新增",
+    "国字",
+    "字号",
+    "制造",
+    "造业",
+    "业中"
+   ]
+  },
+  {
+   "id": "t18",
+   "rank": 18,
+   "title": "A股收评：超4600只个股飘红，三大指数集体收涨",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746152.shtml",
+   "summary": "A股收评：超4600只个股飘红，三大指数集体收涨；餐饮旅游大涨，半导体、贵金属、地产上涨，免税店、白酒、乳业概念爆发；石油天然气领跌",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:07:26.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 95,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746152.shtml"
+    }
+   ],
+   "keywords": [
+    "4600",
+    "股收",
+    "收评",
+    "只个",
+    "个股",
+    "股飘",
+    "飘红",
+    "三大"
+   ]
+  },
+  {
+   "id": "t19",
+   "rank": 19,
+   "title": "四川2026年加大民生投入 卫健领域民生实事预算同比增长86.5%",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746146.shtml",
+   "summary": "中新网成都12月10日电 (袁牟知博)四川省人民政府新闻办公室10日举行“万千气象看四川·开局向新见行动”系列主题新闻发布会(第七场)。据悉，2026年四川加大民生投入，其中，卫健领域7件民生实事预算资金达144.7亿元，同比增长86.5%；截至11月底，已向172.32万人发放育儿补贴54.07亿元。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:05:14.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 95,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746146.shtml"
+    }
+   ],
+   "keywords": [
+    "2026",
+    "86.5",
+    "四川",
+    "年加",
+    "加大",
+    "大民",
+    "民生",
+    "生投"
+   ]
+  },
+  {
+   "id": "t20",
+   "rank": 20,
+   "title": "最新考古学研究称，大象260万年前就上了古人类的餐桌",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746143.shtml",
+   "summary": "中新网北京12月10日电 (记者 孙自法)国际学术期刊《自然》北京时间12月10日凌晨在线发表一篇考古学论文称，一项研究显示，约260万年前，在非洲埃塞俄比亚，人类远古祖先曾与其他食肉动物争夺象肉。这意味着，大象260万年前就上了古人类的餐桌。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:03:30.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 95,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746143.shtml"
+    }
+   ],
+   "keywords": [
+    "260",
+    "最新",
+    "新考",
+    "考古",
+    "古学",
+    "学研",
+    "研究",
+    "究称"
+   ]
+  },
+  {
+   "id": "t21",
+   "rank": 21,
+   "title": "2026年12月10日国内成品油价格不作调整",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746144.shtml",
+   "summary": "中新网12月10日电 据国家发改委网站消息，11月26日国内成品油价格调整以来，国际市场原油价格震荡运行，按现行国内成品油价格机制测算，本次调价的前10个工作日平均价格与上次调价前10个工作日平均价格相比，调价金额每吨不足50元。根据《石油价格管理办法》第七条规定，本次汽、柴油价格不作调整，未调金额纳入下次调价时累加或冲抵。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:01:28.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 94,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746144.shtml"
+    }
+   ],
+   "keywords": [
+    "2026",
+    "日国",
+    "国内",
+    "内成",
+    "成品",
+    "品油",
+    "油价",
+    "价格"
+   ]
+  },
+  {
+   "id": "t22",
+   "rank": 22,
+   "title": "12353全国殡葬服务热线今起在沪启用",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746140.shtml",
+   "summary": "中新网上海12月10日电 (记者 郑莹莹)据上海市民政部门发布的消息，12月10日零时起，上海正式启用12353全国殡葬服务热线，成为全国首批开通该热线的地区之一。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:57:04.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 93,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746140.shtml"
+    }
+   ],
+   "keywords": [
+    "12353",
+    "全国",
+    "国殡",
+    "殡葬",
+    "葬服",
+    "服务",
+    "务热",
+    "热线"
+   ]
+  },
+  {
+   "id": "t23",
+   "rank": 23,
+   "title": "赶牛群、造哥布林筏：《Moove》与《Raftcraft》12月10日正式发售",
+   "url": "https://www.gcores.com/articles/223342",
+   "summary": "两款主打物理效果的冒险新作即将上线，支持最多 4 人同乐：其中《Moove》以抢先体验形式登场，两款游戏在发售初期均提供 10% 折扣优惠。 瑞典开发商 The Gang Studio 今日在 Steam 平台推出两款全新在线合作游戏：物理驱动的「赶牛」冒险《Moove》，以及哥布林造筏寻宝游戏《Raftcraft》。两款游戏均支持最多 4 人游玩，售价均为…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T04:21:33.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 81,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 46
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223342"
+    }
+   ],
+   "keywords": [
+    "moove",
+    "raftcraft",
+    "赶牛",
+    "牛群",
+    "造哥",
+    "哥布",
+    "布林",
+    "林筏"
+   ]
+  },
+  {
+   "id": "t24",
+   "rank": 24,
+   "title": "美国众议院通过对中国汽车禁令 中方：保护主义措施损害的是美国消费者利益",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746163.shtml",
+   "summary": "中新网北京12月10日电 (记者 郭超凯)中国外交部发言人毛宁10日主持例行记者会。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:23:53.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 98,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746163.shtml"
+    }
+   ],
+   "keywords": [
+    "美国",
+    "国众",
+    "众议",
+    "议院",
+    "院通",
+    "通过",
+    "过对",
+    "对中"
+   ]
+  },
+  {
+   "id": "t25",
+   "rank": 25,
+   "title": "湖南省财信产业基金管理公司增资至约95.7亿",
+   "url": "https://www.jiemian.com/article/15431656.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:19:16.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 98,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15431656.html"
+    }
+   ],
+   "keywords": [
+    "95.7",
+    "湖南",
+    "南省",
+    "省财",
+    "财信",
+    "信产",
+    "产业",
+    "业基"
+   ]
+  },
+  {
+   "id": "t26",
+   "rank": 26,
+   "title": "博主晒新交付尊界 V800 汽车，曝刹车踏板支架已换金属件",
+   "url": "https://www.ithome.com/1/039/848.htm",
+   "summary": "IT之家 12 月 10 日消息，博主 @不大爱吃鱼的老莫 昨晚在社交平台上发布视频，称新交付的尊界 V800 刹车踏板支架已换成金属件，并在视频中展示了驾驶位踏板区域。 有网友认为这个价位的车不应该为了省成本而使用塑料件，博主直言：“塑料件更贵。” 据IT之家此前报道，今年 10 月，尊界 V800 刹车踏板相关测试视频在各大平台引发热议。尊界汽车官方随后…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:56:01.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 95,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/848.htm"
+    }
+   ],
+   "keywords": [
+    "v800",
+    "博主",
+    "主晒",
+    "晒新",
+    "新交",
+    "交付",
+    "付尊",
+    "尊界"
+   ]
+  },
+  {
+   "id": "t27",
+   "rank": 27,
+   "title": "微软携手 TITAN Haptics，让 Win11 PC 配件真正“有手感”",
+   "url": "https://www.ithome.com/1/039/834.htm",
+   "summary": "IT之家 12 月 10 日消息，微软于 12 月 8 日宣布携手 TITAN Haptics 公司，将 Windows 11 的高级触觉反馈功能推广到更多 PC 鼠标和兼容输入设备，相关成果会在明年 1 月召开的 CES 2027 活动期间展示。 微软近期已在 Windows 11 中原生加入高级触觉反馈。IT之家援引博文介绍，用户使用触控板、鼠标和触控笔…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:53:04.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 95,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/834.htm"
+    }
+   ],
+   "keywords": [
+    "titan",
+    "haptics",
+    "win11",
+    "微软",
+    "软携",
+    "携手",
+    "配件",
+    "件真"
+   ]
+  },
+  {
+   "id": "t28",
+   "rank": 28,
+   "title": "下载量破 600 万、74% 来自 Win10/Win11 用户：Zorin OS 18.2 乘胜追击发布",
+   "url": "https://www.ithome.com/1/039/791.htm",
+   "summary": "IT之家 12 月 10 日消息，Zorin OS 昨日（12 月 9 日）发布博文，在宣布该发行版下载量突破 600 万次、且 74% 来自 Windows 系统后，宣布推出 Zorin OS 18.2 版本。 博文称伴随着 Windows 10 系统的扩展安全更新将于 2027 年 10 月结束，大量电脑可能因 Windows 11 的硬件门槛被淘汰。…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:38:39.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 26
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/791.htm"
+    }
+   ],
+   "keywords": [
+    "600",
+    "win10",
+    "win11",
+    "zorin",
+    "18.2",
+    "下载",
+    "载量",
+    "量破"
+   ]
+  },
+  {
+   "id": "t29",
+   "rank": 29,
+   "title": "微软修复 Win11 循环重启问题，解决昔日刻录光盘留下的“隐形炸弹”",
+   "url": "https://www.ithome.com/1/039/764.htm",
+   "summary": "IT之家 12 月 10 日消息，科技媒体 Notebookcheck 昨日（12 月 9 日）发布博文，报道称在 12 月 Windows 11 累积更新中，微软已修复因旧版刻录软件遗留驱动不兼容，而导致设备更新后陷入启动循环的问题。 IT之家此前报道，微软承认 2026 年 10 月 28 日及之后发布的部分 Windows 11 更新，可能导致使用旧版…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:01:42.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 89,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/764.htm"
+    }
+   ],
+   "keywords": [
+    "win11",
+    "微软",
+    "软修",
+    "修复",
+    "循环",
+    "环重",
+    "重启",
+    "启问"
+   ]
+  },
+  {
+   "id": "t30",
+   "rank": 30,
+   "title": "微软 DirectX 12 神经渲染实测：新接口让游戏 AI 推理最高提速 9.6 倍",
+   "url": "https://www.ithome.com/1/039/750.htm",
+   "summary": "IT之家 12 月 10 日消息，基准测试软件 Evolve 的开发商 Traverse Research 于 12 月 7 日发布报告，测试了微软 DirectX 12 着色器模型 6.10 版本中引入的“线性代数”（LinAlg）接口，结果显示在 AI 神经网络推理这一环节，相比较传统方式，新接口最高可以提升 9.6 倍。 IT之家注：“线性代数”是微软…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T05:26:37.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 85,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 38
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/750.htm"
+    }
+   ],
+   "keywords": [
+    "directx",
+    "9.6",
+    "微软",
+    "神经",
+    "经渲",
+    "渲染",
+    "染实",
+    "实测"
+   ]
+  },
+  {
+   "id": "t31",
+   "rank": 31,
+   "title": "《刺猬索尼克4》首曝预告 索尼克VS机械索尼克 开启跨时空冒险",
+   "url": "https://www.gcores.com/articles/223343",
+   "summary": "由美国派拉蒙影片公司出品、改编自全球知名游戏的电影《刺猬索尼克4》发布首支预告与首款海报。索尼克小队再度回归，这一次更有新成员艾咪加入，他们将携手对抗不同时空的蛋头博士以及神秘的机械索尼克，蛋头博士通过在不同时空制造混乱，让索尼克所在的宇宙毁于一旦，为了解决这场巨大危机，索尼克不得不穿越时空，从过去到未来，阻止蛋头博士的邪恶阴谋，改写历史拯救世界。 <内嵌内…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T05:22:51.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 87,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223343"
+    }
+   ],
+   "keywords": [
+    "刺猬",
+    "猬索",
+    "索尼",
+    "尼克",
+    "首曝",
+    "曝预",
+    "预告",
+    "机械"
+   ]
+  },
+  {
+   "id": "t32",
+   "rank": 32,
+   "title": "《进击的巨人3》发售宣传视频",
+   "url": "https://www.ign.com.cn/jjdjrcomic/64604/jin-ji-de-ju-ren-3-fa-shou-xuan-chuan-shi-pin",
+   "summary": "开始吧 为了最后的告别 开始吧，为了最后的告别。《进击的巨人3》是一款能让玩家从开端到结局体验《进击的巨人》故事的游戏，除了首次在本作登场、与“九大巨人”展开令人屏息的激战与全新的剧情内容之外，过去系列中曾经描绘的范围也将重新打造为全新的体验，毫无保留地呈现直到故事高潮为止的全部剧情。游戏现已登陆PS5、XBOX Series、Switch 2及PC平台。",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T03:13:59.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 75,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 56
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/jjdjrcomic/64604/jin-ji-de-ju-ren-3-fa-shou-xuan-chuan-shi-pin"
+    }
+   ],
+   "keywords": [
+    "进击",
+    "击的",
+    "的巨",
+    "巨人",
+    "发售",
+    "售宣",
+    "宣传",
+    "传视"
+   ]
+  },
+  {
+   "id": "t33",
+   "rank": 33,
+   "title": "里程碑时刻，蔚来全国建成 10,000 座充换电站",
+   "url": "https://www.ithome.com/1/039/783.htm",
+   "summary": "IT之家 12 月 10 日消息，蔚来今日公布数据，截至今日，蔚来全国建成 10,000 座充换电站，其中换电站 4,346 座，充电站 5,654 座、充电桩 33,053 根，累计提供超 1.3 亿次换电。 就在两天前，蔚来刚刚宣布第 98 条蔚来加电风景线 —— G317 川藏北线正式贯通。线路全长 2,422 公里，沿途布局 22 座充换电站，从成都…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:35:54.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/783.htm"
+    }
+   ],
+   "keywords": [
+    "000",
+    "里程",
+    "程碑",
+    "碑时",
+    "时刻",
+    "蔚来",
+    "来全",
+    "全国"
+   ]
+  },
+  {
+   "id": "t34",
+   "rank": 34,
+   "title": "抖音：全年累计处置 AI 侵权违规短视频、图集超 277 万条",
+   "url": "https://www.ithome.com/1/039/776.htm",
+   "summary": "IT之家 12 月 10 日消息，9 日下午，抖音黑板报通过官方公众号发布《抖音关于 AI 仿冒侵权公众人物的治理公告》称，近期，针对利用 AI 技术伪造、冒用公众人物肖像形象，虚构人物关系、编造虚假人设进行带货营销等典型侵权行为，平台开展了专项治理行动。 根据公告内容，2026 年以来，抖音持续加强对 AI 仿冒侵权内容的识别与处置能力，通过公众人物反馈与…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:32:43.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/776.htm"
+    }
+   ],
+   "keywords": [
+    "277",
+    "抖音",
+    "全年",
+    "年累",
+    "累计",
+    "计处",
+    "处置",
+    "侵权"
+   ]
+  },
+  {
+   "id": "t35",
+   "rank": 35,
+   "title": "盖世小鸡官宣参展 CES 2027，新一代 ULTRA 手柄即将亮相",
+   "url": "https://www.ithome.com/1/039/697.htm",
+   "summary": "IT之家 12 月 10 日消息，游戏控制器制造商盖世小鸡 (GameSir) 北京时间今日凌晨宣布将参与 CES 2027 消费电子展，带来新一代 ULTRA 手柄家族。 从预热图片上来看，此次新品将覆盖对称布局的九尾狐 (Tarantula) 等多款产品，而位于正中的 XBOX 布局型号很可能集成了显示屏幕。",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T03:54:38.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 75,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/697.htm"
+    }
+   ],
+   "keywords": [
+    "ces",
+    "2027",
+    "ultra",
+    "盖世",
+    "世小",
+    "小鸡",
+    "鸡官",
+    "官宣"
+   ]
+  },
+  {
+   "id": "t36",
+   "rank": 36,
+   "title": "澳大利亚多家企业、单位接连遭网络攻击，民众开始彻底放弃网购",
+   "url": "https://www.ithome.com/1/039/866.htm",
+   "summary": "IT之家 12 月 10 日消息，今天（10 日）下午，据路透社报道，澳大利亚多家知名企业接连遭到网络攻击，公众对企业保护个人数据能力的信心受到冲击，一些人甚至彻底放弃网购。 从澳大利亚最大连锁超市伍尔沃思，到澳大利亚邮政、银行及医疗保健企业，一连串数据泄露事件令澳大利亚承受冲击，不仅扰乱了服务，也使数百万人的数据外泄。 IT之家从报道中获悉，澳大利亚民众坦…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T07:05:58.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 97,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/866.htm"
+    }
+   ],
+   "keywords": [
+    "澳大",
+    "大利",
+    "利亚",
+    "亚多",
+    "多家",
+    "家企",
+    "企业",
+    "单位"
+   ]
+  },
+  {
+   "id": "t37",
+   "rank": 37,
+   "title": "今晚国内成品油价格不调整",
+   "url": "https://www.ithome.com/1/039/850.htm",
+   "summary": "IT之家 12 月 10 日消息，根据国家发展改革委消息，11 月 26 日国内成品油价格调整以来，国际市场原油价格震荡运行，按现行国内成品油价格机制测算，本次调价的前 10 个工作日平均价格与上次调价前 10 个工作日平均价格相比，调价金额每吨不足 50 元。根据《石油价格管理办法》第七条规定，本次汽、柴油价格不作调整，未调金额纳入下次调价时累加或冲抵。…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T06:59:15.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 96,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/039/850.htm"
+    }
+   ],
+   "keywords": [
+    "今晚",
+    "晚国",
+    "国内",
+    "内成",
+    "成品",
+    "品油",
+    "油价",
+    "价格"
+   ]
+  },
+  {
+   "id": "t38",
+   "rank": 38,
+   "title": "全球单月平均气温首次较工业化前高出2摄氏度",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746071.shtml",
+   "summary": "欧盟气候监测机构哥白尼气候变化服务局10日发布报告说，今年11月是有记录以来最暖的11月，也是首个月均气温超过工业化前(1850年至1900年)同期水平2摄氏度的月份。受超强厄尔尼诺事件和人类活动引发的全球变暖共同影响，2026年可能成为有记录以来最热的一年。",
+   "category": "world",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T04:18:05.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 74,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "chinanews-world",
+     "name": "中新网·国际",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746071.shtml"
+    }
+   ],
+   "keywords": [
+    "全球",
+    "球单",
+    "单月",
+    "月平",
+    "平均",
+    "均气",
+    "气温",
+    "温首"
+   ]
+  },
+  {
+   "id": "t39",
+   "rank": 39,
+   "title": "《上古卷轴3：晨风》刚刚在XBOX平台获得成就支持",
+   "url": "https://www.ign.com.cn/the-elder-scrolls-iii-morrowind/64615/shang-gu-juan-zhou-3chen-feng-gang-gang-zai-xboxping-tai-huo-de-cheng-jiu-zhi-chi",
+   "summary": "有重玩的动力了",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-10T04:22:25.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 81,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/the-elder-scrolls-iii-morrowind/64615/shang-gu-juan-zhou-3chen-feng-gang-gang-zai-xboxping-tai-huo-de-cheng-jiu-zhi-chi"
+    }
+   ],
+   "keywords": [
+    "xbox",
+    "上古",
+    "古卷",
+    "卷轴",
+    "晨风",
+    "刚刚",
+    "刚在",
+    "平台"
+   ]
+  },
+  {
+   "id": "t40",
+   "rank": 40,
+   "title": "Live: Russia targets Ukrainian port ahead of Putin's year-end news conference",
+   "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
+   "summary": "Russia said its forces struck two vessels carrying military cargo in Ukraine's port of Chornomorsk on Thursday, hours before President Vladimir Putin holds his marathon end-of-year…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-10T06:35:05.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 91,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on"
+    }
+   ],
+   "keywords": [
+    "live",
+    "russia",
+    "targets",
+    "ukrainian",
+    "port",
+    "ahead",
+    "putin's",
+    "year-end"
+   ]
+  }
+ ]
+}
