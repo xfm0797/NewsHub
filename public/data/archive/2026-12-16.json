@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T15:17:04+00:00",
+ "generatedAt": "2026-12-16T22:59:44+00:00",
  "stats": {
   "total": 60,
   "sources": 16,
-  "sourcesOk": 13,
+  "sourcesOk": 14,
   "categories": {
    "china": 15,
    "world": 15,
@@ -17,49 +17,1066 @@
   {
    "id": "t1",
    "rank": 1,
-   "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750060.shtml",
-   "summary": "新华社美国迈阿密12月16日电(记者宿亮)当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
-   "category": "china",
+   "title": "微软发布 Win11 Experimental 频道 Build 26340.10280 预览版：Windows 搜索新增内联计算、单位换算等能力",
+   "url": "https://www.ithome.com/1/043/186.htm",
+   "summary": "IT之家 12 月 17 日消息，微软昨天（12 月 16 日）发布博文，邀请 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新，包含 Build 26340.10280 更新。 本次推送是继周一向 Beta、Beta（26H1）以及 Experimental（Future Platf…",
+   "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-16T15:06:37.000Z",
-   "heat": 62,
+   "publishedAt": "2026-12-16T22:34:18.000Z",
+   "heat": 59,
    "factors": {
-    "recency": 98,
-    "authority": 80,
+    "recency": 97,
+    "authority": 75,
     "coverage": 0,
-    "signal": 36
+    "signal": 26
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750060.shtml"
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/043/186.htm"
     }
    ],
    "keywords": [
-    "习近",
-    "近平",
-    "平圆",
-    "圆满",
-    "满结",
-    "结束",
-    "束出",
-    "出席"
+    "win11",
+    "experimental",
+    "build",
+    "26340.10280",
+    "windows",
+    "微软",
+    "软发",
+    "发布"
    ]
   },
   {
    "id": "t2",
    "rank": 2,
+   "title": "SpaceX联手博通研发AI芯片，拟于2028年开始生产",
+   "url": "https://www.jiemian.com/article/15455960.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:54:20.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 99,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455960.html"
+    }
+   ],
+   "keywords": [
+    "spacex",
+    "2028",
+    "联手",
+    "手博",
+    "博通",
+    "通研",
+    "研发",
+    "芯片"
+   ]
+  },
+  {
+   "id": "t3",
+   "rank": 3,
+   "title": "半导体主题ETF突破2000亿元，设备赛道资金与景气度共振",
+   "url": "https://www.jiemian.com/article/15455958.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:46:13.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455958.html"
+    }
+   ],
+   "keywords": [
+    "etf",
+    "2000",
+    "半导",
+    "导体",
+    "体主",
+    "主题",
+    "突破",
+    "亿元"
+   ]
+  },
+  {
+   "id": "t4",
+   "rank": 4,
+   "title": "富时A50期指连续夜盘收涨0.19%",
+   "url": "https://www.jiemian.com/article/15455939.html",
+   "summary": "富时A50期指连续夜盘收涨0.19%，报12686点。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:44:58.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455939.html"
+    }
+   ],
+   "keywords": [
+    "a50",
+    "0.19",
+    "富时",
+    "期指",
+    "指连",
+    "连续",
+    "续夜",
+    "夜盘"
+   ]
+  },
+  {
+   "id": "t5",
+   "rank": 5,
+   "title": "利弗莫尔中概股龙头指数收涨1.28%",
+   "url": "https://www.jiemian.com/article/15455928.html",
+   "summary": "利弗莫尔中概股龙头指数收涨1.28%。成分股中，麦思智能涨超13%，慧荣科技涨超9%，日月光半导体涨超7%，联电、南茂科技涨超6%。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:44:48.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455928.html"
+    }
+   ],
+   "keywords": [
+    "1.28",
+    "利弗",
+    "弗莫",
+    "莫尔",
+    "尔中",
+    "中概",
+    "概股",
+    "股龙"
+   ]
+  },
+  {
+   "id": "t6",
+   "rank": 6,
+   "title": "美股收盘：纳指、标普500指数涨超1%，费城半导体指数大涨约6%",
+   "url": "https://www.jiemian.com/article/15455935.html",
+   "summary": "美股三大指数集体收涨，纳指涨1.48%，标普500指数涨1.17%，道指涨0.43%。费城半导体指数涨5.99%，创逾三周来最大涨幅。芯片股大涨，ARM、超微电脑涨超9%，高通涨超7%，英特尔涨超4%，Meta、英伟达涨超3%。存储股、光通信大幅上涨，Ciena涨超13%，闪迪、希捷科技、西部数据涨超11%，SK海力士涨超9%，美光科技、Lumentum涨超…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:44:36.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455935.html"
+    }
+   ],
+   "keywords": [
+    "500",
+    "美股",
+    "股收",
+    "收盘",
+    "纳指",
+    "标普",
+    "指数",
+    "数涨"
+   ]
+  },
+  {
+   "id": "t7",
+   "rank": 7,
+   "title": "在岸人民币兑美元较周二夜盘收盘跌110点",
+   "url": "https://www.jiemian.com/article/15455920.html",
+   "summary": "在岸人民币兑美元（CNY）北京时间03:00收报6.7130元，较周二夜盘收盘跌110点。成交量628.82亿美元。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:44:00.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455920.html"
+    }
+   ],
+   "keywords": [
+    "110",
+    "在岸",
+    "岸人",
+    "人民",
+    "民币",
+    "币兑",
+    "兑美",
+    "美元"
+   ]
+  },
+  {
+   "id": "t8",
+   "rank": 8,
+   "title": "欧洲主要股指集体收跌，德国DAX30指数跌1.28%",
+   "url": "https://www.jiemian.com/article/15455902.html",
+   "summary": "欧洲主要股指集体收跌，德国DAX30指数跌1.28%，英国富时100指数跌1%，法国CAC40指数跌1.37%，欧洲斯托克50指数跌0.89%。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:43:37.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455902.html"
+    }
+   ],
+   "keywords": [
+    "dax30",
+    "1.28",
+    "欧洲",
+    "洲主",
+    "主要",
+    "要股",
+    "股指",
+    "指集"
+   ]
+  },
+  {
+   "id": "t9",
+   "rank": 9,
+   "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml",
+   "summary": "中新社伦敦12月16日电 (记者 欧阳开宇)英国国家统计局16日公布数据显示，英国11月消费者价格指数(CPI)同比涨幅持平于3.6%，未如市场预期小幅上行。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:16:25.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 92,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml"
+    }
+   ],
+   "keywords": [
+    "cpi",
+    "3.6",
+    "英国",
+    "同比",
+    "比涨",
+    "涨幅",
+    "央行",
+    "行加"
+   ]
+  },
+  {
+   "id": "t10",
+   "rank": 10,
+   "title": "俄乌两天交换2004名被俘军人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750071.shtml",
+   "summary": "中新社莫斯科12月16日电 俄罗斯国防部16日表示，当天502名俄军事人员已从乌克兰控制地区返回。作为交换，502名乌克兰军人被移交给乌方。此次在白俄罗斯戈梅利州“新古塔”边境检查站进行的俄乌大规模交换被俘人员行动持续两天，双方各自交换了1002名军人。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:14:21.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 92,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750071.shtml"
+    }
+   ],
+   "keywords": [
+    "2004",
+    "俄乌",
+    "乌两",
+    "两天",
+    "天交",
+    "交换",
+    "名被",
+    "被俘"
+   ]
+  },
+  {
+   "id": "t11",
+   "rank": 11,
+   "title": "Brazil’s Indigenous leader Chief Raoni laid to rest in Amazon rainforest",
+   "url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral",
+   "summary": "Brazilian Indigenous leader Raoni Metuktire, who spent five decades campaigning to protect the Amazon rainforest from illegal logging and mining, was buried on Wednesday in his anc…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:45:20.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 98,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261216-brazil-chief-raoni-amazon-funeral"
+    }
+   ],
+   "keywords": [
+    "brazil",
+    "indigenous",
+    "leader",
+    "chief",
+    "raoni",
+    "laid",
+    "rest",
+    "amazon"
+   ]
+  },
+  {
+   "id": "t12",
+   "rank": 12,
+   "title": "“反弹道导弹联盟”会议在巴黎举行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml",
+   "summary": "中新社巴黎12月16日电 (记者 李洋)“反弹道导弹联盟”会议当地时间16日在巴黎举行。法国总统马克龙与到访的乌克兰总统泽连斯基举行会谈，继续推进联合反弹道导弹计划。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:17:31.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 92,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml"
+    }
+   ],
+   "keywords": [
+    "反弹",
+    "弹道",
+    "道导",
+    "导弹",
+    "弹联",
+    "联盟",
+    "会议",
+    "议在"
+   ]
+  },
+  {
+   "id": "t13",
+   "rank": 13,
+   "title": "Google agrees to $1 billion children's privacy settlement over AI search",
+   "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+   "summary": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Fe…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:37:13.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 97,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
+    }
+   ],
+   "keywords": [
+    "google",
+    "agrees",
+    "billion",
+    "children's",
+    "privacy",
+    "settlement",
+    "over",
+    "search"
+   ]
+  },
+  {
+   "id": "t14",
+   "rank": 14,
+   "title": "塞尔维亚军工厂大火已被扑灭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750074.shtml",
+   "summary": "当地时间12月16日，塞尔维亚内务部通报称，紧急情况部门人员已将巴里奇“第一火花”军工厂发生的火灾扑灭。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:21:02.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 93,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750074.shtml"
+    }
+   ],
+   "keywords": [
+    "塞尔",
+    "尔维",
+    "维亚",
+    "亚军",
+    "军工",
+    "工厂",
+    "厂大",
+    "大火"
+   ]
+  },
+  {
+   "id": "t15",
+   "rank": 15,
+   "title": "上市券商中期分红迎来集中落地期，板块或步入政策底市场底交汇阶段",
+   "url": "https://www.jiemian.com/article/15455951.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:45:46.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455951.html"
+    }
+   ],
+   "keywords": [
+    "上市",
+    "市券",
+    "券商",
+    "商中",
+    "中期",
+    "期分",
+    "分红",
+    "红迎"
+   ]
+  },
+  {
+   "id": "t16",
+   "rank": 16,
+   "title": "国际原油期货结算价大幅收涨",
+   "url": "https://www.jiemian.com/article/15455925.html",
+   "summary": "国际原油期货结算价大幅收涨。WTI原油期货1月合约结算价报78.34美元/桶，涨幅2.97%。布伦特原油期货2月合约结算价报86.18美元/桶，涨幅3.62%。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:44:13.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455925.html"
+    }
+   ],
+   "keywords": [
+    "国际",
+    "际原",
+    "原油",
+    "油期",
+    "期货",
+    "货结",
+    "结算",
+    "算价"
+   ]
+  },
+  {
+   "id": "t17",
+   "rank": 17,
+   "title": "三大政策性银行 集体发声",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml",
+   "summary": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:10:43.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 91,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml"
+    }
+   ],
+   "keywords": [
+    "三大",
+    "大政",
+    "政策",
+    "策性",
+    "性银",
+    "银行",
+    "集体",
+    "体发"
+   ]
+  },
+  {
+   "id": "t18",
+   "rank": 18,
+   "title": "EU, India sign 'mother of all trade deals'",
+   "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+   "summary": "The EU and India have signed what they've dubbed 'the mother of all trade deals.' The pact has been two decades in the making, but took on new urgency as both sides try to reduce t…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T21:56:57.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 91,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+    }
+   ],
+   "keywords": [
+    "india",
+    "sign",
+    "mother",
+    "all",
+    "trade",
+    "deals'"
+   ]
+  },
+  {
+   "id": "t19",
+   "rank": 19,
+   "title": "国际贵金属期货普遍收跌",
+   "url": "https://www.jiemian.com/article/15455947.html",
+   "summary": "国际贵金属期货普遍收跌，COMEX黄金期货跌1.65%，报3676.5美元/盎司；COMEX白银期货跌1.81%，报42.55美元/盎司。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T22:45:08.000Z",
+   "heat": 52,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15455947.html"
+    }
+   ],
+   "keywords": [
+    "国际",
+    "际贵",
+    "贵金",
+    "金属",
+    "属期",
+    "期货",
+    "货普",
+    "普遍"
+   ]
+  },
+  {
+   "id": "t20",
+   "rank": 20,
+   "title": "Uganda arrests former army chief on subversion charges",
+   "url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
+   "summary": "In tonight's edition, Uganda arrests a former army chief turned opposition figure on subversion charges. Also, in DRC, rebels from the FRN group, formerly known as the M23, have ad…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T21:33:18.000Z",
+   "heat": 52,
+   "factors": {
+    "recency": 87,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges"
+    }
+   ],
+   "keywords": [
+    "uganda",
+    "arrests",
+    "former",
+    "army",
+    "chief",
+    "subversion",
+    "charges"
+   ]
+  },
+  {
+   "id": "t21",
+   "rank": 21,
+   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+   "url": "https://www.koreatimes.co.kr/world/20261217/nvidia-ceo-huang-acknowledged-more-affairs-with-foreigners-sources-say?utm_source=rss",
+   "summary": "Nvidia CEO Jensen Huang acknowledged having multiple affairs with foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony tol…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/nvidia-ceo-huang-acknowledged-more-affairs-with-foreigners-sources-say?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "nvidia",
+    "ceo",
+    "huang",
+    "acknowledged",
+    "more",
+    "affairs",
+    "with",
+    "foreigners"
+   ]
+  },
+  {
+   "id": "t22",
+   "rank": 22,
+   "title": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks",
+   "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks?utm_source=rss",
+   "summary": "NEW YORK — Oil prices rose more than 3 percent on Wednesday after a surprise draw in U.S. crude inventories and fresh attacks on tankers in the Gulf, though concerns over weakening…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "oil",
+    "climbs",
+    "over",
+    "surprise",
+    "crude",
+    "draw",
+    "middle",
+    "east"
+   ]
+  },
+  {
+   "id": "t23",
+   "rank": 23,
+   "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
+   "url": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management?utm_source=rss",
+   "summary": "DUBAI — Iran's Revolutionary Guards Navy said in a statement on Wednesday that four oil tankers were on fire in the strategic Strait of Hormuz, declaring a \"new phase of management…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "iran",
+    "says",
+    "oil",
+    "tankers",
+    "fire",
+    "hormuz",
+    "announces",
+    "new"
+   ]
+  },
+  {
+   "id": "t24",
+   "rank": 24,
+   "title": "EU countries to vote on 'Made in Europe' proposal dropping Japan, S. Korea",
+   "url": "https://www.koreatimes.co.kr/world/20261217/eu-countries-to-vote-on-made-in-europe-proposal-dropping-japan-s-korea?utm_source=rss",
+   "summary": "BRUSSELS — Ireland proposed on Wednesday dropping Japan and South Korea from a list of countries eligible under planned EU \"Made in Europe\" rules, while offering automakers greater…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/eu-countries-to-vote-on-made-in-europe-proposal-dropping-japan-s-korea?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "countries",
+    "vote",
+    "made",
+    "europe'",
+    "proposal",
+    "dropping",
+    "japan",
+    "korea"
+   ]
+  },
+  {
+   "id": "t25",
+   "rank": 25,
+   "title": "Google to let schools opt out of AI search under FTC settlement",
+   "url": "https://www.koreatimes.co.kr/world/20261217/google-to-let-schools-opt-out-of-ai-search-under-ftc-settlement?utm_source=rss",
+   "summary": "Google said Wednesday it will let schools using its search tool opt out of artificial intelligence following a settlement with the Federal Trade Commission. The Mountain View, Cali…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/google-to-let-schools-opt-out-of-ai-search-under-ftc-settlement?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "google",
+    "let",
+    "schools",
+    "opt",
+    "out",
+    "search",
+    "under",
+    "ftc"
+   ]
+  },
+  {
+   "id": "t26",
+   "rank": 26,
+   "title": "US awards over $3 mil. to parents of student who died after N. Korea detention",
+   "url": "https://www.koreatimes.co.kr/world/20261217/us-awards-over-3-mil-to-parents-of-student-who-died-after-n-korea-detention?utm_source=rss",
+   "summary": "NEW YORK — A U.S. court has ordered that $3.27 million of frozen North Korean funds be paid as compensation to the family of Otto Warmbier, an American student who died in 2017 aft…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/us-awards-over-3-mil-to-parents-of-student-who-died-after-n-korea-detention?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "awards",
+    "over",
+    "mil.",
+    "parents",
+    "student",
+    "who",
+    "died",
+    "after"
+   ]
+  },
+  {
+   "id": "t27",
+   "rank": 27,
+   "title": "Trump administration says AI so far changing jobs, not eliminating them, in new tracker",
+   "url": "https://www.koreatimes.co.kr/world/20261217/trump-administration-says-ai-so-far-changing-jobs-not-eliminating-them-in-new-tracker?utm_source=rss",
+   "summary": "WASHINGTON — The Trump administration on Wednesday launched an initiative to monitor how artificial intelligence is reshaping the U.S. economy — an effort to try to reassure a skep…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/trump-administration-says-ai-so-far-changing-jobs-not-eliminating-them-in-new-tracker?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "trump",
+    "administration",
+    "says",
+    "far",
+    "changing",
+    "jobs",
+    "not",
+    "eliminating"
+   ]
+  },
+  {
+   "id": "t28",
+   "rank": 28,
+   "title": "Xi says Trump told him US could export more computing chips to China",
+   "url": "https://www.koreatimes.co.kr/world/20261217/xi-says-trump-told-him-us-could-export-more-computing-chips-to-china?utm_source=rss",
+   "summary": "U.S. President Donald Trump told Chinese President Xi Jinping at the Group of 20 summit that the United States is willing to export more computing chips to China, according a state…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/xi-says-trump-told-him-us-could-export-more-computing-chips-to-china?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "says",
+    "trump",
+    "told",
+    "him",
+    "could",
+    "export",
+    "more",
+    "computing"
+   ]
+  },
+  {
+   "id": "t29",
+   "rank": 29,
+   "title": "Lutnick, Seoul deny report of US request for 15% Samsung stake",
+   "url": "https://www.koreatimes.co.kr/world/20261217/lutnick-seoul-deny-report-of-us-request-for-15-samsung-stake?utm_source=rss",
+   "summary": "U.S. Commerce Secretary Howard Lutnick and South Korea's presidential office on Wednesday denied a Financial Times (FT) report that Washington had sought a 15 percent stake in Sams…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/lutnick-seoul-deny-report-of-us-request-for-15-samsung-stake?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "lutnick",
+    "seoul",
+    "deny",
+    "report",
+    "request",
+    "for",
+    "samsung",
+    "stake"
+   ]
+  },
+  {
+   "id": "t30",
+   "rank": 30,
+   "title": "S. Korea's Lee heads to Peru for summit with Fujimori",
+   "url": "https://www.koreatimes.co.kr/world/20261217/s-koreas-lee-heads-to-peru-for-summit-with-fujimori?utm_source=rss",
+   "summary": "MIAMI — South Korean President Lee Jae Myung departed for Peru on Wednesday after wrapping up his visit to Miami to take part in the annual Group of 20 (G20) summit. Lee arrived in…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/s-koreas-lee-heads-to-peru-for-summit-with-fujimori?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "korea's",
+    "lee",
+    "heads",
+    "peru",
+    "for",
+    "summit",
+    "with",
+    "fujimori"
+   ]
+  },
+  {
+   "id": "t31",
+   "rank": 31,
+   "title": "S. Korea, US aim to set OPCON transfer year at SCM in early 2027",
+   "url": "https://www.koreatimes.co.kr/world/20261217/s-korea-us-aim-to-set-opcon-transfer-year-at-scm-in-early-2027?utm_source=rss",
+   "summary": "WASHINGTON — South Korea and the United States aim to announce a target year for the envisioned transfer of wartime operational control (OPCON) from Washington to Seoul at their an…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:57:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261217/s-korea-us-aim-to-set-opcon-transfer-year-at-scm-in-early-2027?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "korea",
+    "aim",
+    "set",
+    "opcon",
+    "transfer",
+    "year",
+    "scm",
+    "early"
+   ]
+  },
+  {
+   "id": "t32",
+   "rank": 32,
    "title": "《纳尼亚传奇：魔法师的外甥》预告发布，2027 年 4 月 2 日上线 Netflix",
    "url": "https://www.ithome.com/1/043/105.htm",
    "summary": "IT之家 12 月 16 日消息，Netflix 今日放出了奇幻电影《纳尼亚传奇：魔法师的外甥》正式预告片。 Netflix 表示，这部作品是 C.S. 刘易斯《纳尼亚传奇》系列中《魔法师的外甥》的首次影视改编，故事将呈现纳尼亚世界的起源。 预告片展现了迪哥里 · 柯克和波莉 · 普拉默两名孩子进入隐藏世界的冒险经历。迪哥里的叔叔安德鲁进行的魔法实验，让两人…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-16T12:05:02.000Z",
-   "heat": 62,
+   "heat": 50,
    "factors": {
-    "recency": 78,
+    "recency": 44,
     "authority": 75,
     "coverage": 0,
     "signal": 72
@@ -83,17 +1100,152 @@
    ]
   },
   {
-   "id": "t3",
-   "rank": 3,
+   "id": "t33",
+   "rank": 33,
+   "title": "Mega Man: Dual Override launches April 23, 2027",
+   "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027",
+   "summary": "Mega Man: Dual Override will launch for PlayStation 5, Xbox Series, Switch 2, PlayStation 4, …",
+   "category": "game",
+   "lang": "en",
+   "publishedAt": "2026-12-16T22:11:50.000Z",
+   "heat": 49,
+   "factors": {
+    "recency": 95,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "gematsu",
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
+    }
+   ],
+   "keywords": [
+    "mega",
+    "man",
+    "dual",
+    "override",
+    "launches",
+    "april",
+    "2027"
+   ]
+  },
+  {
+   "id": "t34",
+   "rank": 34,
+   "title": "Halo 2 And 3 Veteran Returns To Franchise For Next Game As Halo Studios Boss Leaves",
+   "url": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
+   "summary": "Following the announcement that Activision had brought on Methodical Games to make the next Halo game, it's now been confirmed that CJ Cowan, a Bungie veteran, has joined the team…",
+   "category": "game",
+   "lang": "en",
+   "publishedAt": "2026-12-16T19:37:25.000Z",
+   "heat": 47,
+   "factors": {
+    "recency": 80,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "gamespot",
+     "name": "GameSpot",
+     "url": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/"
+    }
+   ],
+   "keywords": [
+    "halo",
+    "and",
+    "veteran",
+    "returns",
+    "franchise",
+    "for",
+    "next",
+    "game"
+   ]
+  },
+  {
+   "id": "t35",
+   "rank": 35,
+   "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布",
+   "url": "https://www.ithome.com/1/043/181.htm",
+   "summary": "IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站。 据介绍，这款机型正面配备两颗 RGB 风扇，可配合铝制散热器让树莓派 5 工作得更加稳定。内置两个 M.2 SSD 插槽，可以扩展树莓派 5 的存储空间。 同时，该设备还带有…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T15:40:53.000Z",
+   "heat": 47,
+   "factors": {
+    "recency": 57,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 38
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/043/181.htm"
+    }
+   ],
+   "keywords": [
+    "nas",
+    "pironman",
+    "ultra",
+    "将树",
+    "树莓",
+    "莓派",
+    "变身",
+    "身迷"
+   ]
+  },
+  {
+   "id": "t36",
+   "rank": 36,
+   "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+   "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+   "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+   "category": "tech",
+   "lang": "en",
+   "publishedAt": "2026-12-16T19:46:55.000Z",
+   "heat": 46,
+   "factors": {
+    "recency": 78,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "arstechnica",
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
+    }
+   ],
+   "keywords": [
+    "firmware",
+    "suggests",
+    "performance",
+    "tuned",
+    "for",
+    "reviews",
+    "site",
+    "not"
+   ]
+  },
+  {
+   "id": "t37",
+   "rank": 37,
    "title": "mouse 发布 G TUNE W5 游戏本：15.3\" 机身，1.58kg 质量",
    "url": "https://www.ithome.com/1/043/153.htm",
    "summary": "IT之家 12 月 16 日消息，日本 PC 企业 MouseComputer 当地时间今日宣布推出 G TUNE W5 游戏笔记本电脑。其搭载 15.3\" 屏幕，内置 74Whr 电池，机身厚度 19.6mm，质量 1.58kg。 IT之家了解到，G TUNE W5 采用英特尔酷睿 Ultra 7 处理器 255H 搭配 NVIDIA（英伟达）GeForc…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-16T14:06:08.000Z",
-   "heat": 61,
+   "heat": 46,
    "factors": {
-    "recency": 91,
+    "recency": 51,
     "authority": 75,
     "coverage": 0,
     "signal": 46
@@ -117,51 +1269,17 @@
    ]
   },
   {
-   "id": "t4",
-   "rank": 4,
-   "title": "地平线发布具身智能体框架 HoloAgent-1，支持 Harness 递归自改进与多机协作",
-   "url": "https://www.ithome.com/1/043/158.htm",
-   "summary": "IT之家 12 月 16 日消息，地平线机器人实验室今日发布 HoloAgent-1。将机器人导航、操作、单机执行及异构多机协作整合至统一框架，支持仿真验证与真机部署。 IT之家注意到，HoloAgent-1 将大模型的决策能力贯穿任务规划、工具调度、执行检查与任务控制全过程，可根据现场观测及执行反馈动态调整计划。该框架还支持离线递归自改进（RSI），通过分…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:26:37.000Z",
-   "heat": 60,
-   "factors": {
-    "recency": 94,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 38
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/158.htm"
-    }
-   ],
-   "keywords": [
-    "holoagent-1",
-    "harness",
-    "地平",
-    "平线",
-    "线发",
-    "发布",
-    "布具",
-    "具身"
-   ]
-  },
-  {
-   "id": "t5",
-   "rank": 5,
+   "id": "t38",
+   "rank": 38,
    "title": "Zynoo 推出全铝磁轴键盘 U75：三段式分裂空格，首发价 849 元",
    "url": "https://www.ithome.com/1/043/148.htm",
    "summary": "IT之家 12 月 16 日消息，外设品牌 Zynoo 昨日发售了 U75 键盘。其采用 75% 配列，拥有全铝合金 CNC 机身，基于霍尔效应传感器磁轴方案，支持 8kHz 回报率单模有线连接，首发价为 849 元。 这一型号的特色在于空格可在单键 6.25U 和三键 2.25U + 1.75U + 2.25U 两种模式间切换，在紧凑的布局中提供更多输入配…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-16T13:35:56.000Z",
-   "heat": 60,
+   "heat": 46,
    "factors": {
-    "recency": 88,
+    "recency": 49,
     "authority": 75,
     "coverage": 0,
     "signal": 48
@@ -185,1191 +1303,69 @@
    ]
   },
   {
-   "id": "t6",
-   "rank": 6,
-   "title": "学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750059.shtml",
-   "summary": "中新社北京12月16日电 (朱贺 徐雪莹 金志成)多位大陆学者16日接受中新社采访时表示，今年以来，在中方申明“台湾问题是中美关系中最重要的问题”基础上，美国总统特朗普不支持民进党当局及其“台独”想法和举动的信号更加明确。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T15:09:34.000Z",
-   "heat": 59,
-   "factors": {
-    "recency": 99,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750059.shtml"
-    }
-   ],
-   "keywords": [
-    "学者",
-    "特朗",
-    "朗普",
-    "普不",
-    "不支",
-    "支持",
-    "持民",
-    "民进"
-   ]
-  },
-  {
-   "id": "t7",
-   "rank": 7,
-   "title": "严春芳新诗集《内心的声音》发布暨诵读分享会在京举行",
-   "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750040.shtml",
-   "summary": "中新网北京12月16日电 (李若晗)大众诗人严春芳新诗集《内心的声音》发布暨诵读分享会16日在北京举行。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:47:27.000Z",
-   "heat": 59,
-   "factors": {
-    "recency": 84,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 44
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750040.shtml"
-    }
-   ],
-   "keywords": [
-    "严春",
-    "春芳",
-    "芳新",
-    "新诗",
-    "诗集",
-    "内心",
-    "心的",
-    "的声"
-   ]
-  },
-  {
-   "id": "t8",
-   "rank": 8,
-   "title": "Superheat 推出月租 799 美元的“热水器”：内置两块 RTX 4090",
-   "url": "https://www.ithome.com/1/043/164.htm",
-   "summary": "IT之家 12 月 16 日消息，据科技媒体 TechSpot 今天报道，之前做比特币矿机的 Superheat 公司，现在拿出了最新产品 Superheat I2C，宣传标语为“和你的数据中心一起洗澡”（Shower with Your Data Center）。 据介绍，这款产品内置 16 核 32 线程的 AMD 锐龙 9 9950X3D 处理器、12…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T15:01:46.000Z",
-   "heat": 58,
-   "factors": {
-    "recency": 98,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 20
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/164.htm"
-    }
-   ],
-   "keywords": [
-    "superheat",
-    "799",
-    "rtx",
-    "4090",
-    "推出",
-    "出月",
-    "月租",
-    "美元"
-   ]
-  },
-  {
-   "id": "t9",
-   "rank": 9,
-   "title": "北汽 L3 级自动驾驶上路通行试点运营满一周年：累计订单里程破 20.8 万公里，0 违章、0 事故",
-   "url": "https://www.ithome.com/1/043/159.htm",
-   "summary": "IT之家 12 月 16 日消息，北汽集团今日宣布，北汽 L3 级自动驾驶上路通行试点运营满一周年。 据介绍，截至 2026 年 12 月 15 日，北汽 L3 级自动驾驶累计订单里程突破 20.8 万公里，累计服务订单 7063 单，实现 0 违章、0 事故。 据IT之家此前报道，去年 12 月 23 日，首批 L3 级高速公路自动驾驶车辆专用号牌由北京市…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:32:29.000Z",
-   "heat": 58,
-   "factors": {
-    "recency": 94,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 26
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/159.htm"
-    }
-   ],
-   "keywords": [
-    "20.8",
-    "北汽",
-    "级自",
-    "自动",
-    "动驾",
-    "驾驶",
-    "驶上",
-    "上路"
-   ]
-  },
-  {
-   "id": "t10",
-   "rank": 10,
-   "title": "ST华谊：股票收盘价首次低于1元，公司股票可能被终止上市",
-   "url": "https://www.jiemian.com/article/15455734.html",
-   "summary": "12月16日晚间，华谊兄弟传媒股份有限公司发布公告称，当日公司股票收盘价为0.85元/股，首次出现股票收盘价低于1元的情形。根据《深圳证券交易所创业板股票上市规则》第10.2.3条的规定，上市公司首次出现股票收盘价格低于1元情形的，应当在次一交易日披露公司股票可能被终止上市的风险提示公告。根据《深圳证券交易所创业板股票上市规则》第10.2.1条的规定，若公司…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:54:10.000Z",
-   "heat": 58,
-   "factors": {
-    "recency": 85,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 48
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15455734.html"
-    }
-   ],
-   "keywords": [
-    "华谊",
-    "股票",
-    "票收",
-    "收盘",
-    "盘价",
-    "价首",
-    "首次",
-    "次低"
-   ]
-  },
-  {
-   "id": "t11",
-   "rank": 11,
-   "title": "高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750007.shtml",
-   "summary": "当地时间15日，二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密闭幕，但日本首相高市早苗在会议期间的一些举动，却在日本舆论场引发对其“低存在感”和外交能力的担忧。",
-   "category": "world",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:14:29.000Z",
-   "heat": 58,
-   "factors": {
-    "recency": 83,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 48
-   },
-   "sources": [
-    {
-     "id": "chinanews-world",
-     "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750007.shtml"
-    }
-   ],
-   "keywords": [
-    "g20",
-    "高市",
-    "市早",
-    "早苗",
-    "峰会",
-    "会争",
-    "争议",
-    "议不"
-   ]
-  },
-  {
-   "id": "t12",
-   "rank": 12,
-   "title": "G20迈阿密时间，习近平三次讲话里的“共同关注”",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750046.shtml",
-   "summary": "中新社北京12月16日电 题：G20迈阿密时间，习近平三次讲话里的“共同关注”",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:09:08.000Z",
-   "heat": 57,
-   "factors": {
-    "recency": 88,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750046.shtml"
-    }
-   ],
-   "keywords": [
-    "g20",
-    "迈阿",
-    "阿密",
-    "密时",
-    "时间",
-    "习近",
-    "近平",
-    "平三"
-   ]
-  },
-  {
-   "id": "t13",
-   "rank": 13,
-   "title": "地平线发布具身智能体框架HoloAgent-1",
-   "url": "https://www.jiemian.com/article/15455695.html",
-   "summary": "12月16日，地平线机器人实验室发布HoloAgent-1。据介绍，HoloAgent-1将大模型的决策能力贯穿任务执行全过程，依据执行反馈动态调整计划与分工，首次在统一的机器人智能体（Robot-Use Agent，RUA）框架下，贯通导航与操作、单机执行与异构多机协作、仿真验证与真机部署。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:42:27.000Z",
-   "heat": 57,
-   "factors": {
-    "recency": 83,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 48
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15455695.html"
-    }
-   ],
-   "keywords": [
-    "holoagent-1",
-    "地平",
-    "平线",
-    "线发",
-    "发布",
-    "布具",
-    "具身",
-    "身智"
-   ]
-  },
-  {
-   "id": "t14",
-   "rank": 14,
-   "title": "学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
-   "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10750022.shtml",
-   "summary": "中新社澳门12月16日电 12月15日至16日，学习贯彻党的二十届五中全会精神中央宣讲团在澳门特区为中央驻澳机构和中资企业代表、澳门特区管治团队和社会各界代表进行两场宣讲，并赴政府综合服务中心调研交流。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T12:06:28.000Z",
-   "heat": 57,
-   "factors": {
-    "recency": 69,
-    "authority": 80,
-    "coverage": 57,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10750022.shtml"
-    },
-    {
-     "id": "chinanews-china",
-     "name": "中新网·国内",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749960.shtml"
-    }
-   ],
-   "keywords": [
-    "学习",
-    "习贯",
-    "贯彻",
-    "彻党",
-    "党的",
-    "的二",
-    "二十",
-    "十届"
-   ]
-  },
-  {
-   "id": "t15",
-   "rank": 15,
-   "title": "国台办发布会聚焦“双城论坛”、台艺文人士大陆参会受威胁等热点",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749917.shtml",
-   "summary": "中新社北京12月16日电 (记者 张杨彬 黄欣欣)国务院台办例行新闻发布会16日在北京举行，发言人陈斌华就同一天在台举办的“2026上海台北城市论坛”(以下称“双城论坛”)、台陆委会扬言处罚参加中国文联十二大与中国作协十一大的台湾文艺界人士等热点回答记者提问。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T11:39:44.000Z",
-   "heat": 57,
-   "factors": {
-    "recency": 66,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 70
-   },
-   "sources": [
-    {
-     "id": "chinanews-china",
-     "name": "中新网·国内",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749917.shtml"
-    }
-   ],
-   "keywords": [
-    "国台",
-    "台办",
-    "办发",
-    "发布",
-    "布会",
-    "会聚",
-    "聚焦",
-    "双城"
-   ]
-  },
-  {
-   "id": "t16",
-   "rank": 16,
-   "title": "Romania on the front line against Russian hybrid warfare",
-   "url": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare",
-   "summary": "Sharing a 600-kilometre border with Ukraine, Romania is particularly vulnerable to Russia's hybrid war. As host to 3,500 NATO troops, and with the largest NATO base in Europe under…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-16T15:10:45.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 99,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare"
-    }
-   ],
-   "keywords": [
-    "romania",
-    "the",
-    "front",
-    "line",
-    "against",
-    "russian",
-    "hybrid",
-    "warfare"
-   ]
-  },
-  {
-   "id": "t17",
-   "rank": 17,
-   "title": "麦家：文学和新闻本是一体同源",
-   "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750057.shtml",
-   "summary": "中新网杭州12月16日电(记者 上官云)15日，2026中国新媒体大会开幕式暨主论坛在杭州举行。会上，中国作家协会副主席、知名作家麦家亮相，分享了许多有价值的内容。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T15:01:35.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 97,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750057.shtml"
-    }
-   ],
-   "keywords": [
-    "麦家",
-    "文学",
-    "学和",
-    "和新",
-    "新闻",
-    "闻本",
-    "本是",
-    "是一"
-   ]
-  },
-  {
-   "id": "t18",
-   "rank": 18,
-   "title": "“两冬一夏”验证新规出台后，消息称多家车企调整产品节奏、部分新车延后上市",
-   "url": "https://www.ithome.com/1/043/157.htm",
-   "summary": "IT之家 12 月 16 日消息，10 月 10 日，工信部、公安部、生态环境部、市场监管总局联合发布《关于进一步加强汽车产品创新设计和研发测试验证有关管理工作的通知（征求意见稿）》。 IT之家注意到，通知明确新申报车型的环境适应性验证周期应不少于 1 年，且包含从高寒 — 高温 — 高寒试验次序（“两冬一夏”），测试车辆应为多辆，完整覆盖整个验证周期，且确…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:25:41.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 94,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/157.htm"
-    }
-   ],
-   "keywords": [
-    "两冬",
-    "冬一",
-    "一夏",
-    "验证",
-    "证新",
-    "新规",
-    "规出",
-    "出台"
-   ]
-  },
-  {
-   "id": "t19",
-   "rank": 19,
-   "title": "天孚通信回应近期股价波动：依法合规开展投资者关系管理、股份回购等工作",
-   "url": "https://www.jiemian.com/article/15455752.html",
-   "summary": "针对公司如何看待近期市值及股价波动，天孚通信12月16日表示，公司股价受资本市场整体走势、行业发展情况、市场情绪及投资者预期等多重因素影响。公司始终重视市值管理工作，坚持以提升经营质量和内在价值为基础，通过持续做好主营业务、加强技术创新、提升产品竞争力和运营效率，夯实公司长期发展的基础。同时，公司持续完善信息披露，加强与资本市场的沟通交流，增进投资者对公司经…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:04:03.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 87,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15455752.html"
-    }
-   ],
-   "keywords": [
-    "天孚",
-    "孚通",
-    "通信",
-    "信回",
-    "回应",
-    "应近",
-    "近期",
-    "期股"
-   ]
-  },
-  {
-   "id": "t20",
-   "rank": 20,
-   "title": "微信上线“声音清晰度增强”功能",
-   "url": "https://www.jiemian.com/article/15455675.html",
-   "summary": "12月16日，微信宣布上线“声音清晰度增强”功能。据介绍，新功能针对听损频段做智能补偿，声音变清晰了，也不会失真，让语音消息、音视频通话、听文字消息更清晰。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:28:15.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 81,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 44
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15455675.html"
-    }
-   ],
-   "keywords": [
-    "微信",
-    "信上",
-    "上线",
-    "声音",
-    "音清",
-    "清晰",
-    "晰度",
-    "度增"
-   ]
-  },
-  {
-   "id": "t21",
-   "rank": 21,
-   "title": "广西柳州市鱼峰区回应“一小学遭强拆”",
-   "url": "https://www.jiemian.com/article/15455669.html",
-   "summary": "",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:27:48.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 81,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 44
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15455669.html"
-    }
-   ],
-   "keywords": [
-    "广西",
-    "西柳",
-    "柳州",
-    "州市",
-    "市鱼",
-    "鱼峰",
-    "峰区",
-    "区回"
-   ]
-  },
-  {
-   "id": "t22",
-   "rank": 22,
-   "title": "未来已来，玩家将迎来春天还是冬天？ | 中国单机游戏30年-免费回（下）",
-   "url": "https://www.gcores.com/radios/221876",
-   "summary": "本期时间轴制作：雏雏 十个问题进入下半场，狼叔想说的东西越发多了起来。中国单机游戏里的诸多故事，在发生的那一刻都显得重如千钧，但多年之后再回首，却发现它只是历史的一瞥。我们从中能够得到哪些值得留存的记忆和故事？有哪些人的名字，作为玩家的我们应当记得？有关中国游戏的问题，仅仅这十个是不够的。在正式节目之中，我们还会听到更多的问题。敬请期待《从神鹰到悟空》的正式…",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:00:00.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 86,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 26
-   },
-   "sources": [
-    {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/radios/221876"
-    }
-   ],
-   "keywords": [
-    "未来",
-    "来已",
-    "已来",
-    "玩家",
-    "家将",
-    "将迎",
-    "迎来",
-    "来春"
-   ]
-  },
-  {
-   "id": "t23",
-   "rank": 23,
-   "title": "世嘉新作《异于天堂》配置要求公开， 2027 年 1 月 15 日发售",
-   "url": "https://www.ithome.com/1/043/075.htm",
-   "summary": "IT之家 12 月 16 日消息，世嘉新作《异于天堂》（STRANGER THAN HEAVEN）PC 版配置要求现已公布。本作将在 2027 年 1 月 15 日正式发售，登陆 XBOX Series X|S、PC (Steam)、PlayStation 5 平台。 IT之家附本作具体配置要求如下： 最低配置推荐配置 操作系统Windows 11Windo…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T10:54:45.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 71,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 56
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/075.htm"
-    }
-   ],
-   "keywords": [
-    "2027",
-    "世嘉",
-    "嘉新",
-    "新作",
-    "异于",
-    "于天",
-    "天堂",
-    "配置"
-   ]
-  },
-  {
-   "id": "t24",
-   "rank": 24,
-   "title": "国内首例：海底超大直径盾构机“海天号”在青岛完成原位拆解，核心部件无损回收",
-   "url": "https://www.ithome.com/1/043/163.htm",
-   "summary": "IT之家 12 月 16 日消息，据科技日报，12 月 16 日，青岛胶州湾第二隧道南线主线隧道内，随着“动力心脏”主驱动系统安全运出，总重超 5000 吨的超大直径盾构机“海天号”顺利完成原位拆解，全部构件安全出洞，实现核心部件无损回收。 这是国内首例海底超大直径盾构机原位拆解作业，标志着我国长距离海底隧道建设技术取得重大突破。 “海天号”盾构机开挖直径…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T15:01:20.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 98,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 8
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/163.htm"
-    }
-   ],
-   "keywords": [
-    "国内",
-    "内首",
-    "首例",
-    "海底",
-    "底超",
-    "超大",
-    "大直",
-    "直径"
-   ]
-  },
-  {
-   "id": "t25",
-   "rank": 25,
-   "title": "途牛第三季度归母净利润同比下降45.3%",
-   "url": "https://www.jiemian.com/article/15455793.html",
-   "summary": "12月16日，途牛公司公布截至2026年9月30日止第三季度未经审计财务业绩：净收入为人民币2.114亿元，同比增长4.6%；归属于途牛公司普通股股东的净利润为人民币1080万元，上年同期为人民币1980万元。该公司对2026年第四季度净收入的预期区间为人民币1.235亿元至1.297亿元，同比增长0%至5%。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:41:54.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 93,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15455793.html"
-    }
-   ],
-   "keywords": [
-    "45.3",
-    "途牛",
-    "牛第",
-    "第三",
-    "三季",
-    "季度",
-    "度归",
-    "归母"
-   ]
-  },
-  {
-   "id": "t26",
-   "rank": 26,
-   "title": "利弗莫尔中概股龙头指数盘初上涨1%",
-   "url": "https://www.jiemian.com/article/15455790.html",
-   "summary": "12月16日，利弗莫尔中概股龙头指数盘初上涨1%，报7924.06点。成分股中，慧荣科技涨6.34%，日月光投控涨6.21%，联电涨5.88%，奇景光电涨4.67%，台积电涨4.39%。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:32:24.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 92,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15455790.html"
-    }
-   ],
-   "keywords": [
-    "利弗",
-    "弗莫",
-    "莫尔",
-    "尔中",
-    "中概",
-    "概股",
-    "股龙",
-    "龙头"
-   ]
-  },
-  {
-   "id": "t27",
-   "rank": 27,
-   "title": "美股纳指高开近1%，芯片股走强，费城半导体指数大涨5%",
-   "url": "https://www.jiemian.com/article/15455788.html",
-   "summary": "12月16日，美股三大指数开盘涨跌不一，道琼斯指数跌0.22%，标普500指数涨0.48%，纳斯达克综合指数涨0.98%。芯片股集体走强，费城半导体指数涨5.28%，Cerebras涨超8%，希捷科技、ARM、AMD涨超7%，美光科技涨超6%，西部数据涨超5%。美股“科技七巨头”普涨，苹果股价下跌0.39%，谷歌-C股价上涨0.11%，微软股价上涨0.17%…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:31:54.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 92,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15455788.html"
-    }
-   ],
-   "keywords": [
-    "美股",
-    "股纳",
-    "纳指",
-    "指高",
-    "高开",
-    "开近",
-    "芯片",
-    "片股"
-   ]
-  },
-  {
-   "id": "t28",
-   "rank": 28,
-   "title": "A parent's guide to AI holiday gifts",
-   "url": "https://www.france24.com/en/tv-shows/entre-nous/20261216-a-parent-s-guide-to-ai-holiday-gifts",
-   "summary": "Parents around the world are currently thinking about Christmas gifts for their children. This year, toy shelves are filled with AI-powered dolls, teddy bears and robots that chat…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-16T14:01:05.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 89,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/entre-nous/20261216-a-parent-s-guide-to-ai-holiday-gifts"
-    }
-   ],
-   "keywords": [
-    "parent's",
-    "guide",
-    "holiday",
-    "gifts"
-   ]
-  },
-  {
-   "id": "t29",
-   "rank": 29,
-   "title": "韩国多个出入境服务网站遭黑客攻击，约 1.2 万名外国人的个人信息外泄",
-   "url": "https://www.ithome.com/1/043/150.htm",
-   "summary": "IT之家 12 月 16 日消息，韩国法务部前天表示，韩国电子旅行许可（K-ETA，面向免签外国旅客）网站遭黑客攻击，初步估计约 1.2 万名外国人的申请信息遭到泄露。 韩国法务部透露，当地时间 12 月 13 日 15 时许，黑客利用 K-ETA 网站的安全漏洞发起攻击，具体泄露规模和事件经过仍在调查中，泄露数据包括旅客姓名、护照号码、出生日期、性别、国籍…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:46:44.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 89,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/150.htm"
-    }
-   ],
-   "keywords": [
-    "1.2",
-    "韩国",
-    "国多",
-    "多个",
-    "个出",
-    "出入",
-    "入境",
-    "境服"
-   ]
-  },
-  {
-   "id": "t30",
-   "rank": 30,
-   "title": "一汽红旗官宣：天工全系在售车型组合辅助驾驶系统终身免费",
-   "url": "https://www.ithome.com/1/043/132.htm",
-   "summary": "IT之家 12 月 16 日消息，一汽红旗官方今日发文宣布，红旗天工全系在售车型：天工 05（不含青春版）、天工 07、全新一代天工 08 组合辅助驾驶系统终身免费。 IT之家查询获悉，红旗司南智驾是红旗品牌开发的智能驾驶辅助系统，支持全景环视、泊车领航辅助、遥控泊车辅助、记忆泊车辅助、循迹倒车辅助等泊车辅助功能；支持高快领航辅助，智能调车速、转弯、绕行障碍…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T12:27:58.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 80,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/132.htm"
-    }
-   ],
-   "keywords": [
-    "一汽",
-    "汽红",
-    "红旗",
-    "旗官",
-    "官宣",
-    "天工",
-    "工全",
-    "全系"
-   ]
-  },
-  {
-   "id": "t31",
-   "rank": 31,
-   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-   "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-   "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
-   "category": "tech",
-   "lang": "en",
-   "publishedAt": "2026-12-16T15:14:56.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 100,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "arstechnica",
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-    }
-   ],
-   "keywords": [
-    "china",
-    "says",
-    "donald",
-    "trump",
-    "and",
-    "jinping",
-    "agreed",
-    "cooperate"
-   ]
-  },
-  {
-   "id": "t32",
-   "rank": 32,
-   "title": "Adobe 推出“一键关闭生成式 AI”功能，支持 Lightroom、Photoshop",
-   "url": "https://www.ithome.com/1/043/160.htm",
-   "summary": "IT之家 12 月 16 日消息，Adobe 今天宣布向 Lightroom、Photoshop 等 Creative Cloud 应用推送更新，允许用户一键关闭应用内的所有生成式 AI 功能。本月初，《纽约时报》曾要求旗下自由摄影师避免使用新版 Photoshop 2027，担忧部分 AI 功能影响新闻照片真实性。 据IT之家了解，该功能支持 Photos…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:45:33.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 96,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 8
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/160.htm"
-    }
-   ],
-   "keywords": [
-    "adobe",
-    "lightroom",
-    "photoshop",
-    "推出",
-    "一键",
-    "键关",
-    "关闭",
-    "闭生"
-   ]
-  },
-  {
-   "id": "t33",
-   "rank": 33,
-   "title": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
-   "url": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
-   "summary": "French President Emmanuel Macron on Wednesday hit back at Donald Trump after his American counterpart suggested at the G20 President Volodymyr Zelensky did not want a deal to end t…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-16T14:26:50.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 92,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting"
-    }
-   ],
-   "keywords": [
-    "replay",
-    "macron",
-    "hits",
-    "back",
-    "trump",
-    "ukraine",
-    "after",
-    "zelensky"
-   ]
-  },
-  {
-   "id": "t34",
-   "rank": 34,
-   "title": "山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人",
-   "url": "https://www.ithome.com/1/043/145.htm",
-   "summary": "IT之家 12 月 16 日消息，山东大学齐鲁交通学院今日宣布，山东大学工程机器人系 12 月 6 日在济南正式揭牌成立。这是全国首个以“工程机器人”命名的院系，依托山东大学齐鲁交通学院建设。 工程机器人系将机器人技术、人工智能、感知控制与土木、机械等学科交叉融合，面向隧道掘进、桥梁架设、道路铺装、建筑建造等工程场景，承担勘探、施工、检测、运维等任务。IT之…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T13:25:36.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 87,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/145.htm"
-    }
-   ],
-   "keywords": [
-    "山东",
-    "东大",
-    "大学",
-    "学成",
-    "成立",
-    "立全",
-    "全国",
-    "国首"
-   ]
-  },
-  {
-   "id": "t35",
-   "rank": 35,
-   "title": "《战锤40K：战争黎明4》评测：找到了做好这类游戏的配方",
-   "url": "https://www.ign.com.cn/warhammer-40000-dawn-of-war-iv/64777/zhan-chui-40kzhan-zheng-li-ming-4-ping-ce-zhao-dao-liao-zuo-hao-zhe-lei-you-xi-de-pei-fang",
-   "summary": "找到了做好这类游戏的配方 事实证明，《战锤40K：战争黎明4》全面升级初代《战争黎明》的制作路线大获成功。尽管战术有时稍显混乱，但沉浸在混乱中也别有一番乐趣。我希望开发商还可以继续在这个《战锤》的沙盒中大展身手，毕竟他们显然掌握了做好这类游戏的秘方。",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T08:46:38.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 65,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 56
-   },
-   "sources": [
-    {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/warhammer-40000-dawn-of-war-iv/64777/zhan-chui-40kzhan-zheng-li-ming-4-ping-ce-zhao-dao-liao-zuo-hao-zhe-lei-you-xi-de-pei-fang"
-    }
-   ],
-   "keywords": [
-    "40k",
-    "战锤",
-    "战争",
-    "争黎",
-    "黎明",
-    "评测",
-    "找到",
-    "到了"
-   ]
-  },
-  {
-   "id": "t36",
-   "rank": 36,
-   "title": "网易 MuMu 模拟器持续打击破解软件、山寨网址，配合警方将涉案人员抓捕归案",
-   "url": "https://www.ithome.com/1/043/162.htm",
-   "summary": "IT之家 12 月 16 日消息，网易 MuMu 模拟器官方今日发布了关于破解行为的处置通报，称其配合警方破获一起针对 MuMu 模拟器会员的违法破解案件，相关涉案人员已被抓捕归案。 MuMu 模拟器官方提醒，未知来源的文件可能存在安全隐患，并可能造成数据泄露。用户应通过官方渠道获取软件，避免使用来源不明的安装包或链接。MuMu 模拟器还表示，将持续打击各类…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-16T14:56:50.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 97,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/043/162.htm"
-    }
-   ],
-   "keywords": [
-    "mumu",
-    "网易",
-    "模拟",
-    "拟器",
-    "器持",
-    "持续",
-    "续打",
-    "打击"
-   ]
-  },
-  {
-   "id": "t37",
-   "rank": 37,
-   "title": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
-   "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
-   "summary": "France's highest court will on Wednesday decide whether to refer Marine Le Pen's appeal against her embezzlement conviction to the Constitutional Council and potentially delay any…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-16T14:19:24.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 91,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election"
-    }
-   ],
-   "keywords": [
-    "pen",
-    "seeks",
-    "overturn",
-    "embezzlement",
-    "conviction",
-    "ahead",
-    "french",
-    "presidential"
-   ]
-  },
-  {
-   "id": "t38",
-   "rank": 38,
-   "title": "From crematoriums to fridges, hackers turn everyday machines into targets",
-   "url": "https://www.france24.com/en/europe/20261216-from-crematoriums-to-fridges-hackers-turn-everyday-machines-into-targets",
-   "summary": "Cyber warfare is no longer confined to government servers and power grids. Hackers are now going after crematoriums, wineries and water supplies, exploiting a variety of internet-c…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-16T14:19:16.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 91,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261216-from-crematoriums-to-fridges-hackers-turn-everyday-machines-into-targets"
-    }
-   ],
-   "keywords": [
-    "from",
-    "crematoriums",
-    "fridges",
-    "hackers",
-    "turn",
-    "everyday",
-    "machines",
-    "into"
-   ]
-  },
-  {
    "id": "t39",
    "rank": 39,
-   "title": "France battles disinformation ahead of elections",
-   "url": "https://www.france24.com/en/video/20261216-france-battles-disinformation-ahead-of-elections",
-   "summary": "Just a few months out from France's presidential election, authorities are gearing up for the fight against disinformation. Prime Minister Sébastien Lecornu has put forward measure…",
-   "category": "world",
+   "title": "The Best RPGs Of 2026 According To Metacritic",
+   "url": "https://www.gamespot.com/articles/the-best-rpgs-of-2026-according-to-metacritic/",
+   "summary": "From swords-and-sorcery adventuring to espionage missions defined by Cold War-era paranoia, these were the best-reviewed RPGs of 2026. Last year's best-reviewed RPGs were dominated…",
+   "category": "game",
    "lang": "en",
-   "publishedAt": "2026-12-16T14:12:47.000Z",
-   "heat": 53,
+   "publishedAt": "2026-12-16T17:00:00.000Z",
+   "heat": 45,
    "factors": {
-    "recency": 90,
-    "authority": 85,
+    "recency": 67,
+    "authority": 75,
     "coverage": 0,
-    "signal": 0
+    "signal": 12
    },
    "sources": [
     {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261216-france-battles-disinformation-ahead-of-elections"
+     "id": "gamespot",
+     "name": "GameSpot",
+     "url": "https://www.gamespot.com/articles/the-best-rpgs-of-2026-according-to-metacritic/"
     }
    ],
    "keywords": [
-    "france",
-    "battles",
-    "disinformation",
-    "ahead",
-    "elections"
+    "the",
+    "best",
+    "rpgs",
+    "2026",
+    "according",
+    "metacritic"
    ]
   },
   {
    "id": "t40",
    "rank": 40,
-   "title": "Death toll in India coal mine blast rises to 18 as hopes of survivors fade",
-   "url": "https://www.france24.com/en/video/20261216-death-toll-in-india-coal-mine-blast-rises-to-18-as-hopes-of-survivors-fade",
-   "summary": "The death toll from an explosion at an Indian coal mine that trapped 50 miners underground rose to 18 on Wednesday and the chances of finding survivors were bleak, with one senior…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-16T14:11:05.000Z",
-   "heat": 53,
+   "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+   "url": "https://www.ithome.com/1/043/183.htm",
+   "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。 模型定价： 输入：每百万 Tokens 6 美元（IT之家注：现汇率约合 4…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-16T16:16:02.000Z",
+   "heat": 45,
    "factors": {
-    "recency": 90,
-    "authority": 85,
+    "recency": 60,
+    "authority": 75,
     "coverage": 0,
-    "signal": 0
+    "signal": 26
    },
    "sources": [
     {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261216-death-toll-in-india-coal-mine-blast-rises-to-18-as-hopes-of-survivors-fade"
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/043/183.htm"
     }
    ],
    "keywords": [
-    "death",
-    "toll",
-    "india",
-    "coal",
-    "mine",
-    "blast",
-    "rises",
-    "hopes"
+    "gemini",
+    "titanium",
+    "chrome",
+    "谷歌",
+    "歌发",
+    "发布",
+    "前沿",
+    "沿网"
    ]
   }
  ]
