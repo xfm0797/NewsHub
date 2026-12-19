@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generatedAt": "2026-12-19T16:55:10+00:00",
+ "generatedAt": "2026-12-19T21:09:35+00:00",
  "stats": {
   "total": 60,
   "sources": 16,
@@ -23,9 +23,9 @@
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T15:10:11.000Z",
-   "heat": 65,
+   "heat": 57,
    "factors": {
-    "recency": 87,
+    "recency": 63,
     "authority": 75,
     "coverage": 0,
     "signal": 72
@@ -51,54 +51,15 @@
   {
    "id": "t2",
    "rank": 2,
-   "title": "7名军人在俄军方医院火灾中死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
-   "summary": "俄罗斯南部军区19日通报称，伏尔加格勒一处军方医院当天发生火灾，造成7名军人死亡。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T13:47:40.000Z",
-   "heat": 60,
-   "factors": {
-    "recency": 70,
-    "authority": 80,
-    "coverage": 57,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml"
-    },
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15466786.html"
-    }
-   ],
-   "keywords": [
-    "名军",
-    "军人",
-    "人在",
-    "在俄",
-    "俄军",
-    "军方",
-    "方医",
-    "医院"
-   ]
-  },
-  {
-   "id": "t3",
-   "rank": 3,
    "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
    "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
    "summary": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。",
    "category": "china",
    "lang": "zh",
    "publishedAt": "2026-12-19T12:53:59.000Z",
-   "heat": 60,
+   "heat": 51,
    "factors": {
-    "recency": 63,
+    "recency": 39,
     "authority": 80,
     "coverage": 57,
     "signal": 36
@@ -127,17 +88,90 @@
    ]
   },
   {
+   "id": "t3",
+   "rank": 3,
+   "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+   "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+   "summary": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syri…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-19T18:57:38.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 81,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers"
+    }
+   ],
+   "keywords": [
+    "nepal",
+    "syria",
+    "demand",
+    "independent",
+    "probe",
+    "israeli",
+    "strike",
+    "that"
+   ]
+  },
+  {
    "id": "t4",
    "rank": 4,
+   "title": "7名军人在俄军方医院火灾中死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
+   "summary": "俄罗斯南部军区19日通报称，伏尔加格勒一处军方医院当天发生火灾，造成7名军人死亡。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T13:47:40.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 43,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15466786.html"
+    }
+   ],
+   "keywords": [
+    "名军",
+    "军人",
+    "人在",
+    "在俄",
+    "俄军",
+    "军方",
+    "方医",
+    "医院"
+   ]
+  },
+  {
+   "id": "t5",
+   "rank": 5,
    "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
    "url": "https://www.ithome.com/1/044/633.htm",
    "summary": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》，限免截至 12 月 21 日 0:00。 领取链接：《1000xRESIST》 IT之家附《1000xRESIST》游戏简介： 《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（Wat…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T16:05:13.000Z",
-   "heat": 58,
+   "heat": 49,
    "factors": {
-    "recency": 94,
+    "recency": 68,
     "authority": 75,
     "coverage": 0,
     "signal": 30
@@ -161,17 +195,17 @@
    ]
   },
   {
-   "id": "t5",
-   "rank": 5,
+   "id": "t6",
+   "rank": 6,
    "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
    "url": "https://www.ithome.com/1/044/630.htm",
    "summary": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。 此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5 星】各一份，领取条件为完成「焚尽灰姑娘」第一幕「旧识与新交」第二节「档案」并解锁【破幕】功能。 官方同时披露，「限时剧…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T15:31:54.000Z",
-   "heat": 58,
+   "heat": 49,
    "factors": {
-    "recency": 90,
+    "recency": 65,
     "authority": 75,
     "coverage": 0,
     "signal": 34
@@ -195,17 +229,17 @@
    ]
   },
   {
-   "id": "t6",
-   "rank": 6,
+   "id": "t7",
+   "rank": 7,
    "title": "179 元利民 M16 BLACK 机箱发售：270° 海景房无立柱设计",
    "url": "https://www.ithome.com/1/044/608.htm",
    "summary": "IT之家 12 月 19 日消息，利民 M16 BLACK 高透无立柱中塔海景房机箱已于京东开售，定价为 199 元，首发 179 元。 这款中塔机箱支持 M-ATX 与 Mini-ITX 规格主板，内部空间兼容 180mm 高度 CPU 风冷散热器、380mm 长度显卡以及 160mm 长度 ATX 规格电源。 它采用高透无立柱设计，搭配双面钢化玻璃实现…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T13:59:26.000Z",
-   "heat": 57,
+   "heat": 49,
    "factors": {
-    "recency": 80,
+    "recency": 58,
     "authority": 75,
     "coverage": 0,
     "signal": 48
@@ -229,85 +263,84 @@
    ]
   },
   {
-   "id": "t7",
-   "rank": 7,
-   "title": "戒酒屡戒屡败，真的是“没毅力”吗？",
-   "url": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
-   "summary": "2026年接近尾声，公司年会、亲友聚餐接踵而至。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T15:48:03.000Z",
-   "heat": 56,
+   "id": "t8",
+   "rank": 8,
+   "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+   "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+   "summary": "",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-19T18:25:32.000Z",
+   "heat": 48,
    "factors": {
-    "recency": 88,
+    "recency": 78,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+    }
+   ],
+   "keywords": [
+    "live",
+    "000",
+    "people",
+    "take",
+    "the",
+    "streets",
+    "across",
+    "france"
+   ]
+  },
+  {
+   "id": "t9",
+   "rank": 9,
+   "title": "黑不提白不提，核周报 12.19",
+   "url": "https://www.gcores.com/radios/223431",
+   "summary": "本期时间轴制作：西楼 本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "heat": 48,
+   "factors": {
+    "recency": 67,
     "authority": 80,
     "coverage": 0,
     "signal": 22
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml"
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/radios/223431"
     }
    ],
    "keywords": [
-    "戒酒",
-    "酒屡",
-    "屡戒",
-    "戒屡",
-    "屡败",
-    "真的",
-    "的是",
-    "没毅"
+    "12.19",
+    "黑不",
+    "不提",
+    "提白",
+    "白不",
+    "核周",
+    "周报"
    ]
   },
   {
-   "id": "t8",
-   "rank": 8,
-   "title": "日本大地震风险提高，我领馆紧急提醒",
-   "url": "https://www.jiemian.com/article/15466836.html",
-   "summary": "沿着南海海槽震央地区是日本太平洋沿岸工业地带。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T15:43:29.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 87,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15466836.html"
-    }
-   ],
-   "keywords": [
-    "日本",
-    "本大",
-    "大地",
-    "地震",
-    "震风",
-    "风险",
-    "险提",
-    "提高"
-   ]
-  },
-  {
-   "id": "t9",
-   "rank": 9,
+   "id": "t10",
+   "rank": 10,
    "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
    "url": "https://www.ithome.com/1/044/632.htm",
    "summary": "12 月 19 日消息，万万没想到，程序员还没来得及转行学汽修，AI 已经先学会了。爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音，都…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T15:40:38.000Z",
-   "heat": 56,
+   "heat": 47,
    "factors": {
-    "recency": 91,
+    "recency": 66,
     "authority": 75,
     "coverage": 0,
     "signal": 22
@@ -331,84 +364,17 @@
    ]
   },
   {
-   "id": "t10",
-   "rank": 10,
-   "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
-   "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
-   "summary": "中新网北京12月19日电(记者 上官云)转眼之间，新的一年似乎已近在眼前。近日，“2027立春除夕春节连一块了”登上热搜，有人感叹时光匆匆，也有人期待不久之后的春节。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T15:27:24.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 84,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml"
-    }
-   ],
-   "keywords": [
-    "2027",
-    "立春",
-    "春除",
-    "除夕",
-    "夕春",
-    "春节",
-    "节连",
-    "连一"
-   ]
-  },
-  {
    "id": "t11",
    "rank": 11,
-   "title": "黑不提白不提，核周报 12.19",
-   "url": "https://www.gcores.com/radios/223431",
-   "summary": "本期时间轴制作：西楼 本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》…",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T15:00:00.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 88,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/radios/223431"
-    }
-   ],
-   "keywords": [
-    "12.19",
-    "黑不",
-    "不提",
-    "提白",
-    "白不",
-    "核周",
-    "周报"
-   ]
-  },
-  {
-   "id": "t12",
-   "rank": 12,
    "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
    "url": "https://www.ithome.com/1/044/628.htm",
    "summary": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。 京东神舟（HASEE）战神 T10 16 英寸游戏本笔记本电脑 (i7-13650HX RTX 5070Ti 16G 1TB 180HZ)10999 元直达链接英特尔酷睿…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T15:19:12.000Z",
-   "heat": 55,
+   "heat": 47,
    "factors": {
-    "recency": 88,
+    "recency": 64,
     "authority": 75,
     "coverage": 0,
     "signal": 26
@@ -432,51 +398,51 @@
    ]
   },
   {
-   "id": "t13",
-   "rank": 13,
-   "title": "天津发布2026冬季文旅活动 四大系列500余项点亮冬日",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml",
-   "summary": "中新网天津12月19日电 (记者 周亚强)2026天津市冬季文旅活动发布会19日在天津举行。活动以“冬日暖阳 津味绵长”为主题，推出“冬之韵、冬之趣、冬之雪、冬之味”四大系列500余项重点活动，并发布“津夜有约”跨年系列活动。",
-   "category": "china",
+   "id": "t12",
+   "rank": 12,
+   "title": "网易《逆水寒》手游官宣双人动作支持打字定制，和搭子一起自创舞蹈",
+   "url": "https://www.ithome.com/1/044/601.htm",
+   "summary": "IT之家 12 月 19 日消息，网易《逆水寒》手游今日官宣，4.2.3 版本将上线双人动作的文字定制功能。打下几个字，玩家就能为自己和搭子量身定制动作。 打开【动作】→【自定义】→【双人动作】，输入动作描述，智能生成后预览、保存，就能邀请身边的玩家一起演绎。 比如单膝跪地求婚、两人碰头、跳舞，都可以由玩家的创意实现。 此外，完成双人互动和学习任务，还能解锁…",
+   "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-19T13:24:26.000Z",
-   "heat": 54,
+   "publishedAt": "2026-12-19T12:47:50.000Z",
+   "heat": 47,
    "factors": {
-    "recency": 67,
-    "authority": 80,
+    "recency": 53,
+    "authority": 75,
     "coverage": 0,
-    "signal": 48
+    "signal": 44
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml"
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/601.htm"
     }
    ],
    "keywords": [
-    "2026",
-    "500",
-    "天津",
-    "津发",
-    "发布",
-    "冬季",
-    "季文",
-    "文旅"
+    "网易",
+    "逆水",
+    "水寒",
+    "手游",
+    "游官",
+    "官宣",
+    "宣双",
+    "双人"
    ]
   },
   {
-   "id": "t14",
-   "rank": 14,
+   "id": "t13",
+   "rank": 13,
    "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
    "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml",
    "summary": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘，为了我们共同的事业而不懈努力。中方提出以下几点建议：",
    "category": "china",
    "lang": "zh",
    "publishedAt": "2026-12-19T12:54:46.000Z",
-   "heat": 54,
+   "heat": 46,
    "factors": {
-    "recency": 63,
+    "recency": 40,
     "authority": 80,
     "coverage": 57,
     "signal": 10
@@ -505,105 +471,139 @@
    ]
   },
   {
-   "id": "t15",
-   "rank": 15,
-   "title": "网易《逆水寒》手游官宣双人动作支持打字定制，和搭子一起自创舞蹈",
-   "url": "https://www.ithome.com/1/044/601.htm",
-   "summary": "IT之家 12 月 19 日消息，网易《逆水寒》手游今日官宣，4.2.3 版本将上线双人动作的文字定制功能。打下几个字，玩家就能为自己和搭子量身定制动作。 打开【动作】→【自定义】→【双人动作】，输入动作描述，智能生成后预览、保存，就能邀请身边的玩家一起演绎。 比如单膝跪地求婚、两人碰头、跳舞，都可以由玩家的创意实现。 此外，完成双人互动和学习任务，还能解锁…",
+   "id": "t14",
+   "rank": 14,
+   "title": "消息称 1.8 亿像素富士中画幅相机“GFX180”将于明年上半年发布",
+   "url": "https://www.ithome.com/1/044/546.htm",
+   "summary": "IT之家 12 月 19 日消息，Fuji Rumors 于当地时间 12 月 17 日爆料，据可靠消息来源透露，富士“GFX180”中画幅相机计划于 2027 年上半年发布。 今年年初，Fuji Rumors 就曾爆料，富士将发布中画幅 GFX 系列相机（暂称为富士 GFX180），采用 1.8 亿像素传感器。 IT之家注意到，在 12 月 2 日举行的富…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-19T12:47:50.000Z",
-   "heat": 54,
+   "publishedAt": "2026-12-19T09:48:37.000Z",
+   "heat": 46,
    "factors": {
-    "recency": 73,
+    "recency": 43,
     "authority": 75,
+    "coverage": 0,
+    "signal": 56
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/546.htm"
+    }
+   ],
+   "keywords": [
+    "1.8",
+    "gfx180",
+    "消息",
+    "息称",
+    "亿像",
+    "像素",
+    "素富",
+    "富士"
+   ]
+  },
+  {
+   "id": "t15",
+   "rank": 15,
+   "title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
+   "url": "https://www.gcores.com/articles/223750",
+   "summary": "Xbox 和 Skydance 于今日宣布了全新的《魔兽争霸》影视剧及《光环》电影企划。据悉，《魔兽争霸》剧集将同时取材于该系列的即时战略游戏和网络角色扮演游戏，而《光环》电影会在 Skydance 由双方团队合作构思。 Kilter Films的乔纳森·诺兰、丽莎·乔伊和 Athena Wickham 将担任《魔兽争霸》剧集的执行制片人，这三人此前也曾出任…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T09:45:29.000Z",
+   "heat": 46,
+   "factors": {
+    "recency": 48,
+    "authority": 80,
     "coverage": 0,
     "signal": 44
    },
    "sources": [
     {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/601.htm"
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/articles/223750"
     }
    ],
    "keywords": [
-    "网易",
-    "逆水",
-    "水寒",
-    "手游",
-    "游官",
-    "官宣",
-    "宣双",
-    "双人"
+    "魔兽",
+    "兽争",
+    "争霸",
+    "影视",
+    "视剧",
+    "剧及",
+    "光环",
+    "电影"
    ]
   },
   {
    "id": "t16",
    "rank": 16,
-   "title": "国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时，创历史新高",
-   "url": "https://www.jiemian.com/article/15466831.html",
-   "summary": "据国家电投集团消息，12月以来，受超强厄尔尼诺影响，我国多地出现持续雨雪冰冻天气，影响范围广、降雪强度大，全国用电、用热负荷持续攀升。面对严峻复杂的保供形势，国家电投集团全力保障迎峰度冬能源电力供应。12月16日，集团火电板块煤电机组开机率、负荷率分别达90.69%和70.37%，日发电量达14.01亿千瓦时，创历史新高；12月18日，集团全口径日发电量达2…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T14:44:46.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 78,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 38
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15466831.html"
-    }
-   ],
-   "keywords": [
-    "24.30",
-    "国家",
-    "家电",
-    "电投",
-    "投集",
-    "集团",
-    "日集",
-    "团全"
-   ]
-  },
-  {
-   "id": "t17",
-   "rank": 17,
-   "title": "BLG 连斩 4 支韩国队夺冠，《英雄联盟》S16 中国 LPL 纪录片《风起今朝》今日播出",
-   "url": "https://www.ithome.com/1/044/615.htm",
-   "summary": "IT之家 12 月 19 日消息，2026 全球总决赛 LPL 纪录片《风起今朝》今日 19:00 在B站上线播出，该片记录了 LPL 赛区队伍在 2026 英雄联盟全球总决赛中的征程，展现四支队伍一路的辗转起伏与团结突围。 IT之家注意到，《英雄联盟》2026 全球总决赛（S16）冠亚军决赛于 11 月 15 日落幕，来自中国 LPL 赛区的 BLG 战队…",
+   "title": "七工匠繁花 23mm T2.9 电影镜头发售：兼容 PL-Z/E/L/R，首发 2190 元",
+   "url": "https://www.ithome.com/1/044/524.htm",
+   "summary": "IT之家 12 月 19 日消息，七工匠繁花系列 23mm T2.9 炸焦电影镜头于今日正式发售，首发价 2190 元。 七工匠繁花系列（FloralBloom）是一组主打炸焦、旋焦特效的全画幅定焦电影镜头组，涵盖 23mm、37mm、57mm 三个焦段，统一 T2.9 最大光圈，外壳采用辨识度极高的紫色阳极氧化铝合金材质，齿距统一为 0.8mod，可配套跟…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-19T14:39:27.000Z",
-   "heat": 53,
+   "publishedAt": "2026-12-19T08:19:14.000Z",
+   "heat": 46,
    "factors": {
-    "recency": 84,
+    "recency": 38,
     "authority": 75,
     "coverage": 0,
-    "signal": 20
+    "signal": 64
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/615.htm"
+     "url": "https://www.ithome.com/1/044/524.htm"
     }
    ],
    "keywords": [
-    "blg",
-    "s16",
-    "lpl",
-    "连斩",
-    "支韩",
-    "韩国",
-    "国队",
-    "队夺"
+    "23mm",
+    "t2.9",
+    "pl-z",
+    "2190",
+    "七工",
+    "工匠",
+    "匠繁",
+    "繁花"
+   ]
+  },
+  {
+   "id": "t17",
+   "rank": 17,
+   "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
+   "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
+   "summary": "中新网北京12月19日电(记者 上官云)转眼之间，新的一年似乎已近在眼前。近日，“2027立春除夕春节连一块了”登上热搜，有人感叹时光匆匆，也有人期待不久之后的春节。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T15:27:24.000Z",
+   "heat": 45,
+   "factors": {
+    "recency": 52,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml"
+    }
+   ],
+   "keywords": [
+    "2027",
+    "立春",
+    "春除",
+    "除夕",
+    "夕春",
+    "春节",
+    "节连",
+    "连一"
    ]
   },
   {
@@ -615,9 +615,9 @@
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T14:21:58.000Z",
-   "heat": 53,
+   "heat": 45,
    "factors": {
-    "recency": 82,
+    "recency": 59,
     "authority": 75,
     "coverage": 0,
     "signal": 26
@@ -649,9 +649,9 @@
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T13:40:51.000Z",
-   "heat": 53,
+   "heat": 45,
    "factors": {
-    "recency": 78,
+    "recency": 56,
     "authority": 75,
     "coverage": 0,
     "signal": 30
@@ -677,15 +677,49 @@
   {
    "id": "t20",
    "rank": 20,
+   "title": "天津发布2026冬季文旅活动 四大系列500余项点亮冬日",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml",
+   "summary": "中新网天津12月19日电 (记者 周亚强)2026天津市冬季文旅活动发布会19日在天津举行。活动以“冬日暖阳 津味绵长”为主题，推出“冬之韵、冬之趣、冬之雪、冬之味”四大系列500余项重点活动，并发布“津夜有约”跨年系列活动。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T13:24:26.000Z",
+   "heat": 45,
+   "factors": {
+    "recency": 42,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml"
+    }
+   ],
+   "keywords": [
+    "2026",
+    "500",
+    "天津",
+    "津发",
+    "发布",
+    "冬季",
+    "季文",
+    "文旅"
+   ]
+  },
+  {
+   "id": "t21",
+   "rank": 21,
    "title": "第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布",
    "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751765.shtml",
    "summary": "中新网北京12月19日电 (记者 柳棽 孟湘君)12月19日，由教育部大数据与国家传播战略实验室主办，华中科技大学新闻与信息传播学院、华中科技大学国家传播战略研究院、中央民族大学新闻与传播学院协办的第十二届国家传播战略高峰论坛于北京召开。",
    "category": "world",
    "lang": "zh",
    "publishedAt": "2026-12-19T12:51:42.000Z",
-   "heat": 53,
+   "heat": 45,
    "factors": {
-    "recency": 69,
+    "recency": 47,
     "authority": 75,
     "coverage": 0,
     "signal": 46
@@ -709,119 +743,119 @@
    ]
   },
   {
-   "id": "t21",
-   "rank": 21,
-   "title": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%",
-   "url": "https://www.ithome.com/1/044/617.htm",
-   "summary": "IT之家 12 月 19 日消息，2026 鸿蒙游戏行业论坛 12 月 17 日在上海举行，由华为游戏中心主办。 据华为披露，截至 2026 年 11 月底，搭载 HarmonyOS 5 及以上的终端设备数已突破 1 亿。鸿蒙平台适配游戏突破 36000 款，超过 1000 家游戏厂商参与生态共建。 同时，鸿蒙玩家渗透率已超过 50%，鸿蒙游戏 ARPU（I…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T14:59:07.000Z",
-   "heat": 52,
-   "factors": {
-    "recency": 86,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 12
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/617.htm"
-    }
-   ],
-   "keywords": [
-    "3.6",
-    "华为",
-    "为鸿",
-    "鸿蒙",
-    "蒙平",
-    "平台",
-    "台适",
-    "适配"
-   ]
-  },
-  {
    "id": "t22",
    "rank": 22,
-   "title": "澳门特区政府公布2026年度授勋名单",
-   "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
-   "summary": "中新社澳门12月19日电 澳门特区政府19日根据勋章、奖章和奖状提名委员会的建议，公布2026年度授勋名单，表彰相关人士及实体在个人成就、社会贡献或服务澳门特区方面的杰出表现。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T14:56:58.000Z",
-   "heat": 52,
+   "title": "Ukrainian journalists risk conscription as tensions with government mount",
+   "url": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
+   "summary": "Ukraine's government speaks freely to foreign reporters about the conflict, but when faced with domestic scrutiny, its relations with Ukrainian journalists appear to be strained. U…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-19T16:41:31.000Z",
+   "heat": 44,
    "factors": {
-    "recency": 79,
-    "authority": 80,
+    "recency": 66,
+    "authority": 85,
     "coverage": 0,
-    "signal": 22
+    "signal": 0
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount"
     }
    ],
    "keywords": [
-    "2026",
-    "澳门",
-    "门特",
-    "特区",
-    "区政",
-    "政府",
-    "府公",
-    "公布"
+    "ukrainian",
+    "journalists",
+    "risk",
+    "conscription",
+    "tensions",
+    "with",
+    "government",
+    "mount"
    ]
   },
   {
    "id": "t23",
    "rank": 23,
-   "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
-   "summary": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+   "title": "日本大地震风险提高，我领馆紧急提醒",
+   "url": "https://www.jiemian.com/article/15466836.html",
+   "summary": "沿着南海海槽震央地区是日本太平洋沿岸工业地带。",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-19T14:48:04.000Z",
-   "heat": 52,
+   "publishedAt": "2026-12-19T15:43:29.000Z",
+   "heat": 44,
    "factors": {
-    "recency": 78,
-    "authority": 80,
+    "recency": 54,
+    "authority": 70,
     "coverage": 0,
-    "signal": 20
+    "signal": 36
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml"
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15466836.html"
     }
    ],
    "keywords": [
-    "2026",
-    "年全",
-    "全国",
-    "国网",
-    "网络",
-    "络执",
-    "执法",
-    "法规"
+    "日本",
+    "本大",
+    "大地",
+    "地震",
+    "震风",
+    "风险",
+    "险提",
+    "提高"
    ]
   },
   {
    "id": "t24",
    "rank": 24,
+   "title": "BLG 连斩 4 支韩国队夺冠，《英雄联盟》S16 中国 LPL 纪录片《风起今朝》今日播出",
+   "url": "https://www.ithome.com/1/044/615.htm",
+   "summary": "IT之家 12 月 19 日消息，2026 全球总决赛 LPL 纪录片《风起今朝》今日 19:00 在B站上线播出，该片记录了 LPL 赛区队伍在 2026 英雄联盟全球总决赛中的征程，展现四支队伍一路的辗转起伏与团结突围。 IT之家注意到，《英雄联盟》2026 全球总决赛（S16）冠亚军决赛于 11 月 15 日落幕，来自中国 LPL 赛区的 BLG 战队…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T14:39:27.000Z",
+   "heat": 44,
+   "factors": {
+    "recency": 61,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/615.htm"
+    }
+   ],
+   "keywords": [
+    "blg",
+    "s16",
+    "lpl",
+    "连斩",
+    "支韩",
+    "韩国",
+    "国队",
+    "队夺"
+   ]
+  },
+  {
+   "id": "t25",
+   "rank": 25,
    "title": "2026 年电竞赛事奖金榜公布：《CS2》第一、《王者荣耀》第二、《英雄联盟》PC 第三",
    "url": "https://www.ithome.com/1/044/612.htm",
    "summary": "IT之家 12 月 19 日消息，据电竞数据统计机构 Esports Charts 公布的数据，2026 年《反恐精英 2》以 3,380.942 万美元（IT之家注：现汇率约合 2.27 亿元人民币）的赛事总奖金，位居全球电竞项目榜首。 在 PC 电竞项目中，《DOTA2》以 1,700.6221 万美元（现汇率约合 1.14 亿元人民币）排名第二，《英雄…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T14:33:33.000Z",
-   "heat": 52,
+   "heat": 44,
    "factors": {
-    "recency": 83,
+    "recency": 60,
     "authority": 75,
     "coverage": 0,
     "signal": 20
@@ -845,17 +879,17 @@
    ]
   },
   {
-   "id": "t25",
-   "rank": 25,
+   "id": "t26",
+   "rank": 26,
    "title": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布",
    "url": "https://www.ithome.com/1/044/607.htm",
    "summary": "IT之家 12 月 19 日消息，博主 @熊猫很禿然 今日曝光 REDMI Note18 Pro 手机的部分规格，将于 12 月 22 日发布。 6.83 英寸 1.5K+120Hz OLED 直屏 天玑 7300e Ultra 处理器 9350mAh 电池 +45W 快充 IT之家注意到，REDMI Note 18 系列手机包含 Note 18、Note…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T13:50:44.000Z",
-   "heat": 52,
+   "heat": 44,
    "factors": {
-    "recency": 79,
+    "recency": 57,
     "authority": 75,
     "coverage": 0,
     "signal": 26
@@ -879,153 +913,17 @@
    ]
   },
   {
-   "id": "t26",
-   "rank": 26,
-   "title": "今天，我们为什么需要社区景点？",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
-   "summary": "今天，我们为什么需要社区景点？|文旅观察",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T14:54:22.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 79,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 14
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml"
-    }
-   ],
-   "keywords": [
-    "今天",
-    "我们",
-    "们为",
-    "为什",
-    "什么",
-    "么需",
-    "需要",
-    "要社"
-   ]
-  },
-  {
    "id": "t27",
    "rank": 27,
-   "title": "先马推出平头哥 M2 MAX 海景房机箱：270° 无立柱设计，189 元",
-   "url": "https://www.ithome.com/1/044/614.htm",
-   "summary": "IT之家 12 月 19 日消息，先马平头哥 M2 MAX 海景版白色机箱已于京东开售，定价为 189 元。 这款机箱采用紧凑横向收窄设计，机身尺寸为 436×210×480mm，兼容立式 ATX、MATX、ITX 多种规格主板。机箱采用无立柱全景设计，实现 270° 超宽幅视野，正面与侧面玻璃形成零遮挡海景效果，能够完整展示内部 ARGB 灯效与装机作品。…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T14:37:05.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 84,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 12
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/614.htm"
-    }
-   ],
-   "keywords": [
-    "max",
-    "270",
-    "189",
-    "先马",
-    "马推",
-    "推出",
-    "出平",
-    "平头"
-   ]
-  },
-  {
-   "id": "t28",
-   "rank": 28,
-   "title": "第七届庐山国际爱情电影周开幕 近50部中外影片集中展映",
-   "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml",
-   "summary": "中新社江西庐山12月19日电 (记者 李韵涵)第七届庐山国际爱情电影周19日晚在江西庐山开幕。即日起至25日，近50部中外影片将在此集中展映。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T14:26:44.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 75,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml"
-    }
-   ],
-   "keywords": [
-    "第七",
-    "七届",
-    "届庐",
-    "庐山",
-    "山国",
-    "国际",
-    "际爱",
-    "爱情"
-   ]
-  },
-  {
-   "id": "t29",
-   "rank": 29,
-   "title": "学术著作《两岸冠籍同宗同名聚落》在福州发布",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml",
-   "summary": "中新网福州12月19日电 (叶秋云)《两岸冠籍同宗同名聚落》书籍揭幕发布仪式19日在福建福州举行。作为大陆首部全面系统研究两岸冠籍同宗同名聚落地名历史渊源的学术著作，该书为闽台历史渊源、家族迁徙和地名文化研究提供资料基础。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T13:17:20.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 66,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 44
-   },
-   "sources": [
-    {
-     "id": "chinanews-china",
-     "name": "中新网·国内",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml"
-    }
-   ],
-   "keywords": [
-    "学术",
-    "术著",
-    "著作",
-    "两岸",
-    "岸冠",
-    "冠籍",
-    "籍同",
-    "同宗"
-   ]
-  },
-  {
-   "id": "t30",
-   "rank": 30,
    "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
    "url": "https://www.ithome.com/1/044/595.htm",
    "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “万物生” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验证走…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-19T12:04:19.000Z",
-   "heat": 51,
+   "heat": 44,
    "factors": {
-    "recency": 69,
+    "recency": 50,
     "authority": 75,
     "coverage": 0,
     "signal": 38
@@ -1049,119 +947,401 @@
    ]
   },
   {
-   "id": "t31",
-   "rank": 31,
-   "title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
-   "url": "https://www.gcores.com/articles/223750",
-   "summary": "Xbox 和 Skydance 于今日宣布了全新的《魔兽争霸》影视剧及《光环》电影企划。据悉，《魔兽争霸》剧集将同时取材于该系列的即时战略游戏和网络角色扮演游戏，而《光环》电影会在 Skydance 由双方团队合作构思。 Kilter Films的乔纳森·诺兰、丽莎·乔伊和 Athena Wickham 将担任《魔兽争霸》剧集的执行制片人，这三人此前也曾出任…",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-19T09:45:29.000Z",
-   "heat": 51,
+   "id": "t28",
+   "rank": 28,
+   "title": "US says Somali refugees without permanent residence can be deported",
+   "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+   "summary": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse fore…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-19T16:22:53.000Z",
+   "heat": 43,
    "factors": {
-    "recency": 62,
-    "authority": 80,
+    "recency": 64,
+    "authority": 85,
     "coverage": 0,
-    "signal": 44
+    "signal": 0
    },
    "sources": [
     {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/articles/223750"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"
     }
    ],
    "keywords": [
-    "魔兽",
-    "兽争",
-    "争霸",
-    "影视",
-    "视剧",
-    "剧及",
-    "光环",
-    "电影"
+    "says",
+    "somali",
+    "refugees",
+    "without",
+    "permanent",
+    "residence",
+    "can",
+    "deported"
+   ]
+  },
+  {
+   "id": "t29",
+   "rank": 29,
+   "title": "戒酒屡戒屡败，真的是“没毅力”吗？",
+   "url": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
+   "summary": "2026年接近尾声，公司年会、亲友聚餐接踵而至。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T15:48:03.000Z",
+   "heat": 43,
+   "factors": {
+    "recency": 54,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml"
+    }
+   ],
+   "keywords": [
+    "戒酒",
+    "酒屡",
+    "屡戒",
+    "戒屡",
+    "屡败",
+    "真的",
+    "的是",
+    "没毅"
+   ]
+  },
+  {
+   "id": "t30",
+   "rank": 30,
+   "title": "澳门特区政府公布2026年度授勋名单",
+   "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
+   "summary": "中新社澳门12月19日电 澳门特区政府19日根据勋章、奖章和奖状提名委员会的建议，公布2026年度授勋名单，表彰相关人士及实体在个人成就、社会贡献或服务澳门特区方面的杰出表现。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T14:56:58.000Z",
+   "heat": 42,
+   "factors": {
+    "recency": 49,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml"
+    }
+   ],
+   "keywords": [
+    "2026",
+    "澳门",
+    "门特",
+    "特区",
+    "区政",
+    "政府",
+    "府公",
+    "公布"
+   ]
+  },
+  {
+   "id": "t31",
+   "rank": 31,
+   "title": "国家电投集团：12月18日集团全口径日发电量达24.30亿千瓦时，创历史新高",
+   "url": "https://www.jiemian.com/article/15466831.html",
+   "summary": "据国家电投集团消息，12月以来，受超强厄尔尼诺影响，我国多地出现持续雨雪冰冻天气，影响范围广、降雪强度大，全国用电、用热负荷持续攀升。面对严峻复杂的保供形势，国家电投集团全力保障迎峰度冬能源电力供应。12月16日，集团火电板块煤电机组开机率、负荷率分别达90.69%和70.37%，日发电量达14.01亿千瓦时，创历史新高；12月18日，集团全口径日发电量达2…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T14:44:46.000Z",
+   "heat": 42,
+   "factors": {
+    "recency": 48,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 38
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15466831.html"
+    }
+   ],
+   "keywords": [
+    "24.30",
+    "国家",
+    "家电",
+    "电投",
+    "投集",
+    "集团",
+    "日集",
+    "团全"
    ]
   },
   {
    "id": "t32",
    "rank": 32,
-   "title": "解读中央经济工作会议：进出口增长如何延续？",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
-   "summary": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+   "title": "学术著作《两岸冠籍同宗同名聚落》在福州发布",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml",
+   "summary": "中新网福州12月19日电 (叶秋云)《两岸冠籍同宗同名聚落》书籍揭幕发布仪式19日在福建福州举行。作为大陆首部全面系统研究两岸冠籍同宗同名聚落地名历史渊源的学术著作，该书为闽台历史渊源、家族迁徙和地名文化研究提供资料基础。",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-19T14:33:47.000Z",
-   "heat": 50,
+   "publishedAt": "2026-12-19T13:17:20.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 76,
-    "authority": 80,
+    "recency": 41,
+    "authority": 75,
     "coverage": 0,
-    "signal": 14
+    "signal": 44
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml"
+     "id": "chinanews-china",
+     "name": "中新网·国内",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml"
     }
    ],
    "keywords": [
-    "解读",
-    "读中",
-    "中央",
-    "央经",
-    "经济",
-    "济工",
-    "工作",
-    "作会"
+    "学术",
+    "术著",
+    "著作",
+    "两岸",
+    "岸冠",
+    "冠籍",
+    "籍同",
+    "同宗"
    ]
   },
   {
    "id": "t33",
    "rank": 33,
-   "title": "怒江大峡谷多民族共庆千年“阔时”节",
-   "url": "https://www.chinanews.com.cn/txy/2026/12-19/10751809.shtml",
-   "summary": "中新社云南怒江12月19日电 (记者 陈静)19日晚，万人齐聚云南省怒江州泸水市怒江民族体育馆，傈僳族、怒族、普米族、独龙族等民族在“阔时”节主题文艺晚会上同台歌舞，共同迎接傈僳族新年的到来。",
+   "title": "王毅会见肯尼亚内阁首席部长兼外长穆达瓦迪",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751753.shtml",
+   "summary": "中新社上海12月19日电 12月19日，中共中央政治局委员、外交部长王毅在上海会见来华出席世界人工智能合作组织理事会全体会议的肯尼亚内阁首席部长兼外长穆达瓦迪。",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-19T14:26:30.000Z",
-   "heat": 50,
+   "publishedAt": "2026-12-19T11:18:37.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 75,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
+    "recency": 33,
+    "authority": 75,
+    "coverage": 57,
+    "signal": 10
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/txy/2026/12-19/10751809.shtml"
+     "id": "chinanews-china",
+     "name": "中新网·国内",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751753.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15466679.html"
     }
    ],
    "keywords": [
-    "怒江",
-    "江大",
-    "大峡",
-    "峡谷",
-    "谷多",
-    "多民",
-    "民族",
-    "族共"
+    "王毅",
+    "毅会",
+    "会见",
+    "见肯",
+    "肯尼",
+    "尼亚",
+    "亚内",
+    "内阁"
    ]
   },
   {
    "id": "t34",
    "rank": 34,
+   "title": "王毅出席世界人工智能合作组织理事会全体会议",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751743.shtml",
+   "summary": "中新社上海12月19日电 12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议并致辞。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T11:00:57.000Z",
+   "heat": 42,
+   "factors": {
+    "recency": 32,
+    "authority": 75,
+    "coverage": 57,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews-china",
+     "name": "中新网·国内",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751743.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15466666.html"
+    }
+   ],
+   "keywords": [
+    "王毅",
+    "毅出",
+    "出席",
+    "席世",
+    "世界",
+    "界人",
+    "人工",
+    "工智"
+   ]
+  },
+  {
+   "id": "t35",
+   "rank": 35,
+   "title": "Small crowds in France defy bans on cost of living protests amid high police presence",
+   "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+   "summary": "Some 70,000 police officers were deployed across France on Saturday and used tear gas to disperse small crowds of protesters, as authorities banned demonstrations in several cities…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-19T15:17:35.000Z",
+   "heat": 41,
+   "factors": {
+    "recency": 58,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence"
+    }
+   ],
+   "keywords": [
+    "small",
+    "crowds",
+    "france",
+    "defy",
+    "bans",
+    "cost",
+    "living",
+    "protests"
+   ]
+  },
+  {
+   "id": "t36",
+   "rank": 36,
+   "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
+   "summary": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T14:48:04.000Z",
+   "heat": 41,
+   "factors": {
+    "recency": 48,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml"
+    }
+   ],
+   "keywords": [
+    "2026",
+    "年全",
+    "全国",
+    "国网",
+    "网络",
+    "络执",
+    "执法",
+    "法规"
+   ]
+  },
+  {
+   "id": "t37",
+   "rank": 37,
+   "title": "第七届庐山国际爱情电影周开幕 近50部中外影片集中展映",
+   "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml",
+   "summary": "中新社江西庐山12月19日电 (记者 李韵涵)第七届庐山国际爱情电影周19日晚在江西庐山开幕。即日起至25日，近50部中外影片将在此集中展映。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T14:26:44.000Z",
+   "heat": 41,
+   "factors": {
+    "recency": 47,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml"
+    }
+   ],
+   "keywords": [
+    "第七",
+    "七届",
+    "届庐",
+    "庐山",
+    "山国",
+    "国际",
+    "际爱",
+    "爱情"
+   ]
+  },
+  {
+   "id": "t38",
+   "rank": 38,
+   "title": "中国国际学术会议发展蓝皮书2026发布 解码学术会议影响力",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751720.shtml",
+   "summary": "中新网广州12月19日电 (记者 王坚)第八届国际科技创新学术交流大会(IAECST2026)19日在广州举行。会上，《中国国际学术会议发展蓝皮书2026》(简称《蓝皮书2026》)正式发布。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T11:49:54.000Z",
+   "heat": 41,
+   "factors": {
+    "recency": 35,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "chinanews-china",
+     "name": "中新网·国内",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751720.shtml"
+    }
+   ],
+   "keywords": [
+    "2026",
+    "中国",
+    "国国",
+    "国际",
+    "际学",
+    "学术",
+    "术会",
+    "会议"
+   ]
+  },
+  {
+   "id": "t39",
+   "rank": 39,
    "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
    "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
    "summary": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade impo…",
    "category": "world",
    "lang": "en",
    "publishedAt": "2026-12-19T14:20:32.000Z",
-   "heat": 49,
+   "heat": 40,
    "factors": {
-    "recency": 79,
+    "recency": 54,
     "authority": 85,
     "coverage": 0,
     "signal": 0
@@ -1185,17 +1365,17 @@
    ]
   },
   {
-   "id": "t35",
-   "rank": 35,
+   "id": "t40",
+   "rank": 40,
    "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
    "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
    "summary": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there…",
    "category": "world",
    "lang": "en",
    "publishedAt": "2026-12-19T14:15:42.000Z",
-   "heat": 48,
+   "heat": 39,
    "factors": {
-    "recency": 78,
+    "recency": 53,
     "authority": 85,
     "coverage": 0,
     "signal": 0
@@ -1216,176 +1396,6 @@
     "gaza",
     "for",
     "foreseeable"
-   ]
-  },
-  {
-   "id": "t36",
-   "rank": 36,
-   "title": "France deploys police and imposes restrictions ahead of cost of living protests",
-   "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
-   "summary": "Joseph Downing, Senior Lecturer in Politics and International Relations, is our guest.",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-19T14:08:11.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 77,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests"
-    }
-   ],
-   "keywords": [
-    "france",
-    "deploys",
-    "police",
-    "and",
-    "imposes",
-    "restrictions",
-    "ahead",
-    "cost"
-   ]
-  },
-  {
-   "id": "t37",
-   "rank": 37,
-   "title": "War in Gaza: Displaced families face flooding and risk of disease",
-   "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
-   "summary": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-19T14:03:30.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 77,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza"
-    }
-   ],
-   "keywords": [
-    "war",
-    "gaza",
-    "displaced",
-    "families",
-    "face",
-    "flooding",
-    "and",
-    "risk"
-   ]
-  },
-  {
-   "id": "t38",
-   "rank": 38,
-   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-   "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
-   "summary": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tappe…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-19T13:52:17.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 75,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
-    }
-   ],
-   "keywords": [
-    "luigi",
-    "mangione",
-    "sentenced",
-    "years",
-    "prison",
-    "for",
-    "killing",
-    "health"
-   ]
-  },
-  {
-   "id": "t39",
-   "rank": 39,
-   "title": "Fresh nationwide protests in France, thousands of police officers deployed",
-   "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
-   "summary": "Carys Garland is live from Paris.",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-19T13:47:07.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 75,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed"
-    }
-   ],
-   "keywords": [
-    "fresh",
-    "nationwide",
-    "protests",
-    "france",
-    "thousands",
-    "police",
-    "officers",
-    "deployed"
-   ]
-  },
-  {
-   "id": "t40",
-   "rank": 40,
-   "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-   "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
-   "summary": "European Council president Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea off the coast of Romania as \"reckless\" moves that \"pose a…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-19T13:42:54.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 74,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
-    }
-   ],
-   "keywords": [
-    "chief",
-    "condemns",
-    "russian",
-    "drone",
-    "attacks'",
-    "commercial",
-    "vessels",
-    "romanian"
    ]
   }
  ]
