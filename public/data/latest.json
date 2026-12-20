@@ -4,8 +4,8 @@
   "name": "热点聚合",
   "tagline": "中外要闻 · 游戏前线"
  },
- "generatedAt": "2026-12-20T14:21:49+00:00",
- "generatedAtMs": 1797776509423,
+ "generatedAt": "2026-12-20T19:56:47+00:00",
+ "generatedAtMs": 1797796607028,
  "date": "2026-12-20",
  "stats": {
   "total": 60,
@@ -14,8 +14,8 @@
   "categories": {
    "china": 15,
    "world": 15,
-   "tech": 15,
-   "game": 15
+   "tech": 20,
+   "game": 10
   },
   "windowHours": 48
  },
@@ -41,15 +41,122 @@
   {
    "id": "t1",
    "rank": 1,
+   "title": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
+   "url": "https://www.ithome.com/1/044/840.htm",
+   "summary": "IT之家 12 月 20 日消息，由 Alliance Arts 与 WHO YOU 共同开发的独立游戏《酒鬼女神的酒诡》全球累计销量已突破 300 万份。 IT之家注意到，本作开发者 WHO YOU 曾在销量突破 200 万份时表示，这款游戏的故事已经是完整的，他没有发布付费 DLC 的计划。不过免费更新一些额外的内容，或许不会违反他的理念。 作为参考，《…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T15:23:06.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 70,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 72
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/840.htm"
+    }
+   ],
+   "keywords": [
+    "300",
+    "dlc",
+    "独立",
+    "立游",
+    "游戏",
+    "酒鬼",
+    "鬼女",
+    "女神"
+   ]
+  },
+  {
+   "id": "t2",
+   "rank": 2,
+   "title": "PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售",
+   "url": "https://www.ithome.com/1/044/837.htm",
+   "summary": "IT之家 12 月 20 日消息，Firesprite 工作室本周（12 月 17 日）宣布，惊悚游戏《直到黎明 2》已经开发完成，进入压盘阶段。 IT之家了解到，《直到黎明 2》将于 2027 年 1 月 28 日发售，独占 PS5 平台，港服 PS Store 商店预售价 278 港元（IT之家注：现汇率约合 238.2 元人民币）起。 本作是 2015…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T14:57:34.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 68,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 46
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/837.htm"
+    }
+   ],
+   "keywords": [
+    "ps5",
+    "2027",
+    "独占",
+    "占惊",
+    "惊悚",
+    "悚游",
+    "游戏",
+    "直到"
+   ]
+  },
+  {
+   "id": "t3",
+   "rank": 3,
+   "title": "甘肃会宁震区搭建完成2200套板房",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+   "summary": "记者从会宁“12·14”地震抗震救灾前方指挥部了解到，截至20日18时，会宁5.8级地震震区已设置79个集中安置点，搭建完成2200套板房，入住群众2608人。所建板房可以满足紧急转移人员入住。所有安置点水电暖厕到位，管理到位，物资分发到位，干部包点到位。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T14:15:26.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 52,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15467940.html"
+    }
+   ],
+   "keywords": [
+    "2200",
+    "甘肃",
+    "肃会",
+    "会宁",
+    "宁震",
+    "震区",
+    "区搭",
+    "搭建"
+   ]
+  },
+  {
+   "id": "t4",
+   "rank": 4,
    "title": "《生化奇兵》重制版游戏愿望单突破 100 万，2028 年初发售",
    "url": "https://www.ithome.com/1/044/826.htm",
    "summary": "IT之家 12 月 20 日消息，发行商 2K Games 前天宣布，《生化奇兵》重制版自 TGA 2026 亮相以来，愿望单数量已突破 100 万。 IT之家了解到，《生化奇兵》重制版由 Certain Affinity 工作室开发，预计将于 2028 年初登陆 XBOX Series X|S、PS5 和 PC 平台。 同时《生化奇兵：Memento Mo…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-20T13:23:50.000Z",
-   "heat": 64,
+   "heat": 52,
    "factors": {
-    "recency": 93,
+    "recency": 60,
     "authority": 75,
     "coverage": 0,
     "signal": 56
@@ -73,187 +180,406 @@
    ]
   },
   {
-   "id": "t2",
-   "rank": 2,
-   "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
-   "summary": "中新网湘潭12月20日电 (徐志雄 向润源)由联合国教科文组织“语言文化形象大使”汪涵出资，湘潭大学教授陈山青、陈立中共同主持的“響應”计划丛书，20日在湘潭大学文学与新闻学院办学50周年高质量发展大会上首发。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:35:34.000Z",
-   "heat": 62,
-   "factors": {
-    "recency": 91,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 44
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml"
-    }
-   ],
-   "keywords": [
-    "语言",
-    "言资",
-    "资源",
-    "源保",
-    "保护",
-    "护项",
-    "项目",
-    "響應"
-   ]
-  },
-  {
-   "id": "t3",
-   "rank": 3,
-   "title": "云南“神兽”走下屋脊 500多岁明代瓦猫首次公开展出",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752093.shtml",
-   "summary": "中新网昆明12月20日电 (贝文)“云南历代瓦猫藏品与瓦猫美术作品展”近日在昆明市龙泉古镇博物馆群落的瓦猫博物馆开幕，集中展出经典瓦猫藏品50尊、瓦猫主题美术作品30幅，展览将持续至2027年2月20日。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T12:34:20.000Z",
-   "heat": 61,
-   "factors": {
-    "recency": 81,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 56
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752093.shtml"
-    }
-   ],
-   "keywords": [
-    "500",
-    "云南",
-    "神兽",
-    "走下",
-    "下屋",
-    "屋脊",
-    "多岁",
-    "岁明"
-   ]
-  },
-  {
-   "id": "t4",
-   "rank": 4,
-   "title": "“霾”字当选2026年马来西亚年度汉字",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
-   "summary": "中新网吉隆坡12月20日电 (记者 刘育英)2026年马来西亚年度汉字20日正式揭晓，“霾”字以24%的得票率从十大候选字中脱颖而出，成为最能代表马来西亚民众过去一年共同记忆与社会关切的年度汉字。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:35:50.000Z",
-   "heat": 59,
-   "factors": {
-    "recency": 91,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml"
-    }
-   ],
-   "keywords": [
-    "2026",
-    "字当",
-    "当选",
-    "年马",
-    "马来",
-    "来西",
-    "西亚",
-    "亚年"
-   ]
-  },
-  {
    "id": "t5",
    "rank": 5,
-   "title": "热解读 | G20谋发展：中国方案回应全球南方共同关切",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml",
-   "summary": "丨热解读丨“二十国集团成员都是国际和地区重要力量，应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。”",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T12:32:24.000Z",
-   "heat": 59,
+   "title": "'Little Gaza' in Cairo offers trauma care and schooling to displaced Palestinian children",
+   "url": "https://www.koreatimes.co.kr/world/20261221/little-gaza-in-cairo-offers-trauma-care-and-schooling-to-displaced-palestinian-children?utm_source=rss",
+   "summary": "CAIRO — The cheerful voices of children greeted visitors entering a building in eastern Cairo on Dec. 9 (local time). Its walls were covered with pictures of their homeland, drawn…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T19:52:03.000Z",
+   "heat": 50,
    "factors": {
-    "recency": 81,
-    "authority": 80,
+    "recency": 99,
+    "authority": 60,
     "coverage": 0,
-    "signal": 48
+    "signal": 0
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml"
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261221/little-gaza-in-cairo-offers-trauma-care-and-schooling-to-displaced-palestinian-children?utm_source=rss"
     }
    ],
    "keywords": [
-    "g20",
-    "热解",
-    "解读",
-    "谋发",
-    "发展",
-    "中国",
-    "国方",
-    "方案"
+    "little",
+    "gaza'",
+    "cairo",
+    "offers",
+    "trauma",
+    "care",
+    "and",
+    "schooling"
    ]
   },
   {
    "id": "t6",
    "rank": 6,
-   "title": "印度航空指控员工、经销商“组团”盗卖飞机零部件，损失约 2,500 万卢比",
-   "url": "https://www.ithome.com/1/044/833.htm",
-   "summary": "IT之家 12 月 20 日消息，据路透社 12 月 20 日报道，印度航空公司向警方报案，指控部分现任及前任员工盗窃德里机场工程仓库的安全关键零部件，并转卖给外部经销商。 报案材料 12 月 18 日在新德里提交，名单包括 9 名印航现任或前任员工、1 名仓库承包商员工、5 名经销商关联人员。材料称该团伙“组织严密且持续运作”，已持续约一年，“严重危及航空…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T14:08:09.000Z",
-   "heat": 58,
+   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+   "summary": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the c…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T17:53:47.000Z",
+   "heat": 50,
    "factors": {
-    "recency": 98,
-    "authority": 75,
+    "recency": 83,
+    "authority": 85,
     "coverage": 0,
-    "signal": 20
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/833.htm"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says"
     }
    ],
    "keywords": [
-    "500",
-    "印度",
-    "度航",
-    "航空",
-    "空指",
-    "指控",
-    "控员",
-    "员工"
+    "drone",
+    "strikes",
+    "kill",
+    "dozens",
+    "sudan",
+    "displacement",
+    "camp",
+    "says"
    ]
   },
   {
    "id": "t7",
    "rank": 7,
+   "title": "以“取悦所有人”为目标的商业IP维持方法，还行得通吗？G君从《复联5》说起",
+   "url": "https://www.gcores.com/radios/223432",
+   "summary": "本期时间轴制作：西楼 随着《复联5》的上映和《不能说6》在《能不说2026》上满载而归，我有了一个疑问：看似顺理成章的商业IP维护与发展，以及一个文化符号的铸造与形成，如何影响我们的观点和表达？它在未来的空间会有多大呢？带着这样的问题， 我找到了G君，请他为我解答这些困惑。当然，G君又不可免俗地提到了贝塞斯达和黑曜石，这就是另一回事了。",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T15:00:00.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 72,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 24
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/radios/223432"
+    }
+   ],
+   "keywords": [
+    "取悦",
+    "悦所",
+    "所有",
+    "有人",
+    "为目",
+    "目标",
+    "标的",
+    "的商"
+   ]
+  },
+  {
+   "id": "t8",
+   "rank": 8,
+   "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
+   "url": "https://www.ithome.com/1/044/841.htm",
+   "summary": "IT之家 12 月 21 日消息，Epic 今日送出的游戏是《Graveyard Keeper》，限免截至 12 月 22 日 0:00。 领取链接：《Graveyard Keeper》 建造并经营一座中世纪墓园，直面道德困境，做出值得商榷的决定。 欢迎来到《Graveyard Keeper》，一款堪称年度最不尊重史实的中世纪墓园模拟游戏。 IT之家附《Gr…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T16:05:09.000Z",
+   "heat": 49,
+   "factors": {
+    "recency": 74,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/841.htm"
+    }
+   ],
+   "keywords": [
+    "epic",
+    "graveyard",
+    "keeper",
+    "喜加",
+    "加一",
+    "游戏",
+    "戏免",
+    "免费"
+   ]
+  },
+  {
+   "id": "t9",
+   "rank": 9,
+   "title": "知名键盘制造商 Keychron 官网下载链接遭篡改，官方紧急提醒卸载",
+   "url": "https://www.ithome.com/1/044/834.htm",
+   "summary": "IT之家 12 月 20 日消息，知名键盘厂商 Keychron 近日表示，在 2026 年 12 月 5 日至 12 月 9 日期间，其官网的 Assist 和 QMK Toolbox 软件下载链接遭到篡改，如果用户在此期间下载过这两款软件，应该立刻卸载。 据悉，该事件的起因是一名 Reddit 用户发现，自己在 Keychron 官网下载的软件被安全工具…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T14:23:39.000Z",
+   "heat": 49,
+   "factors": {
+    "recency": 65,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/834.htm"
+    }
+   ],
+   "keywords": [
+    "keychron",
+    "知名",
+    "名键",
+    "键盘",
+    "盘制",
+    "制造",
+    "造商",
+    "官网"
+   ]
+  },
+  {
+   "id": "t10",
+   "rank": 10,
+   "title": "王毅会见乌兹别克斯坦外长赛义多夫",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+   "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T13:30:50.000Z",
+   "heat": 49,
+   "factors": {
+    "recency": 48,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15467924.html"
+    }
+   ],
+   "keywords": [
+    "王毅",
+    "毅会",
+    "会见",
+    "见乌",
+    "乌兹",
+    "兹别",
+    "别克",
+    "克斯"
+   ]
+  },
+  {
+   "id": "t11",
+   "rank": 11,
+   "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+   "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的哈萨克斯坦外长特列乌别尔季。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T13:29:45.000Z",
+   "heat": 49,
+   "factors": {
+    "recency": 48,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15467915.html"
+    }
+   ],
+   "keywords": [
+    "王毅",
+    "毅会",
+    "会见",
+    "见哈",
+    "哈萨",
+    "萨克",
+    "克斯",
+    "斯坦"
+   ]
+  },
+  {
+   "id": "t12",
+   "rank": 12,
+   "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+   "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T13:28:23.000Z",
+   "heat": 49,
+   "factors": {
+    "recency": 48,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15467911.html"
+    }
+   ],
+   "keywords": [
+    "王毅",
+    "毅会",
+    "会见",
+    "见吉",
+    "吉尔",
+    "尔吉",
+    "吉斯",
+    "斯斯"
+   ]
+  },
+  {
+   "id": "t13",
+   "rank": 13,
+   "title": "台电推出 N35 迷你主机，锐龙 5 3501U 处理器",
+   "url": "https://www.ithome.com/1/044/839.htm",
+   "summary": "IT之家 12 月 20 日消息，台电（Teclast）现已在海外市场推出 N35 迷你主机，该产品定位入门级，搭载 AMD 四核处理器，提供两个 M.2 插槽。 IT之家注意到，这款迷你主机采用锐龙 5 3501U 处理器，采用较为老旧的 Zen+ 架构，带有 Radeon RX Vega 8 集成显卡，满足网页浏览、轻度办公等需求。并具备两个 DDR4…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T15:08:36.000Z",
+   "heat": 48,
+   "factors": {
+    "recency": 69,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/839.htm"
+    }
+   ],
+   "keywords": [
+    "n35",
+    "3501u",
+    "台电",
+    "电推",
+    "推出",
+    "迷你",
+    "你主",
+    "主机"
+   ]
+  },
+  {
+   "id": "t14",
+   "rank": 14,
+   "title": "刚果（金）在建楼房坍塌事故已致至少28人死亡",
+   "url": "https://www.jiemian.com/article/15467968.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T14:49:53.000Z",
+   "heat": 48,
+   "factors": {
+    "recency": 56,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15467968.html"
+    }
+   ],
+   "keywords": [
+    "刚果",
+    "在建",
+    "建楼",
+    "楼房",
+    "房坍",
+    "坍塌",
+    "塌事",
+    "事故"
+   ]
+  },
+  {
+   "id": "t15",
+   "rank": 15,
+   "title": "7 项核心工艺：北京人形中试验证平台实现“机器人造机器人”",
+   "url": "https://www.ithome.com/1/044/835.htm",
+   "summary": "IT之家 12 月 20 日消息，据新华社报道，12 月 19 日在 2026 北京人形全球生态伙伴大会上，北京人形机器人创新中心有限公司 CTO 唐剑介绍，北京人形中试验证平台已实现“机器人造机器人”。 据悉，该平台在国内率先落地“机器人智造机器人”产线，完成头部轴承压装、芯片安装、航插头装配等 7 项核心工艺的自主精密作业。 唐剑介绍，不同于传统工业机器…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T14:24:29.000Z",
+   "heat": 48,
+   "factors": {
+    "recency": 65,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 30
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/835.htm"
+    }
+   ],
+   "keywords": [
+    "项核",
+    "核心",
+    "心工",
+    "工艺",
+    "北京",
+    "京人",
+    "人形",
+    "形中"
+   ]
+  },
+  {
+   "id": "t16",
+   "rank": 16,
    "title": "CDPR 称《巫师 4》将为未来的《巫师》系列三部曲埋下伏笔",
    "url": "https://www.ithome.com/1/044/830.htm",
    "summary": "IT之家 12 月 20 日消息，据游戏媒体 Insider Gaming 昨天报道，CD Projekt RED 开发者 Philipp Weber 近期表示，《巫师 4》将在剧情中为将来推出的新三部曲，埋下一些不易察觉的伏笔。 这名开发者表示，CDPR 希望进行长远规划，让后续作品能够以更快的速度推出，避免再次出现《巫师 3》和《巫师 4》之间长达 13…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-20T13:38:21.000Z",
-   "heat": 58,
+   "heat": 47,
    "factors": {
-    "recency": 94,
+    "recency": 62,
     "authority": 75,
     "coverage": 0,
     "signal": 30
@@ -277,17 +603,17 @@
    ]
   },
   {
-   "id": "t8",
-   "rank": 8,
+   "id": "t17",
+   "rank": 17,
    "title": "神舟二十四乘组在轨满月，朱杨柱突破 200 天将挑战一年期驻留",
    "url": "https://www.ithome.com/1/044/831.htm",
    "summary": "IT之家 12 月 20 日消息，中国载人航天工程办公室今日发布新一期视频。神舟二十四乘组在轨工作生活已近四周，工作进展顺利，其中航天员朱杨柱在轨时长已超 200 天。 在空间生命科学与人体研究领域，多项实验同步推进。中巴合作开展的“构建绿色微型工厂以支持太空生命可持续性”实验持续进行。他们按计划对蓝藻培养样本进行拍照记录、观察和摇晃，并完成样品采集、存储。…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-20T13:50:43.000Z",
-   "heat": 57,
+   "heat": 46,
    "factors": {
-    "recency": 96,
+    "recency": 63,
     "authority": 75,
     "coverage": 0,
     "signal": 22
@@ -311,226 +637,51 @@
    ]
   },
   {
-   "id": "t9",
-   "rank": 9,
-   "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
-   "summary": "中新社合肥12月20日电 (记者 赵强)全球首条搭载无FMM(ViP)技术第8.6代AMOLED生产线20日在安徽省合肥市点亮。",
+   "id": "t18",
+   "rank": 18,
+   "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+   "summary": "中新网湘潭12月20日电 (徐志雄 向润源)由联合国教科文组织“语言文化形象大使”汪涵出资，湘潭大学教授陈山青、陈立中共同主持的“響應”计划丛书，20日在湘潭大学文学与新闻学院办学50周年高质量发展大会上首发。",
    "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-20T13:37:54.000Z",
-   "heat": 57,
+   "publishedAt": "2026-12-20T13:35:34.000Z",
+   "heat": 46,
    "factors": {
-    "recency": 92,
+    "recency": 48,
     "authority": 80,
     "coverage": 0,
-    "signal": 22
+    "signal": 44
    },
    "sources": [
     {
      "id": "chinanews",
      "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml"
+     "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml"
     }
    ],
    "keywords": [
-    "fmm",
-    "vip",
-    "8.6",
-    "amoled",
-    "全球",
-    "球首",
-    "首条",
-    "条搭"
+    "语言",
+    "言资",
+    "资源",
+    "源保",
+    "保护",
+    "护项",
+    "项目",
+    "響應"
    ]
   },
   {
-   "id": "t10",
-   "rank": 10,
-   "title": "6G工业场景技术试验在湖北武汉启动",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
-   "summary": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T10:47:33.000Z",
-   "heat": 57,
-   "factors": {
-    "recency": 66,
-    "authority": 75,
-    "coverage": 57,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews-china",
-     "name": "中新网·国内",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml"
-    },
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15467731.html"
-    }
-   ],
-   "keywords": [
-    "工业",
-    "业场",
-    "场景",
-    "景技",
-    "技术",
-    "术试",
-    "试验",
-    "验在"
-   ]
-  },
-  {
-   "id": "t11",
-   "rank": 11,
-   "title": "华擎推出全新 B760/B760M 主板：DDR4 内存、支持 PCIe 5.0 显卡",
-   "url": "https://www.ithome.com/1/044/832.htm",
-   "summary": "IT之家 12 月 20 日消息，据科技媒体 Notebookcheck 今天报道，华擎现已在日本市场推出 B760 Pro RS/D4 Gen5 WiFi 和 B760M Pro RS/D4 Gen5 WiFi 主板。这两款主板均配备 DDR4 内存插槽和 PCIe 5.0 x16 显卡插槽，为希望使用现有内存的装机用户提供新选择。 ▲ B760IT之家从…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:59:10.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 97,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 12
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/832.htm"
-    }
-   ],
-   "keywords": [
-    "b760",
-    "b760m",
-    "ddr4",
-    "pcie",
-    "5.0",
-    "华擎",
-    "擎推",
-    "推出"
-   ]
-  },
-  {
-   "id": "t12",
-   "rank": 12,
-   "title": "《复仇者联盟 5》北美首日票房 1.8 亿美元创纪录，超越《蜘蛛侠：崭新之日》",
-   "url": "https://www.ithome.com/1/044/827.htm",
-   "summary": "IT之家 12 月 20 日消息，据 The Hollywood Reporter 当地时间 12 月 19 日报道，漫威影业《复仇者联盟 5》（Avengers: Doomsday）12 月 18 日在北美 4,020 家影院开画，首日票房约 1.8 亿美元（IT之家注：现汇率约合 12.08 亿元人民币），刷新北美影史首日票房纪录。 据 TheWrap…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:23:57.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 93,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 20
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/827.htm"
-    }
-   ],
-   "keywords": [
-    "1.8",
-    "复仇",
-    "仇者",
-    "者联",
-    "联盟",
-    "北美",
-    "美首",
-    "首日"
-   ]
-  },
-  {
-   "id": "t13",
-   "rank": 13,
-   "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
-   "summary": "中新网杭州12月20日电(王逸飞 丁鹏 郏丽霞)20日，雨雪和大风降温天气继续影响浙江。据浙江海事部门消息，截至当日18时，浙江有56条水上客运航线因大风停航，141个涉水工程停工。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:18:29.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 88,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml"
-    }
-   ],
-   "keywords": [
-    "141",
-    "浙江",
-    "条水",
-    "水上",
-    "上客",
-    "客运",
-    "运航",
-    "航线"
-   ]
-  },
-  {
-   "id": "t14",
-   "rank": 14,
-   "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
-   "summary": "中新社浙江绍兴12月20日电 (郭其钰)浙江省创新投资集团投资总监王拯20日在浙江绍兴说，目前浙江省级基金体系规模超3500亿元(人民币，下同)，其中创投基金存续期最长达20年，引导长期资本投早、投小、投硬科技。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T12:58:44.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 85,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml"
-    }
-   ],
-   "keywords": [
-    "3500",
-    "浙江",
-    "江构",
-    "构建",
-    "耐心",
-    "心资",
-    "资本",
-    "支持"
-   ]
-  },
-  {
-   "id": "t15",
-   "rank": 15,
+   "id": "t19",
+   "rank": 19,
    "title": "开关帧生成真能提升《失落星船：马拉松》性能，相关正式优化预计明年初上线",
    "url": "https://www.ithome.com/1/044/809.htm",
    "summary": "IT之家 12 月 20 日消息，Bungie“搜打撤”游戏《失落星船：马拉松》开发团队当地时间 18 日证实，玩家社区中流传的“启动游戏后开关一次帧生成能提升性能”是真实存在的。 《失落星船：马拉松》官方正测试一项可解决该“奇怪”情况背后本质问题的改动，让玩家无需反复开关帧生成就能享受到性能上的改进。此改动预计将作为 2027 年初补丁的一部分上线。 IT…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-20T11:22:58.000Z",
-   "heat": 56,
+   "heat": 46,
    "factors": {
-    "recency": 79,
+    "recency": 52,
     "authority": 75,
     "coverage": 0,
     "signal": 44
@@ -554,493 +705,152 @@
    ]
   },
   {
-   "id": "t16",
-   "rank": 16,
-   "title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
-   "summary": "中新网长沙12月20日电 (冯军)在长沙，厚0.089毫米的钛箔被广泛应用于折叠屏和精密电子器件；在株洲，直径仅0.15毫米的微钻用棒材是制作PCB电路板的核心材料；在怀化，高纯三氧化二锑成为光伏与半导体中不可或缺的关键材料。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:23:39.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 89,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml"
-    }
-   ],
-   "keywords": [
-    "工业",
-    "业牙",
-    "牙齿",
-    "业味",
-    "味精",
-    "湖南",
-    "硬核",
-    "核之"
-   ]
-  },
-  {
-   "id": "t17",
-   "rank": 17,
-   "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
-   "summary": "大会开幕式现场。大会主办方供图 中新网绍兴12月20日电(记者 王逸飞)20日，聚焦集成电路产业创新发展的第二届长三角产业创新发展大会在绍兴开幕。中国科学院院士、浙江大学温州研究院院长叶志镇作主旨演讲时表示，依托上游校企集聚、下游制造密集、校企同域协同迭代等优势，当前长三角半导体产业集群已经形成“一超多强”格局。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:17:57.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 88,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml"
-    }
-   ],
-   "keywords": [
-    "中国",
-    "国科",
-    "科学",
-    "学院",
-    "院院",
-    "院士",
-    "士叶",
-    "叶志"
-   ]
-  },
-  {
-   "id": "t18",
-   "rank": 18,
-   "title": "飞虎队昆明空战大捷85周年 中美民间人士共话友谊赓续",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml",
-   "summary": "中新网昆明12月20日电 (罗婕)20日，云南省飞虎队研究会在昆明市举办纪念飞虎队昆明空战大捷85周年活动，中美民间友好人士、云南省文史专家、抗战老兵及后人等共聚一堂，重温飞虎队浴血援华的历史，共话历史记忆的传承与民间友谊的赓续。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:07:56.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 87,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752113.shtml"
-    }
-   ],
-   "keywords": [
-    "飞虎",
-    "虎队",
-    "队昆",
-    "昆明",
-    "明空",
-    "空战",
-    "战大",
-    "大捷"
-   ]
-  },
-  {
-   "id": "t19",
-   "rank": 19,
-   "title": "南海救助局救起8名遇险渔民",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
-   "summary": "中新网广州12月20日电(郭军 康乐)12月20日凌晨，交通运输部南海救助局空中救助力量紧急出动，在珠海市高栏港以南约20海里的海域执行夜间救助任务，救助进水失电渔船上的8名遇险渔民。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:00:34.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 85,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml"
-    }
-   ],
-   "keywords": [
-    "南海",
-    "海救",
-    "救助",
-    "助局",
-    "局救",
-    "救起",
-    "名遇",
-    "遇险"
-   ]
-  },
-  {
    "id": "t20",
    "rank": 20,
-   "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
-   "summary": "中新社北京12月20日电 (记者 陈溯)中央财办分管日常工作的副主任、中央农办主任韩文秀表示，扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债。地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T13:00:30.000Z",
-   "heat": 55,
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+   "summary": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T15:37:00.000Z",
+   "heat": 45,
    "factors": {
-    "recency": 85,
-    "authority": 80,
+    "recency": 67,
+    "authority": 85,
     "coverage": 0,
-    "signal": 22
+    "signal": 0
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
     }
    ],
    "keywords": [
-    "2028",
-    "韩文",
-    "文秀",
-    "地方",
-    "方政",
-    "政府",
-    "府隐",
-    "隐性"
+    "shots",
+    "fired",
+    "hezbollah",
+    "supporters",
+    "beirut",
+    "least",
+    "killed"
    ]
   },
   {
    "id": "t21",
    "rank": 21,
-   "title": "比亚迪杨冬生：预判在 2028 年 L3 能上路",
-   "url": "https://www.ithome.com/1/044/821.htm",
-   "summary": "IT之家 12 月 20 日消息，12 月 18 日，在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。 双方谈到 L3 级自动驾驶，杨冬生表示，L3 它不光是一个技术（问题），它还有很多法规。 L3 出台你上路，车辆要有公告。我们预判是在 28 年，L3 能够上路。 为什么我们这样预判？…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T12:57:32.000Z",
-   "heat": 55,
+   "title": "France holds teens on terror charges over suspected plot against hard-left",
+   "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+   "summary": "French prosecutors have charged two teenagers with terror offences over a suspected plot to attack targets including the headquarters of the hard-left France Unbowed (LFI) party, a…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T15:35:27.000Z",
+   "heat": 45,
    "factors": {
-    "recency": 90,
-    "authority": 75,
+    "recency": 67,
+    "authority": 85,
     "coverage": 0,
-    "signal": 22
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/821.htm"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left"
     }
    ],
    "keywords": [
-    "2028",
-    "比亚",
-    "亚迪",
-    "迪杨",
-    "杨冬",
-    "冬生",
-    "预判",
-    "判在"
+    "france",
+    "holds",
+    "teens",
+    "terror",
+    "charges",
+    "over",
+    "suspected",
+    "plot"
    ]
   },
   {
    "id": "t22",
    "rank": 22,
-   "title": "比亚迪方程豹钛 6 最新测试车谍照曝光，预计明年上半年推出",
-   "url": "https://www.ithome.com/1/044/820.htm",
-   "summary": "IT之家 12 月 20 日消息，公众号“迪粉之家”今日分享了比亚迪方程豹钛 6 最新测试车谍照，新车预计明年上半年推出。 从照片来看，新车延续方盒子外观设计，继续走硬派路线，搭载方正车身、贯穿式 LED 灯带、粗壮前杠，车顶还能看到激光雷达，预计支持高阶辅助驾驶。 IT之家注意到，比亚迪方程豹总经理熊甜波在 2026 广州车展期间接受采访时透露，方程豹旗下…",
+   "title": "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW",
+   "url": "https://www.ithome.com/1/044/838.htm",
+   "summary": "IT之家 12 月 20 日消息，工信部 12 月 16 日公布减免车辆购置税的新能源汽车车型目录（第三十八批），其中出现了新款小米 SU7 Ultra 的身影。 目录显示该车型搭载了 93.7kWh 电池包，纯电续航申报了 475km、506km、530km、555km、616km、630km 多个版本，整车整备质量 2380kg 或 2375kg。 在此…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-20T12:51:31.000Z",
-   "heat": 55,
+   "publishedAt": "2026-12-20T15:02:51.000Z",
+   "heat": 45,
    "factors": {
-    "recency": 89,
+    "recency": 68,
     "authority": 75,
     "coverage": 0,
-    "signal": 22
+    "signal": 12
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/820.htm"
+     "url": "https://www.ithome.com/1/044/838.htm"
     }
    ],
    "keywords": [
-    "比亚",
-    "亚迪",
-    "迪方",
-    "方程",
-    "程豹",
-    "豹钛",
-    "最新",
-    "新测"
+    "su7",
+    "ultra",
+    "630km",
+    "1138kw",
+    "新款",
+    "款小",
+    "小米",
+    "动力"
    ]
   },
   {
    "id": "t23",
    "rank": 23,
-   "title": "南昌天然气日供气量刷新历史纪录",
-   "url": "https://www.jiemian.com/article/15467823.html",
-   "summary": "",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T12:43:11.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 83,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15467823.html"
-    }
-   ],
-   "keywords": [
-    "南昌",
-    "昌天",
-    "天然",
-    "然气",
-    "气日",
-    "日供",
-    "供气",
-    "气量"
-   ]
-  },
-  {
-   "id": "t24",
-   "rank": 24,
-   "title": "“95后”扎堆奔赴深圳背后：年轻人算清了三笔账",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml",
-   "summary": "年轻人正在扎堆涌向深圳。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-20T12:42:07.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 82,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml"
-    }
-   ],
-   "keywords": [
-    "扎堆",
-    "堆奔",
-    "奔赴",
-    "赴深",
-    "深圳",
-    "圳背",
-    "背后",
-    "年轻"
-   ]
-  },
-  {
-   "id": "t25",
-   "rank": 25,
-   "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
-   "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
-   "summary": "",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T13:44:40.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 94,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
-    }
-   ],
-   "keywords": [
-    "french",
-    "authorities",
-    "foiled",
-    "attack",
-    "targeting",
-    "political",
-    "figures",
-    "and"
-   ]
-  },
-  {
-   "id": "t26",
-   "rank": 26,
-   "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
-   "url": "https://www.ithome.com/1/044/829.htm",
-   "summary": "IT之家 12 月 20 日消息，据第一财经报道，在 2026 NIO DAY 后的媒体沟通会上，蔚来创始人、董事长、CEO 李斌表示，芯片（价格）涨了好几倍，我们还得感谢人家愿意供货。 李斌表示，汽车供应链近几年实现了较大增长，但内部呈现明显分化。 他谈到，电池、芯片等与智能电动汽车发展趋势相关的“强势供应链”信息化程度较高，盈利表现突出；其中电池厂赚钱不…",
+   "title": "印度航空指控员工、经销商“组团”盗卖飞机零部件，损失约 2,500 万卢比",
+   "url": "https://www.ithome.com/1/044/833.htm",
+   "summary": "IT之家 12 月 20 日消息，据路透社 12 月 20 日报道，印度航空公司向警方报案，指控部分现任及前任员工盗窃德里机场工程仓库的安全关键零部件，并转卖给外部经销商。 报案材料 12 月 18 日在新德里提交，名单包括 9 名印航现任或前任员工、1 名仓库承包商员工、5 名经销商关联人员。材料称该团伙“组织严密且持续运作”，已持续约一年，“严重危及航空…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-20T13:34:28.000Z",
-   "heat": 54,
+   "publishedAt": "2026-12-20T14:08:09.000Z",
+   "heat": 45,
    "factors": {
-    "recency": 94,
+    "recency": 64,
     "authority": 75,
     "coverage": 0,
-    "signal": 10
+    "signal": 20
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/829.htm"
+     "url": "https://www.ithome.com/1/044/833.htm"
     }
    ],
    "keywords": [
-    "蔚来",
-    "来李",
-    "李斌",
-    "芯片",
-    "片涨",
-    "涨了",
-    "了好",
-    "好几"
+    "500",
+    "印度",
+    "度航",
+    "航空",
+    "空指",
+    "指控",
+    "控员",
+    "员工"
    ]
   },
   {
-   "id": "t27",
-   "rank": 27,
-   "title": "Christmas cheer in Indonesia masks fears for religious freedom",
-   "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
-   "summary": "Hijab-clad women sell tinsel and Santa hats for Christmas at a market in Jakarta -- a show of religious tolerance in the world's largest Muslim-majority country that critics say hi…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T13:33:48.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 93,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom"
-    }
-   ],
-   "keywords": [
-    "christmas",
-    "cheer",
-    "indonesia",
-    "masks",
-    "fears",
-    "for",
-    "religious",
-    "freedom"
-   ]
-  },
-  {
-   "id": "t28",
-   "rank": 28,
-   "title": "US Vice President JD Vance booed and heckled during his speech",
-   "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
-   "summary": "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives' simmering disappointment, dismi…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T13:31:31.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 92,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech"
-    }
-   ],
-   "keywords": [
-    "vice",
-    "president",
-    "vance",
-    "booed",
-    "and",
-    "heckled",
-    "during",
-    "his"
-   ]
-  },
-  {
-   "id": "t29",
-   "rank": 29,
-   "title": "US Senate confirms more than 100 Trump's executive branch nominees",
-   "url": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees",
-   "summary": "The US Senate ⁠on Sunday confirmed Capital ​One executive Brian Johnson to lead the Consumer Financial Protection Bureau, potentially allowing him to decide whether to pursue the ​…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T13:28:53.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 92,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees"
-    }
-   ],
-   "keywords": [
-    "senate",
-    "confirms",
-    "more",
-    "than",
-    "100",
-    "trump's",
-    "executive",
-    "branch"
-   ]
-  },
-  {
-   "id": "t30",
-   "rank": 30,
+   "id": "t24",
+   "rank": 24,
    "title": "深光影像预告 HORIZON 中画幅镜头：等效全画幅焦距 45mm，12 月 31 日发布",
    "url": "https://www.ithome.com/1/044/807.htm",
    "summary": "IT之家 12 月 20 日消息，深光影像今日在微博预告“深光 HORIZON”中画幅镜头，提供富士 GFX 卡口版本，该产品将在 12 月 31 日发布。 据介绍，该镜头主打轻型设计，等效全画幅焦距 45mm，最大光圈 F2.0，内置 STM（步进马达），号称可实现“安静对焦”。镜头采用全金属设计，带有对焦环、光圈环等。 截至目前，深光影像暂未公布该镜头的…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-20T10:58:42.000Z",
-   "heat": 54,
+   "heat": 45,
    "factors": {
-    "recency": 77,
+    "recency": 51,
     "authority": 75,
     "coverage": 0,
     "signal": 38
@@ -1064,17 +874,17 @@
    ]
   },
   {
-   "id": "t31",
-   "rank": 31,
+   "id": "t25",
+   "rank": 25,
    "title": "水月雨 PILL 2 系列耳夹式耳机发布：升级自动佩戴检测，299 元起",
    "url": "https://www.ithome.com/1/044/784.htm",
    "summary": "IT之家 12 月 20 日消息，水月雨今日发布了 PILL 2 系列耳夹式耳机，包含 PILL 2 与 PILL 2 Pro 两款产品，将于明日 10:00 上架，PILL 2 售价 299 元，PILL 2 Pro 售价 399 元。 两款产品均采用偶极指向传声技术，缓解开放式耳机漏音问题；支持蓝牙 6.0、抢断式双设备连接、开盖即连、一键配对，以及 5…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-20T09:44:23.000Z",
-   "heat": 54,
+   "heat": 45,
    "factors": {
-    "recency": 70,
+    "recency": 46,
     "authority": 75,
     "coverage": 0,
     "signal": 48
@@ -1098,85 +908,357 @@
    ]
   },
   {
-   "id": "t32",
-   "rank": 32,
-   "title": "印度拟规范未成年人使用社交媒体，要求平台关闭推荐算法",
-   "url": "https://www.ithome.com/1/044/825.htm",
-   "summary": "IT之家 12 月 20 日消息，当地时间 12 月 18 日，据路透社报道，印度国家儿童权益保护委员会发布一份指导方针草案，提出针对儿童社交媒体算法及人工智能聊天机器人的限制措施，并面向公众征求意见。 该草案并未直接实施“禁令”，但若最终通过，可能迫使包括 Meta 和谷歌在内的科技企业重新设计 18 岁以下用户访问其平台的方式。 根据提案，未成年人仍可继…",
+   "id": "t26",
+   "rank": 26,
+   "title": "From Iran to Iraq: Why countries are banning GTA 6 despite its record-breaking launch",
+   "url": "https://indianexpress.com/article/world/iran-bans-gta-6-grand-theft-auto-vi-violence-nudity-iraq-tajikistan-jordan-11014131/",
+   "summary": "",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T17:29:37.000Z",
+   "heat": 44,
+   "factors": {
+    "recency": 80,
+    "authority": 65,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "indianexpress",
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/world/iran-bans-gta-6-grand-theft-auto-vi-violence-nudity-iraq-tajikistan-jordan-11014131/"
+    }
+   ],
+   "keywords": [
+    "from",
+    "iran",
+    "iraq",
+    "why",
+    "countries",
+    "are",
+    "banning",
+    "gta"
+   ]
+  },
+  {
+   "id": "t27",
+   "rank": 27,
+   "title": "Tops and flops: Which AI predictions came true in 2026?",
+   "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
+   "summary": "Genius machines, mass unemployment, the end of the world: AI has no shortage of prophets, some selling hype, some selling fear. For the last Tech 24 of the year, Peter O'Brien take…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T14:58:21.000Z",
+   "heat": 44,
+   "factors": {
+    "recency": 63,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 4
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026"
+    }
+   ],
+   "keywords": [
+    "tops",
+    "and",
+    "flops",
+    "which",
+    "predictions",
+    "came",
+    "true",
+    "2026"
+   ]
+  },
+  {
+   "id": "t28",
+   "rank": 28,
+   "title": "内地对澳门送电量突破870亿千瓦时",
+   "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
+   "summary": "中新社广州12月20日电 (王华 沈甸)中国南方电网广东电网公司20日消息，截至目前，内地对澳门供电量累计超870亿千瓦时，今年送电量较1999年增长约29倍。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T14:55:07.000Z",
+   "heat": 44,
+   "factors": {
+    "recency": 56,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml"
+    }
+   ],
+   "keywords": [
+    "870",
+    "内地",
+    "地对",
+    "对澳",
+    "澳门",
+    "门送",
+    "送电",
+    "电量"
+   ]
+  },
+  {
+   "id": "t29",
+   "rank": 29,
+   "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
+   "url": "https://www.ithome.com/1/044/836.htm",
+   "summary": "IT之家 12 月 20 日消息，英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑”，并配上公司 CEO 黄仁勋此前的受访视频。 黄仁勋在视频中表示：“我们希望 AI 能够传播到每一个行业、每一个国家，惠及每一位研究人员和学生。如果所有技术都是闭源的，那么开展研究会变得非常困难，在此基础上进行创新也同样困难。对于许多行业…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-20T13:15:35.000Z",
-   "heat": 53,
+   "publishedAt": "2026-12-20T14:45:04.000Z",
+   "heat": 44,
    "factors": {
-    "recency": 92,
+    "recency": 67,
     "authority": 75,
     "coverage": 0,
-    "signal": 10
+    "signal": 8
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/825.htm"
+     "url": "https://www.ithome.com/1/044/836.htm"
     }
    ],
    "keywords": [
-    "印度",
-    "度拟",
-    "拟规",
-    "规范",
-    "范未",
-    "未成",
-    "成年",
-    "年人"
+    "anthropic",
+    "宣布",
+    "布限",
+    "限制",
+    "研究",
+    "究后",
+    "英伟",
+    "伟达"
+   ]
+  },
+  {
+   "id": "t30",
+   "rank": 30,
+   "title": "《复仇者联盟 5》北美首日票房 1.8 亿美元创纪录，超越《蜘蛛侠：崭新之日》",
+   "url": "https://www.ithome.com/1/044/827.htm",
+   "summary": "IT之家 12 月 20 日消息，据 The Hollywood Reporter 当地时间 12 月 19 日报道，漫威影业《复仇者联盟 5》（Avengers: Doomsday）12 月 18 日在北美 4,020 家影院开画，首日票房约 1.8 亿美元（IT之家注：现汇率约合 12.08 亿元人民币），刷新北美影史首日票房纪录。 据 TheWrap…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T13:23:57.000Z",
+   "heat": 44,
+   "factors": {
+    "recency": 60,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/827.htm"
+    }
+   ],
+   "keywords": [
+    "1.8",
+    "复仇",
+    "仇者",
+    "者联",
+    "联盟",
+    "北美",
+    "美首",
+    "首日"
+   ]
+  },
+  {
+   "id": "t31",
+   "rank": 31,
+   "title": "比亚迪杨冬生：预判在 2028 年 L3 能上路",
+   "url": "https://www.ithome.com/1/044/821.htm",
+   "summary": "IT之家 12 月 20 日消息，12 月 18 日，在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。 双方谈到 L3 级自动驾驶，杨冬生表示，L3 它不光是一个技术（问题），它还有很多法规。 L3 出台你上路，车辆要有公告。我们预判是在 28 年，L3 能够上路。 为什么我们这样预判？…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T12:57:32.000Z",
+   "heat": 44,
+   "factors": {
+    "recency": 59,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/821.htm"
+    }
+   ],
+   "keywords": [
+    "2028",
+    "比亚",
+    "亚迪",
+    "迪杨",
+    "杨冬",
+    "冬生",
+    "预判",
+    "判在"
+   ]
+  },
+  {
+   "id": "t32",
+   "rank": 32,
+   "title": "比亚迪方程豹钛 6 最新测试车谍照曝光，预计明年上半年推出",
+   "url": "https://www.ithome.com/1/044/820.htm",
+   "summary": "IT之家 12 月 20 日消息，公众号“迪粉之家”今日分享了比亚迪方程豹钛 6 最新测试车谍照，新车预计明年上半年推出。 从照片来看，新车延续方盒子外观设计，继续走硬派路线，搭载方正车身、贯穿式 LED 灯带、粗壮前杠，车顶还能看到激光雷达，预计支持高阶辅助驾驶。 IT之家注意到，比亚迪方程豹总经理熊甜波在 2026 广州车展期间接受采访时透露，方程豹旗下…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T12:51:31.000Z",
+   "heat": 44,
+   "factors": {
+    "recency": 58,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/820.htm"
+    }
+   ],
+   "keywords": [
+    "比亚",
+    "亚迪",
+    "迪方",
+    "方程",
+    "程豹",
+    "豹钛",
+    "最新",
+    "新测"
    ]
   },
   {
    "id": "t33",
    "rank": 33,
-   "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
-   "url": "https://www.ithome.com/1/044/824.htm",
-   "summary": "IT之家 12 月 20 日消息，据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展，华硕也将推出人形机器人。 IT之家从原报道获悉，施崇棠称华硕将推出 AI 智能体 PC，并持续扩大 ROG 电竞品牌。在商用 PC 方面，公司近期推出多项创新工具，作为提升市场竞争…",
-   "category": "tech",
+   "title": "热解读 | G20谋发展：中国方案回应全球南方共同关切",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml",
+   "summary": "丨热解读丨“二十国集团成员都是国际和地区重要力量，应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。”",
+   "category": "china",
    "lang": "zh",
-   "publishedAt": "2026-12-20T13:12:51.000Z",
-   "heat": 53,
+   "publishedAt": "2026-12-20T12:32:24.000Z",
+   "heat": 44,
    "factors": {
-    "recency": 91,
+    "recency": 43,
     "authority": 75,
     "coverage": 0,
-    "signal": 10
+    "signal": 48
    },
    "sources": [
     {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/824.htm"
+     "id": "chinanews-china",
+     "name": "中新网·国内",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml"
     }
    ],
    "keywords": [
-    "华硕",
-    "硕董",
-    "董事",
-    "事长",
-    "长施",
-    "施崇",
-    "崇棠",
-    "物理"
+    "g20",
+    "热解",
+    "解读",
+    "谋发",
+    "发展",
+    "中国",
+    "国方",
+    "方案"
    ]
   },
   {
    "id": "t34",
    "rank": 34,
-   "title": "问题实际影响范围更广：AMD 解释 Radeon RX 7000 系列显卡固件更新原因",
-   "url": "https://www.ithome.com/1/044/822.htm",
-   "summary": "IT之家 12 月 20 日消息，AMD 当地时间本月 8 日刊发两份安全公告，解释了此前针对 Radeon RX 7000 系列显卡推送固件更新背后的原因。 IT之家了解到，本轮更新实际上与跨越多条产品线的合计近 40 个漏洞相关（单一产品不涉及全部漏洞）。攻击者可利用这些漏洞绕过安全措施、泄露机密信息、篡改数据、实施暴力破解攻击、执行恶意代码或导致系统崩…",
+   "title": "比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能",
+   "url": "https://www.ithome.com/1/044/780.htm",
+   "summary": "IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 款推送全域 OTA 升级，AI 超级智能体「迪迪虾」随本次升级上线。 IT之家从官方公布信息获悉，「迪迪虾」覆盖导航、音视频、车控、车设、车书等智能体，可识别模糊语义与复杂意图。官方海报列出的功能如下： 人设：三重性…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-20T13:03:17.000Z",
-   "heat": 53,
+   "publishedAt": "2026-12-20T09:19:57.000Z",
+   "heat": 44,
    "factors": {
-    "recency": 90,
+    "recency": 45,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 46
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/044/780.htm"
+    }
+   ],
+   "keywords": [
+    "u8l",
+    "ota",
+    "比亚",
+    "亚迪",
+    "迪仰",
+    "仰望",
+    "推送",
+    "升级"
+   ]
+  },
+  {
+   "id": "t35",
+   "rank": 35,
+   "title": "澳门青年范定的甬城“球事”",
+   "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
+   "summary": "中新社浙江宁波12月20日电 题：澳门青年范定的甬城“球事”",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T14:54:19.000Z",
+   "heat": 43,
+   "factors": {
+    "recency": 56,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml"
+    }
+   ],
+   "keywords": [
+    "澳门",
+    "门青",
+    "青年",
+    "年范",
+    "范定",
+    "定的",
+    "的甬",
+    "甬城"
+   ]
+  },
+  {
+   "id": "t36",
+   "rank": 36,
+   "title": "华擎推出全新 B760/B760M 主板：DDR4 内存、支持 PCIe 5.0 显卡",
+   "url": "https://www.ithome.com/1/044/832.htm",
+   "summary": "IT之家 12 月 20 日消息，据科技媒体 Notebookcheck 今天报道，华擎现已在日本市场推出 B760 Pro RS/D4 Gen5 WiFi 和 B760M Pro RS/D4 Gen5 WiFi 主板。这两款主板均配备 DDR4 内存插槽和 PCIe 5.0 x16 显卡插槽，为希望使用现有内存的装机用户提供新选择。 ▲ B760IT之家从…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T13:59:10.000Z",
+   "heat": 43,
+   "factors": {
+    "recency": 63,
     "authority": 75,
     "coverage": 0,
     "signal": 12
@@ -1185,338 +1267,440 @@
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/044/822.htm"
+     "url": "https://www.ithome.com/1/044/832.htm"
     }
    ],
    "keywords": [
-    "amd",
-    "radeon",
-    "7000",
-    "问题",
-    "题实",
-    "实际",
-    "际影",
-    "影响"
-   ]
-  },
-  {
-   "id": "t35",
-   "rank": 35,
-   "title": "Israel's prime minister condemns Tel Aviv protest that turned violent",
-   "url": "https://www.koreatimes.co.kr/world/20261220/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent?utm_source=rss",
-   "summary": "JERUSALEM — Israel’s new prime minister, Gadi Eisenkot , on Sunday condemned the violence that erupted during a mass demonstration by supporters of his predecessor, Benjamin Netany…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 99,
-    "authority": 60,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent?utm_source=rss"
-    }
-   ],
-   "keywords": [
-    "israel's",
-    "prime",
-    "minister",
-    "condemns",
-    "tel",
-    "aviv",
-    "protest",
-    "that"
-   ]
-  },
-  {
-   "id": "t36",
-   "rank": 36,
-   "title": "Ukraine launches new drone, missile attack on Crimea bridge",
-   "url": "https://www.koreatimes.co.kr/world/20261220/ukraine-launches-new-drone-missile-attack-on-crimea-bridge?utm_source=rss",
-   "summary": "Moscow — Ukraine has launched another major aerial attack on the Kerch Bridge leading to the Black Sea peninsula of Crimea, Russian authorities on the illegally annexed territory s…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 99,
-    "authority": 60,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/ukraine-launches-new-drone-missile-attack-on-crimea-bridge?utm_source=rss"
-    }
-   ],
-   "keywords": [
-    "ukraine",
-    "launches",
-    "new",
-    "drone",
-    "missile",
-    "attack",
-    "crimea",
-    "bridge"
+    "b760",
+    "b760m",
+    "ddr4",
+    "pcie",
+    "5.0",
+    "华擎",
+    "擎推",
+    "推出"
    ]
   },
   {
    "id": "t37",
    "rank": 37,
-   "title": "New rule bans sexual relations between US senators, staff",
-   "url": "https://www.koreatimes.co.kr/world/20261220/new-rule-bans-sexual-relations-between-us-senators-staff?utm_source=rss",
-   "summary": "WASHINGTON — The Senate unanimously approved a rules change early Sunday that would prohibit sexual relations between senators and staff, the latest effort as Congress races to mod…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
+   "title": "“霾”字当选2026年马来西亚年度汉字",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+   "summary": "中新网吉隆坡12月20日电 (记者 刘育英)2026年马来西亚年度汉字20日正式揭晓，“霾”字以24%的得票率从十大候选字中脱颖而出，成为最能代表马来西亚民众过去一年共同记忆与社会关切的年度汉字。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T13:35:50.000Z",
+   "heat": 43,
    "factors": {
-    "recency": 99,
-    "authority": 60,
+    "recency": 49,
+    "authority": 80,
     "coverage": 0,
-    "signal": 0
+    "signal": 30
    },
    "sources": [
     {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/new-rule-bans-sexual-relations-between-us-senators-staff?utm_source=rss"
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml"
     }
    ],
    "keywords": [
-    "new",
-    "rule",
-    "bans",
-    "sexual",
-    "relations",
-    "between",
-    "senators",
-    "staff"
+    "2026",
+    "字当",
+    "当选",
+    "年马",
+    "马来",
+    "来西",
+    "西亚",
+    "亚年"
    ]
   },
   {
    "id": "t38",
    "rank": 38,
-   "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-   "url": "https://www.koreatimes.co.kr/world/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire?utm_source=rss",
-   "summary": "GAZA CITY, Palestinian Territories — Israeli forces killed 11 people in Gaza on Saturday, according to Palestinian authorities, while a senior Hamas official accused Israel's new P…",
+   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+   "summary": "The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Dem…",
    "category": "world",
    "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
+   "publishedAt": "2026-12-20T14:28:03.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 99,
-    "authority": 60,
+    "recency": 60,
+    "authority": 85,
     "coverage": 0,
     "signal": 0
    },
    "sources": [
     {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire?utm_source=rss"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats"
     }
    ],
    "keywords": [
-    "israeli",
-    "forces",
-    "kill",
-    "hamas",
-    "accuses",
-    "eisenkot",
-    "blatant",
-    "disregard'"
+    "senate",
+    "confirms",
+    "more",
+    "than",
+    "100",
+    "trump",
+    "nominees",
+    "before"
    ]
   },
   {
    "id": "t39",
    "rank": 39,
-   "title": "Army divers join rescue at India coal mine after blast kills 42",
-   "url": "https://www.koreatimes.co.kr/world/20261220/army-divers-join-rescue-at-india-coal-mine-after-blast-kills-42?utm_source=rss",
-   "summary": "ASANSOL, India — Indian army divers on Sunday joined rescuers searching a coal mine in India a week after an explosion killed 42 workers in one of the deadliest mining disasters in…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
+   "title": "电影《复仇者联盟5》票房突破8亿",
+   "url": "https://www.jiemian.com/article/15467949.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T14:16:24.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 99,
-    "authority": 60,
+    "recency": 52,
+    "authority": 70,
     "coverage": 0,
-    "signal": 0
+    "signal": 30
    },
    "sources": [
     {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/army-divers-join-rescue-at-india-coal-mine-after-blast-kills-42?utm_source=rss"
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15467949.html"
     }
    ],
    "keywords": [
-    "army",
-    "divers",
-    "join",
-    "rescue",
-    "india",
-    "coal",
-    "mine",
-    "after"
+    "电影",
+    "复仇",
+    "仇者",
+    "者联",
+    "联盟",
+    "票房",
+    "房突",
+    "突破"
    ]
   },
   {
    "id": "t40",
    "rank": 40,
-   "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
-   "url": "https://www.koreatimes.co.kr/world/20261220/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom?utm_source=rss",
-   "summary": "BRUSSELS — It’s been a tumultuous year for NATO. As 2026 draws to a close, military commanders are tightening defenses on its eastern flank in border areas near Russia, Belarus and…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
+   "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+   "summary": "中新社合肥12月20日电 (记者 赵强)全球首条搭载无FMM(ViP)技术第8.6代AMOLED生产线20日在安徽省合肥市点亮。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T13:37:54.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 99,
-    "authority": 60,
+    "recency": 49,
+    "authority": 80,
     "coverage": 0,
-    "signal": 0
+    "signal": 22
    },
    "sources": [
     {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom?utm_source=rss"
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml"
     }
    ],
    "keywords": [
-    "neither",
-    "war",
-    "nor",
-    "peace",
-    "nato",
-    "weighs",
-    "security",
-    "needs"
+    "fmm",
+    "vip",
+    "8.6",
+    "amoled",
+    "全球",
+    "球首",
+    "首条",
+    "条搭"
    ]
   },
   {
    "id": "t41",
    "rank": 41,
-   "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
-   "url": "https://www.koreatimes.co.kr/world/20261220/russian-drones-have-turned-this-ukrainian-city-into-a-kill-zone-for-its-few-remaining-residents?utm_source=rss",
-   "summary": "KRAMATORSK, Ukraine — Military robots drive beneath a canopy of drone netting on the road heading in. In the city center, the windows of the mostly abandoned buildings have been bl…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
+   "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+   "summary": "中新社浙江绍兴12月20日电 (郭其钰)浙江省创新投资集团投资总监王拯20日在浙江绍兴说，目前浙江省级基金体系规模超3500亿元(人民币，下同)，其中创投基金存续期最长达20年，引导长期资本投早、投小、投硬科技。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T12:58:44.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 99,
-    "authority": 60,
+    "recency": 45,
+    "authority": 80,
     "coverage": 0,
-    "signal": 0
+    "signal": 30
    },
    "sources": [
     {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/russian-drones-have-turned-this-ukrainian-city-into-a-kill-zone-for-its-few-remaining-residents?utm_source=rss"
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml"
     }
    ],
    "keywords": [
-    "russian",
-    "drones",
-    "have",
-    "turned",
-    "this",
-    "ukrainian",
-    "city",
-    "into"
+    "3500",
+    "浙江",
+    "江构",
+    "构建",
+    "耐心",
+    "心资",
+    "资本",
+    "支持"
    ]
   },
   {
    "id": "t42",
    "rank": 42,
-   "title": "JD Vance faces difficult reception at Turning Point as he tries to rally crowd after Republican midterm defeats",
-   "url": "https://www.koreatimes.co.kr/world/20261220/jd-vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-republican-midterm-defeats?utm_source=rss",
-   "summary": "PHOENIX — Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives' disappointment but di…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
+   "title": "“95后”扎堆奔赴深圳背后：年轻人算清了三笔账",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml",
+   "summary": "年轻人正在扎堆涌向深圳。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T12:42:07.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 99,
-    "authority": 60,
+    "recency": 44,
+    "authority": 80,
     "coverage": 0,
-    "signal": 0
+    "signal": 30
    },
    "sources": [
     {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/jd-vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-republican-midterm-defeats?utm_source=rss"
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml"
     }
    ],
    "keywords": [
-    "vance",
-    "faces",
-    "difficult",
-    "reception",
-    "turning",
-    "point",
-    "tries",
-    "rally"
+    "扎堆",
+    "堆奔",
+    "奔赴",
+    "赴深",
+    "深圳",
+    "圳背",
+    "背后",
+    "年轻"
    ]
   },
   {
    "id": "t43",
    "rank": 43,
-   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-   "url": "https://www.koreatimes.co.kr/world/20261220/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office?utm_source=rss",
-   "summary": "TEL AVIV, Israel — Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-20T14:17:03.000Z",
-   "heat": 50,
+   "title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
+   "summary": "中新网西安12月20日电 (记者 阿琳娜)由陕西实验话剧院、陕西省图书馆、西安市群众艺术馆、渭南市文化艺术中心联合主办的“与人民同行”2026年文艺志愿服务成果展演20日在西安举行。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-20T12:39:52.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 99,
-    "authority": 60,
+    "recency": 44,
+    "authority": 80,
     "coverage": 0,
-    "signal": 0
+    "signal": 30
    },
    "sources": [
     {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261220/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office?utm_source=rss"
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml"
     }
    ],
    "keywords": [
-    "thousands",
-    "gather",
-    "for",
-    "israel's",
-    "biggest",
-    "protest",
-    "yet",
-    "since"
+    "2026",
+    "与人",
+    "人民",
+    "民同",
+    "同行",
+    "年文",
+    "文艺",
+    "艺志"
    ]
   },
   {
    "id": "t44",
    "rank": 44,
+   "title": "🔴 French authorities foiled attack targeting political figures and media outlets, interior minister says",
+   "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+   "summary": "",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T13:44:40.000Z",
+   "heat": 41,
+   "factors": {
+    "recency": 57,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
+    }
+   ],
+   "keywords": [
+    "french",
+    "authorities",
+    "foiled",
+    "attack",
+    "targeting",
+    "political",
+    "figures",
+    "and"
+   ]
+  },
+  {
+   "id": "t45",
+   "rank": 45,
+   "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+   "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
+   "summary": "Hijab-clad women sell tinsel and Santa hats for Christmas at a market in Jakarta -- a show of religious tolerance in the world's largest Muslim-majority country that critics say hi…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T13:33:48.000Z",
+   "heat": 41,
+   "factors": {
+    "recency": 56,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom"
+    }
+   ],
+   "keywords": [
+    "christmas",
+    "cheer",
+    "indonesia",
+    "masks",
+    "fears",
+    "for",
+    "religious",
+    "freedom"
+   ]
+  },
+  {
+   "id": "t46",
+   "rank": 46,
+   "title": "US Vice President JD Vance booed and heckled during his speech",
+   "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech",
+   "summary": "Vice President JD Vance fought through boos and heckles on Saturday at Turning Point USA’s annual convention as he acknowledged young conservatives' simmering disappointment, dismi…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T13:31:31.000Z",
+   "heat": 40,
+   "factors": {
+    "recency": 55,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech"
+    }
+   ],
+   "keywords": [
+    "vice",
+    "president",
+    "vance",
+    "booed",
+    "and",
+    "heckled",
+    "during",
+    "his"
+   ]
+  },
+  {
+   "id": "t47",
+   "rank": 47,
+   "title": "US Senate confirms more than 100 Trump's executive branch nominees",
+   "url": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees",
+   "summary": "The US Senate ⁠on Sunday confirmed Capital ​One executive Brian Johnson to lead the Consumer Financial Protection Bureau, potentially allowing him to decide whether to pursue the ​…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T13:28:53.000Z",
+   "heat": 40,
+   "factors": {
+    "recency": 55,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/us-senate-confirms-more-than-100-trump-s-executive-branch-nominees"
+    }
+   ],
+   "keywords": [
+    "senate",
+    "confirms",
+    "more",
+    "than",
+    "100",
+    "trump's",
+    "executive",
+    "branch"
+   ]
+  },
+  {
+   "id": "t48",
+   "rank": 48,
+   "title": "Girls gang-raped, tortured in UK care homes, whistleblower tells inquiry",
+   "url": "https://indianexpress.com/article/world/uk-grooming-gangs-whistleblower-jayne-senior-rotherham-inquiry-testimony-digging-graves-gunpoint-11014034/",
+   "summary": "",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T15:16:18.000Z",
+   "heat": 39,
+   "factors": {
+    "recency": 65,
+    "authority": 65,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "indianexpress",
+     "name": "Indian Express",
+     "url": "https://indianexpress.com/article/world/uk-grooming-gangs-whistleblower-jayne-senior-rotherham-inquiry-testimony-digging-graves-gunpoint-11014034/"
+    }
+   ],
+   "keywords": [
+    "girls",
+    "gang-raped",
+    "tortured",
+    "care",
+    "homes",
+    "whistleblower",
+    "tells",
+    "inquiry"
+   ]
+  },
+  {
+   "id": "t49",
+   "rank": 49,
    "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
    "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
    "summary": "中新网12月20日电 据伊朗媒体当地时间20日报道，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，爆炸造成人员伤亡。",
    "category": "world",
    "lang": "zh",
    "publishedAt": "2026-12-20T11:54:32.000Z",
-   "heat": 49,
+   "heat": 37,
    "factors": {
-    "recency": 80,
+    "recency": 48,
     "authority": 75,
     "coverage": 0,
     "signal": 10
@@ -1540,51 +1724,85 @@
    ]
   },
   {
-   "id": "t45",
-   "rank": 45,
-   "title": "‘Khan Younis will become soccer field’: Who is Ayelet Shaked, Israel’s new defence chief?",
-   "url": "https://indianexpress.com/article/world/israel-appoints-ayelet-shaked-first-woman-director-general-defence-ministry-gaza-soccer-field-11013930/",
-   "summary": "",
+   "id": "t50",
+   "rank": 50,
+   "title": "73,000 people rallied across France amid heavy police presence",
+   "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
+   "summary": "French authorities deployed 70,000 police officers, banned demonstrations and dispersed small crowds that gathered in city centers on Saturday after labor unions, students and othe…",
    "category": "world",
    "lang": "en",
-   "publishedAt": "2026-12-20T13:21:06.000Z",
-   "heat": 48,
+   "publishedAt": "2026-12-20T11:11:09.000Z",
+   "heat": 37,
    "factors": {
-    "recency": 91,
-    "authority": 65,
+    "recency": 45,
+    "authority": 85,
     "coverage": 0,
     "signal": 0
    },
    "sources": [
     {
-     "id": "indianexpress",
-     "name": "Indian Express",
-     "url": "https://indianexpress.com/article/world/israel-appoints-ayelet-shaked-first-woman-director-general-defence-ministry-gaza-soccer-field-11013930/"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence"
     }
    ],
    "keywords": [
-    "khan",
-    "younis",
-    "will",
-    "become",
-    "soccer",
-    "field",
-    "who",
-    "ayelet"
+    "000",
+    "people",
+    "rallied",
+    "across",
+    "france",
+    "amid",
+    "heavy",
+    "police"
    ]
   },
   {
-   "id": "t46",
-   "rank": 46,
+   "id": "t51",
+   "rank": 51,
+   "title": "Paris seeks to revive bilateral relations with Tel Aviv",
+   "url": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
+   "summary": "Israel said that France's top diplomat will visit Jerusalem on Sunday as Prime Minister Gadi Eisenkot's new government seeks a thaw in relations that have grown especially tense in…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-20T11:04:12.000Z",
+   "heat": 37,
+   "factors": {
+    "recency": 45,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv"
+    }
+   ],
+   "keywords": [
+    "paris",
+    "seeks",
+    "revive",
+    "bilateral",
+    "relations",
+    "with",
+    "tel",
+    "aviv"
+   ]
+  },
+  {
+   "id": "t52",
+   "rank": 52,
    "title": "关于《鸣潮：永明的烬焰》你需要知道的十件事",
    "url": "https://www.ign.com.cn/wuthering-waves/64831/guan-yu-ming-chao-yong-ming-de-jin-yan-ni-xu-yao-zhi-dao-de-shi-jian-shi",
    "summary": "介绍一下年度大版本的一些变化 《鸣潮》全新年度篇章《永明的烬焰》将于12月22日上线，“新联邦”的大门也终于要向各位漂泊者敞开了。本期视频，我们就来聊聊关于《鸣潮：永明的烬焰》，你需要知道的十件事，给各位介绍一下这个年度大版本的一些变化。",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-20T04:12:17.000Z",
-   "heat": 40,
+   "heat": 35,
    "factors": {
-    "recency": 51,
+    "recency": 37,
     "authority": 75,
     "coverage": 0,
     "signal": 18
@@ -1608,17 +1826,17 @@
    ]
   },
   {
-   "id": "t47",
-   "rank": 47,
+   "id": "t53",
+   "rank": 53,
    "title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
    "url": "https://www.gcores.com/articles/223750",
    "summary": "Xbox 和 Skydance 于今日宣布了全新的《魔兽争霸》影视剧及《光环》电影企划。据悉，《魔兽争霸》剧集将同时取材于该系列的即时战略游戏和网络角色扮演游戏，而《光环》电影会在 Skydance 由双方团队合作构思。 Kilter Films的乔纳森·诺兰、丽莎·乔伊和 Athena Wickham 将担任《魔兽争霸》剧集的执行制片人，这三人此前也曾出任…",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-19T09:45:29.000Z",
-   "heat": 35,
+   "heat": 34,
    "factors": {
-    "recency": 18,
+    "recency": 14,
     "authority": 80,
     "coverage": 0,
     "signal": 44
@@ -1642,17 +1860,17 @@
    ]
   },
   {
-   "id": "t48",
-   "rank": 48,
+   "id": "t54",
+   "rank": 54,
    "title": "黑不提白不提，核周报 12.19",
    "url": "https://www.gcores.com/radios/223431",
    "summary": "本期时间轴制作：西楼 本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》…",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-19T15:00:00.000Z",
-   "heat": 33,
+   "heat": 31,
    "factors": {
-    "recency": 24,
+    "recency": 18,
     "authority": 80,
     "coverage": 0,
     "signal": 22
@@ -1675,17 +1893,51 @@
    ]
   },
   {
-   "id": "t49",
-   "rank": 49,
+   "id": "t55",
+   "rank": 55,
+   "title": "Vol.150 解构年度最佳《复联5：康之王朝》：家是英雄与反派的共同主题",
+   "url": "https://www.gcores.com/radios/223763",
+   "summary": "嘉宾：Lipsky阿杰 封面/剪辑/后期：Ac 听说要录节目，嘉宾阿杰早早来到了录音棚。凌子本就对漫威不感冒，听说《复联5》评分不高，更加不想去看。就在此时，Ac和喵臣一边吵架一边冲进录制现场。实际上，两人都给了《复联5》很高的评分，喵臣觉得片子彩蛋满满，有笑有泪，简直是漫画迷的久旱逢甘，Ac则觉得主演乔纳森.梅杰斯的表现已经超过灭霸，让\"征服者康\"成为了漫…",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-19T12:00:00.000Z",
+   "heat": 29,
+   "factors": {
+    "recency": 16,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/radios/223763"
+    }
+   ],
+   "keywords": [
+    "vol.150",
+    "解构",
+    "构年",
+    "年度",
+    "度最",
+    "最佳",
+    "复联",
+    "康之"
+   ]
+  },
+  {
+   "id": "t56",
+   "rank": 56,
    "title": "不做美少女改做历史名将？和制作组聊聊《卫青传》【视频播客音频版】",
    "url": "https://www.gcores.com/radios/223703",
    "summary": "欢迎回到“核电波”！今天我们邀请到了异美工作室的谣和昊宇，跟他们聊聊《海沙风云》、《梦灯花》以及他们的新游戏《卫青传》。 本期主播：Nadya / Ryoma 本期嘉宾：《卫青传》主策划 谣 《卫青传》执行制作人 昊宇",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-19T04:00:00.000Z",
-   "heat": 29,
+   "heat": 28,
    "factors": {
-    "recency": 14,
+    "recency": 11,
     "authority": 80,
     "coverage": 0,
     "signal": 22
@@ -1709,85 +1961,17 @@
    ]
   },
   {
-   "id": "t50",
-   "rank": 50,
-   "title": "《007》新作正式公开，继续由IOI开发并发行",
-   "url": "https://www.gcores.com/articles/223737",
-   "summary": "《007》游戏新作正式公开。据悉，新作依旧由IO Interactive开发并发行，并与亚马逊米高梅工作室合作打造。官方表示，詹姆斯·邦德将以一段全新冒险重返游戏世界。",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-18T14:59:38.000Z",
-   "heat": 29,
-   "factors": {
-    "recency": 9,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/articles/223737"
-    }
-   ],
-   "keywords": [
-    "007",
-    "ioi",
-    "新作",
-    "作正",
-    "正式",
-    "式公",
-    "公开",
-    "继续"
-   ]
-  },
-  {
-   "id": "t51",
-   "rank": 51,
-   "title": "大众不喜欢，反而自己很喜欢的作品是？核市奇谭Vol.132",
-   "url": "https://www.gcores.com/radios/223430",
-   "summary": "本期时间轴制作：佟和 看的作品多了，经常会有“逆风而行”的时候。大家喜欢的作品自己不喜欢，或者自己喜欢的作品评分并不高的，今天我们就想聊聊这个。同时也推荐了最近看的一些书影音作品，包括《名画无感太正常：艺术另一面》《流人》《青春共体》和《黑牢城》等。",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-18T15:00:00.000Z",
-   "heat": 28,
-   "factors": {
-    "recency": 9,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 26
-   },
-   "sources": [
-    {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/radios/223430"
-    }
-   ],
-   "keywords": [
-    "vol.132",
-    "大众",
-    "众不",
-    "不喜",
-    "喜欢",
-    "反而",
-    "而自",
-    "自己"
-   ]
-  },
-  {
-   "id": "t52",
-   "rank": 52,
+   "id": "t57",
+   "rank": 57,
    "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
    "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
    "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call…",
    "category": "game",
    "lang": "en",
    "publishedAt": "2026-12-19T11:28:15.000Z",
-   "heat": 25,
+   "heat": 23,
    "factors": {
-    "recency": 20,
+    "recency": 15,
     "authority": 75,
     "coverage": 0,
     "signal": 0
@@ -1811,245 +1995,8 @@
    ]
   },
   {
-   "id": "t53",
-   "rank": 53,
-   "title": "从小给魔兽充点卡月卡终于轮到魔兽送我典藏版了",
-   "url": "https://www.gcores.com/videos/223717",
-   "summary": "大家好，机核旗下新账号【核意味HYW】就这样跟大家见面了……这是一个围绕着游戏与生活进行视频更新的账号，也许会有人好奇“在游戏媒体上班”是什么感觉？这个账号会尽量记录，呈现这种生活和乐趣，希望你点个关注，只要不出长差会保证至少周更……",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-18T14:22:21.000Z",
-   "heat": 25,
-   "factors": {
-    "recency": 9,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/videos/223717"
-    }
-   ],
-   "keywords": [
-    "从小",
-    "小给",
-    "给魔",
-    "魔兽",
-    "兽充",
-    "充点",
-    "点卡",
-    "卡月"
-   ]
-  },
-  {
-   "id": "t54",
-   "rank": 54,
-   "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
-   "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
-   "summary": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Ab…",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-18T16:40:02.000Z",
-   "heat": 23,
-   "factors": {
-    "recency": 10,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 8
-   },
-   "sources": [
-    {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/"
-    }
-   ],
-   "keywords": [
-    "007",
-    "first",
-    "light",
-    "studio",
-    "embraces",
-    "for",
-    "workflows",
-    "but"
-   ]
-  },
-  {
-   "id": "t55",
-   "rank": 55,
-   "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won’t Be Live-Service",
-   "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
-   "summary": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a statement, the studio said it is currently p…",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-18T19:07:55.000Z",
-   "heat": 22,
-   "factors": {
-    "recency": 10,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/"
-    }
-   ],
-   "keywords": [
-    "spligate",
-    "dev",
-    "teases",
-    "new",
-    "games",
-    "after",
-    "last",
-    "projects"
-   ]
-  },
-  {
-   "id": "t56",
-   "rank": 56,
-   "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
-   "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
-   "summary": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through Dec…",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-18T18:03:44.000Z",
-   "heat": 22,
-   "factors": {
-    "recency": 10,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/"
-    }
-   ],
-   "keywords": [
-    "vampire",
-    "survivors",
-    "dev",
-    "new",
-    "party",
-    "game",
-    "free",
-    "for"
-   ]
-  },
-  {
-   "id": "t57",
-   "rank": 57,
-   "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-   "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-   "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star c…",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-18T17:11:37.000Z",
-   "heat": 22,
-   "factors": {
-    "recency": 10,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/"
-    }
-   ],
-   "keywords": [
-    "gta",
-    "players",
-    "are",
-    "getting",
-    "very",
-    "serious",
-    "about",
-    "their"
-   ]
-  },
-  {
    "id": "t58",
    "rank": 58,
-   "title": "The Best Co-Op Games Of 2026 According To Metacritic",
-   "url": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
-   "summary": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Loo…",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-18T17:00:30.000Z",
-   "heat": 22,
-   "factors": {
-    "recency": 10,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/"
-    }
-   ],
-   "keywords": [
-    "the",
-    "best",
-    "co-op",
-    "games",
-    "2026",
-    "according",
-    "metacritic"
-   ]
-  },
-  {
-   "id": "t59",
-   "rank": 59,
-   "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
-   "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
-   "summary": "The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson. IO boss Hakan Abr…",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-18T16:18:46.000Z",
-   "heat": 22,
-   "factors": {
-    "recency": 10,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gamespot",
-     "name": "GameSpot",
-     "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/"
-    }
-   ],
-   "keywords": [
-    "007",
-    "first",
-    "light",
-    "sequel",
-    "not",
-    "connected",
-    "all",
-    "new"
-   ]
-  },
-  {
-   "id": "t60",
-   "rank": 60,
    "title": "Naruto: Ninja Duel launches in 2027 worldwide",
    "url": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide",
    "summary": "The global version of the MoreFun Studios-developed fighting game Naruto Mobile will launch for iOS …",
@@ -2058,7 +2005,7 @@
    "publishedAt": "2026-12-18T23:30:59.000Z",
    "heat": 21,
    "factors": {
-    "recency": 12,
+    "recency": 10,
     "authority": 60,
     "coverage": 0,
     "signal": 12
@@ -2078,120 +2025,188 @@
     "2027",
     "worldwide"
    ]
+  },
+  {
+   "id": "t59",
+   "rank": 59,
+   "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
+   "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+   "summary": "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble: …",
+   "category": "game",
+   "lang": "en",
+   "publishedAt": "2026-12-19T07:00:07.000Z",
+   "heat": 19,
+   "factors": {
+    "recency": 13,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "gematsu",
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo"
+    }
+   ],
+   "keywords": [
+    "jujutsu",
+    "kaisen",
+    "rumble",
+    "survivaton",
+    "adds",
+    "panda",
+    "aoi",
+    "todo"
+   ]
+  },
+  {
+   "id": "t60",
+   "rank": 60,
+   "title": "Xbox expands partnership with Skydance to develop Halo film, Warcraft TV series",
+   "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
+   "summary": "Xbox has expanded its partnership with Skydance to develop a Halo feature film and a …",
+   "category": "game",
+   "lang": "en",
+   "publishedAt": "2026-12-19T01:55:00.000Z",
+   "heat": 18,
+   "factors": {
+    "recency": 11,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "gematsu",
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series"
+    }
+   ],
+   "keywords": [
+    "xbox",
+    "expands",
+    "partnership",
+    "with",
+    "skydance",
+    "develop",
+    "halo",
+    "film"
+   ]
   }
  ],
  "flashes": [
   {
-   "id": "t35",
-   "title": "Israel's prime minister condemns Tel Aviv protest that turned violent",
-   "url": "https://www.koreatimes.co.kr/world/20261220/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent?utm_source=rss",
+   "id": "t5",
+   "title": "'Little Gaza' in Cairo offers trauma care and schooling to displaced Palestinian children",
+   "url": "https://www.koreatimes.co.kr/world/20261221/little-gaza-in-cairo-offers-trauma-care-and-schooling-to-displaced-palestinian-children?utm_source=rss",
    "category": "world",
    "source": "Korea Times",
-   "publishedAt": "2026-12-20T14:17:03.000Z"
-  },
-  {
-   "id": "t36",
-   "title": "Ukraine launches new drone, missile attack on Crimea bridge",
-   "url": "https://www.koreatimes.co.kr/world/20261220/ukraine-launches-new-drone-missile-attack-on-crimea-bridge?utm_source=rss",
-   "category": "world",
-   "source": "Korea Times",
-   "publishedAt": "2026-12-20T14:17:03.000Z"
-  },
-  {
-   "id": "t37",
-   "title": "New rule bans sexual relations between US senators, staff",
-   "url": "https://www.koreatimes.co.kr/world/20261220/new-rule-bans-sexual-relations-between-us-senators-staff?utm_source=rss",
-   "category": "world",
-   "source": "Korea Times",
-   "publishedAt": "2026-12-20T14:17:03.000Z"
-  },
-  {
-   "id": "t38",
-   "title": "Israeli forces kill 11 as Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-   "url": "https://www.koreatimes.co.kr/world/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire?utm_source=rss",
-   "category": "world",
-   "source": "Korea Times",
-   "publishedAt": "2026-12-20T14:17:03.000Z"
+   "publishedAt": "2026-12-20T19:52:03.000Z"
   },
   {
    "id": "t6",
-   "title": "印度航空指控员工、经销商“组团”盗卖飞机零部件，损失约 2,500 万卢比",
-   "url": "https://www.ithome.com/1/044/833.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-20T14:08:09.000Z"
+   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+   "category": "world",
+   "source": "France 24",
+   "publishedAt": "2026-12-20T17:53:47.000Z"
   },
   {
-   "id": "t11",
-   "title": "华擎推出全新 B760/B760M 主板：DDR4 内存、支持 PCIe 5.0 显卡",
-   "url": "https://www.ithome.com/1/044/832.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-20T13:59:10.000Z"
+   "id": "t26",
+   "title": "From Iran to Iraq: Why countries are banning GTA 6 despite its record-breaking launch",
+   "url": "https://indianexpress.com/article/world/iran-bans-gta-6-grand-theft-auto-vi-violence-nudity-iraq-tajikistan-jordan-11014131/",
+   "category": "world",
+   "source": "Indian Express",
+   "publishedAt": "2026-12-20T17:29:37.000Z"
   },
   {
    "id": "t8",
-   "title": "神舟二十四乘组在轨满月，朱杨柱突破 200 天将挑战一年期驻留",
-   "url": "https://www.ithome.com/1/044/831.htm",
+   "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
+   "url": "https://www.ithome.com/1/044/841.htm",
    "category": "tech",
    "source": "IT之家",
-   "publishedAt": "2026-12-20T13:50:43.000Z"
+   "publishedAt": "2026-12-20T16:05:09.000Z"
+  },
+  {
+   "id": "t20",
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+   "category": "world",
+   "source": "France 24",
+   "publishedAt": "2026-12-20T15:37:00.000Z"
+  },
+  {
+   "id": "t1",
+   "title": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
+   "url": "https://www.ithome.com/1/044/840.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-20T15:23:06.000Z"
+  },
+  {
+   "id": "t13",
+   "title": "台电推出 N35 迷你主机，锐龙 5 3501U 处理器",
+   "url": "https://www.ithome.com/1/044/839.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-20T15:08:36.000Z"
+  },
+  {
+   "id": "t22",
+   "title": "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW",
+   "url": "https://www.ithome.com/1/044/838.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-20T15:02:51.000Z"
   },
   {
    "id": "t7",
-   "title": "CDPR 称《巫师 4》将为未来的《巫师》系列三部曲埋下伏笔",
-   "url": "https://www.ithome.com/1/044/830.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-20T13:38:21.000Z"
+   "title": "以“取悦所有人”为目标的商业IP维持方法，还行得通吗？G君从《复联5》说起",
+   "url": "https://www.gcores.com/radios/223432",
+   "category": "game",
+   "source": "机核 GCORES",
+   "publishedAt": "2026-12-20T15:00:00.000Z"
   },
   {
-   "id": "t9",
-   "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+   "id": "t28",
+   "title": "内地对澳门送电量突破870亿千瓦时",
+   "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
    "category": "china",
    "source": "中国新闻网",
-   "publishedAt": "2026-12-20T13:37:54.000Z"
+   "publishedAt": "2026-12-20T14:55:07.000Z"
   },
   {
-   "id": "t4",
-   "title": "“霾”字当选2026年马来西亚年度汉字",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+   "id": "t35",
+   "title": "澳门青年范定的甬城“球事”",
+   "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
    "category": "china",
    "source": "中国新闻网",
-   "publishedAt": "2026-12-20T13:35:50.000Z"
+   "publishedAt": "2026-12-20T14:54:19.000Z"
   },
   {
-   "id": "t2",
-   "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
+   "id": "t14",
+   "title": "刚果（金）在建楼房坍塌事故已致至少28人死亡",
+   "url": "https://www.jiemian.com/article/15467968.html",
    "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-20T13:35:34.000Z"
+   "source": "界面新闻",
+   "publishedAt": "2026-12-20T14:49:53.000Z"
   },
   {
-   "id": "t16",
-   "title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
+   "id": "t39",
+   "title": "电影《复仇者联盟5》票房突破8亿",
+   "url": "https://www.jiemian.com/article/15467949.html",
    "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-20T13:23:39.000Z"
+   "source": "界面新闻",
+   "publishedAt": "2026-12-20T14:16:24.000Z"
   },
   {
-   "id": "t46",
+   "id": "t52",
    "title": "关于《鸣潮：永明的烬焰》你需要知道的十件事",
    "url": "https://www.ign.com.cn/wuthering-waves/64831/guan-yu-ming-chao-yong-ming-de-jin-yan-ni-xu-yao-zhi-dao-de-shi-jian-shi",
    "category": "game",
    "source": "IGN 中国",
    "publishedAt": "2026-12-20T04:12:17.000Z"
-  },
-  {
-   "id": "t48",
-   "title": "黑不提白不提，核周报 12.19",
-   "url": "https://www.gcores.com/radios/223431",
-   "category": "game",
-   "source": "机核 GCORES",
-   "publishedAt": "2026-12-19T15:00:00.000Z"
   }
  ],
  "sourceStatus": [
@@ -2202,7 +2217,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 558,
+   "ms": 376,
    "error": null
   },
   {
@@ -2212,7 +2227,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 468,
+   "ms": 334,
    "error": null
   },
   {
@@ -2222,7 +2237,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 2179,
+   "ms": 1096,
    "error": null
   },
   {
@@ -2232,7 +2247,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 473,
+   "ms": 334,
    "error": null
   },
   {
@@ -2242,7 +2257,7 @@
    "lang": "en",
    "ok": true,
    "count": 24,
-   "ms": 479,
+   "ms": 320,
    "error": null
   },
   {
@@ -2251,8 +2266,8 @@
    "category": "world",
    "lang": "en",
    "ok": true,
-   "count": 9,
-   "ms": 57,
+   "count": 11,
+   "ms": 62,
    "error": null
   },
   {
@@ -2261,8 +2276,8 @@
    "category": "world",
    "lang": "en",
    "ok": true,
-   "count": 9,
-   "ms": 912,
+   "count": 1,
+   "ms": 1170,
    "error": null
   },
   {
@@ -2272,7 +2287,7 @@
    "lang": "zh",
    "ok": true,
    "count": 60,
-   "ms": 1174,
+   "ms": 870,
    "error": null
   },
   {
@@ -2282,7 +2297,7 @@
    "lang": "zh",
    "ok": true,
    "count": 3,
-   "ms": 2272,
+   "ms": 1063,
    "error": null
   },
   {
@@ -2292,7 +2307,7 @@
    "lang": "zh",
    "ok": false,
    "count": 0,
-   "ms": 2476,
+   "ms": 1788,
    "error": "HTTP 403"
   },
   {
@@ -2302,7 +2317,7 @@
    "lang": "zh",
    "ok": true,
    "count": 19,
-   "ms": 2216,
+   "ms": 3966,
    "error": null
   },
   {
@@ -2311,8 +2326,8 @@
    "category": "tech",
    "lang": "en",
    "ok": true,
-   "count": 17,
-   "ms": 57,
+   "count": 8,
+   "ms": 45,
    "error": null
   },
   {
@@ -2321,8 +2336,8 @@
    "category": "game",
    "lang": "zh",
    "ok": true,
-   "count": 6,
-   "ms": 1344,
+   "count": 5,
+   "ms": 1469,
    "error": null
   },
   {
@@ -2332,7 +2347,7 @@
    "lang": "zh",
    "ok": true,
    "count": 1,
-   "ms": 515,
+   "ms": 348,
    "error": null
   },
   {
@@ -2341,8 +2356,8 @@
    "category": "game",
    "lang": "en",
    "ok": true,
-   "count": 9,
-   "ms": 100,
+   "count": 1,
+   "ms": 125,
    "error": null
   },
   {
@@ -2351,8 +2366,8 @@
    "category": "game",
    "lang": "en",
    "ok": true,
-   "count": 6,
-   "ms": 185,
+   "count": 3,
+   "ms": 193,
    "error": null
   }
  ]
