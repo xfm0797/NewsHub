@@ -4,13 +4,13 @@
   "name": "热点聚合",
   "tagline": "中外要闻 · 游戏前线"
  },
- "generatedAt": "2026-12-27T18:48:25+00:00",
- "generatedAtMs": 1798397305580,
+ "generatedAt": "2026-12-27T23:42:24+00:00",
+ "generatedAtMs": 1798414944670,
  "date": "2026-12-27",
  "stats": {
   "total": 60,
   "sources": 16,
-  "sourcesOk": 11,
+  "sourcesOk": 12,
   "categories": {
    "china": 15,
    "world": 15,
@@ -41,15 +41,1040 @@
   {
    "id": "t1",
    "rank": 1,
+   "title": "山东首趟直达香港高铁列车开行",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755716.shtml",
+   "summary": "12月28日6时56分，G870次列车从青岛站始发前往香港西九龙站，山东省首趟直达香港特别行政区的高铁列车成功开行。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:07:41.000Z",
+   "heat": 65,
+   "factors": {
+    "recency": 93,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755716.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15493019.html"
+    }
+   ],
+   "keywords": [
+    "山东",
+    "东首",
+    "首趟",
+    "趟直",
+    "直达",
+    "达香",
+    "香港",
+    "港高"
+   ]
+  },
+  {
+   "id": "t2",
+   "rank": 2,
+   "title": "年度词语、流行语陆续公布——触动你的2026记忆了吗？",
+   "url": "https://www.chinanews.com.cn/life/2026/12-28/10755725.shtml",
+   "summary": "岁末年终，又到了总结的时刻。如果请你选一个或者几个词语来总结即将过去的2026年，你会选择哪些词？那一定是多种多样、五花八门，每个人在这一年都有着不同寻常、又独属于自己的经历。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:32:27.000Z",
+   "heat": 60,
+   "factors": {
+    "recency": 98,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 26
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/life/2026/12-28/10755725.shtml"
+    }
+   ],
+   "keywords": [
+    "2026",
+    "年度",
+    "度词",
+    "词语",
+    "流行",
+    "行语",
+    "语陆",
+    "陆续"
+   ]
+  },
+  {
+   "id": "t3",
+   "rank": 3,
+   "title": "IT早报 1228：华为何刚透露鸿蒙 HarmonyOS 出海已在布局；比亚迪发布天神之眼 C 城市领航（视觉版）；华为鸿蒙 PC 开放侧载...",
+   "url": "https://www.ithome.com/1/048/275.htm",
+   "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 28 日星期一，今天的重要科技资讯有： 1. 华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户 华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。何刚表示，鸿蒙下一个里程碑之一就是走向海外，希望 HarmonyOS 系统在海外也要有…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:32:40.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 99,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 26
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/275.htm"
+    }
+   ],
+   "keywords": [
+    "1228",
+    "harmonyos",
+    "早报",
+    "华为",
+    "为何",
+    "何刚",
+    "刚透",
+    "透露"
+   ]
+  },
+  {
+   "id": "t4",
+   "rank": 4,
+   "title": "中国日均词元调用量超1200万亿",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755723.shtml",
+   "summary": "本报北京12月27日电(记者邱海峰)记者从国家数据局获悉，截至2026年11月底，我国日均词元调用量超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:29:17.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755723.shtml"
+    }
+   ],
+   "keywords": [
+    "1200",
+    "中国",
+    "国日",
+    "日均",
+    "均词",
+    "词元",
+    "元调",
+    "调用"
+   ]
+  },
+  {
+   "id": "t5",
+   "rank": 5,
+   "title": "法国巴黎巴诗威百货公司经营170年后关门歇业",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755720.shtml",
+   "summary": "中新社巴黎12月27日电 (记者 李洋)法国巴黎巴诗威百货公司(BHV)在经营170年后，于当地时间27日关门歇业。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:24:56.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755720.shtml"
+    }
+   ],
+   "keywords": [
+    "170",
+    "法国",
+    "国巴",
+    "巴黎",
+    "黎巴",
+    "巴诗",
+    "诗威",
+    "威百"
+   ]
+  },
+  {
+   "id": "t6",
+   "rank": 6,
+   "title": "塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜",
+   "url": "https://www.jiemian.com/article/15492985.html",
+   "summary": "当地时间12月27日，“学生再次获胜”公民团体宣布，贝尔格莱德大学教授萨伊契奇在塞尔维亚总统选举中获胜。此次总统选举共有3名候选人，分别为“学生再次获胜”公民团体推举的贝尔格莱德大学化学教授拉多米尔·萨伊契奇、塞尔维亚社会党主席伊维察·达契奇和塞尔维亚力量运动领导人博戈柳布·卡里奇。（央视新闻）",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T22:55:30.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 91,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 44
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15492985.html"
+    }
+   ],
+   "keywords": [
+    "塞尔",
+    "尔维",
+    "维亚",
+    "学生",
+    "生再",
+    "再次",
+    "次获",
+    "获胜"
+   ]
+  },
+  {
+   "id": "t7",
+   "rank": 7,
+   "title": "北京移动千卡级“京芯”智算中心一期上线首月业务饱和，摩尔线程MTT S5000提供算力底座",
+   "url": "https://www.jiemian.com/article/15492882.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T22:44:42.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 89,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 46
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15492882.html"
+    }
+   ],
+   "keywords": [
+    "mtt",
+    "s5000",
+    "北京",
+    "京移",
+    "移动",
+    "动千",
+    "千卡",
+    "卡级"
+   ]
+  },
+  {
+   "id": "t8",
+   "rank": 8,
+   "title": "《GTA 6》配音演员透露 Rockstar 严格保密规定：发售当天晒动作捕捉自拍照被勒令删除",
+   "url": "https://www.ithome.com/1/048/267.htm",
+   "summary": "IT之家 12 月 28 日消息，随着《GTA 6》上市，参与本作开发的演员和工作人员也陆续获准公开自己的参与经历。不过，为角色 Cal Hampton 配音的演员 Bobby Moynihan 似乎因为发售当天过于兴奋，违反了 Rockstar 的保密规定。 据报道，Bobby Moynihan 在接受 Lil Wayne 和 Craig Carton 主…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T22:41:46.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 92,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 34
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/267.htm"
+    }
+   ],
+   "keywords": [
+    "gta",
+    "rockstar",
+    "配音",
+    "音演",
+    "演员",
+    "员透",
+    "透露",
+    "严格"
+   ]
+  },
+  {
+   "id": "t9",
+   "rank": 9,
+   "title": "仅需 4 小时 08 分：今起京沪高铁可“一站直达”，1318 公里中途不停",
+   "url": "https://www.ithome.com/1/048/276.htm",
+   "summary": "IT之家 12 月 28 日消息，今日零时起，全国铁路实行 2027 年一季度列车运行图，同步实施第二批列车车次变更，启用新的动车组列车车次编码体系。京沪高铁也将首次开行北京南至上海虹桥间一站直达列车 4 列，列车运行时间进一步压缩。 G3 次列车车型为复兴号 CR400BF-BS 型智能动车组，采用 17 节长编组设计，总定员 1347 人，最高运行时速…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:37:16.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 99,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/276.htm"
+    }
+   ],
+   "keywords": [
+    "1318",
+    "仅需",
+    "小时",
+    "今起",
+    "起京",
+    "京沪",
+    "沪高",
+    "高铁"
+   ]
+  },
+  {
+   "id": "t10",
+   "rank": 10,
+   "title": "“碎片化睡眠”正在悄悄伤害身体 教你几招拥有好睡眠",
+   "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755724.shtml",
+   "summary": "夜间频繁醒来、睡眠断断续续",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:31:45.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 98,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755724.shtml"
+    }
+   ],
+   "keywords": [
+    "碎片",
+    "片化",
+    "化睡",
+    "睡眠",
+    "正在",
+    "在悄",
+    "悄悄",
+    "悄伤"
+   ]
+  },
+  {
+   "id": "t11",
+   "rank": 11,
+   "title": "江西南昌鱼尾洲公园：“城市绿洲”斑斓冬景入画来",
+   "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755670.shtml",
+   "summary": "12月27日，江西南昌高新区，鱼尾洲公园内的水杉、落羽杉、池杉等树木层林尽染。正值周日，不少市民游客漫步园内观光游玩，欣赏冬日美景。中新社记者 刘力鑫 摄 12月27日，江西南昌高新区，鱼尾洲公园内的水杉、落羽杉、池杉等树木层林尽染。正值周日，不少市民游客漫步园内观光游玩，欣赏冬日美景。中新社记者 刘力鑫 摄 12月27日，江西南昌高新区，鱼尾洲公园内的水杉…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:29:05.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755670.shtml"
+    }
+   ],
+   "keywords": [
+    "江西",
+    "西南",
+    "南昌",
+    "昌鱼",
+    "鱼尾",
+    "尾洲",
+    "洲公",
+    "公园"
+   ]
+  },
+  {
+   "id": "t12",
+   "rank": 12,
+   "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755717.shtml",
+   "summary": "中新网12月28日电 据内蒙古自治区纪委监委消息：经内蒙古自治区党委批准，内蒙古自治区纪委监委对内蒙古自治区党委老干部局原局长，自治区党委组织部原副部长(兼)辛晓瑞严重违纪违法问题进行了立案审查调查。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:19:34.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755717.shtml"
+    }
+   ],
+   "keywords": [
+    "内蒙",
+    "蒙古",
+    "古自",
+    "自治",
+    "治区",
+    "区党",
+    "党委",
+    "委老"
+   ]
+  },
+  {
+   "id": "t13",
+   "rank": 13,
+   "title": "今明天北京以晴为主气温有所回升 后天西部北部将迎弱降雪",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755726.shtml",
+   "summary": "中国天气网讯 今明两天(12月28日至29日)，北京以晴为主，最高气温仍将有所回升，但最低气温持续低迷，早晚寒意突出。此外，明天夜间起北京云量将逐渐增多，后天夜间西部、北部有小雪或零星小雪，需注意交通安全。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:35:35.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 99,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755726.shtml"
+    }
+   ],
+   "keywords": [
+    "今明",
+    "明天",
+    "天北",
+    "北京",
+    "京以",
+    "以晴",
+    "晴为",
+    "为主"
+   ]
+  },
+  {
+   "id": "t14",
+   "rank": 14,
+   "title": "年内科创债新发规模达1.85万亿元",
+   "url": "https://www.jiemian.com/article/15493090.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:28:52.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15493090.html"
+    }
+   ],
+   "keywords": [
+    "1.85",
+    "年内",
+    "内科",
+    "科创",
+    "创债",
+    "债新",
+    "新发",
+    "发规"
+   ]
+  },
+  {
+   "id": "t15",
+   "rank": 15,
+   "title": "最高运营时速250公里，衡港高铁正式开通运营",
+   "url": "https://www.jiemian.com/article/15493083.html",
+   "summary": "12月28日5时51分，随着K6602次首班列车从沧州西站缓缓驶出，标志着河北衡水至沧州黄骅港的衡港高铁正式开通运营。衡港高铁起自石家庄至济南高铁杜家村线路所，途经河北省衡水市桃城区、武邑县、阜城县，沧州泊头市、沧县、新华区、黄骅市，终至黄骅港站，正线全长224公里，衡港高铁通车后，最高运营时速250公里。开通运营初期，每日安排开行动车组列车最高18列，其中…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:25:24.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15493083.html"
+    }
+   ],
+   "keywords": [
+    "250",
+    "最高",
+    "高运",
+    "运营",
+    "营时",
+    "时速",
+    "公里",
+    "衡港"
+   ]
+  },
+  {
+   "id": "t16",
+   "rank": 16,
+   "title": "消息称《GTA6》实体盒装版游戏在日本市场大幅溢价，部分经销商定价已达标准价 2 倍",
+   "url": "https://www.ithome.com/1/048/272.htm",
+   "summary": "IT之家 12 月 28 日消息，据外媒 Automaton 报道，尽管《GTA 6》游戏实体盒装版本不附带实体光盘，仅提供数字兑换码。然而相应版本游戏在日本市场甚至出现价格大幅上涨的情况，部分商品售价达到标准定价的两倍，部分收藏者愿意为游戏包装盒和附赠海报加钱买单。 据报道，《GTA 6》PS5 和 XBOX Series X｜S 实体盒装版本在日本的首发…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:05:06.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 95,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/272.htm"
+    }
+   ],
+   "keywords": [
+    "gta6",
+    "消息",
+    "息称",
+    "实体",
+    "体盒",
+    "盒装",
+    "装版",
+    "版游"
+   ]
+  },
+  {
+   "id": "t17",
+   "rank": 17,
+   "title": "主创谈《霍格沃茨之遗》对剧版《哈利·波特》的影响",
+   "url": "https://www.ign.com.cn/harry-potter-the-series/64945/zhu-chuang-tan-huo-ge-wo-ci-zhi-yi-dui-ju-ban-ha-li-bo-te-de-ying-xiang",
+   "summary": "纳威在游戏里化身汤姆·里德尔，斯内普保证原著的魁地奇一场不落",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:01:19.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 96,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/harry-potter-the-series/64945/zhu-chuang-tan-huo-ge-wo-ci-zhi-yi-dui-ju-ban-ha-li-bo-te-de-ying-xiang"
+    }
+   ],
+   "keywords": [
+    "主创",
+    "创谈",
+    "霍格",
+    "格沃",
+    "沃茨",
+    "茨之",
+    "之遗",
+    "对剧"
+   ]
+  },
+  {
+   "id": "t18",
+   "rank": 18,
+   "title": "泽连斯基：乌首次使用本国弹道导弹打击俄境内目标",
+   "url": "https://www.jiemian.com/article/15492950.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T22:48:48.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 90,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15492950.html"
+    }
+   ],
+   "keywords": [
+    "泽连",
+    "连斯",
+    "斯基",
+    "乌首",
+    "首次",
+    "次使",
+    "使用",
+    "用本"
+   ]
+  },
+  {
+   "id": "t19",
+   "rank": 19,
+   "title": "安徽合肥：非遗巡游点燃文旅消费季",
+   "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755669.shtml",
+   "summary": "12月27日，在安徽合肥骆岗公园，临泉杂技表演亮相“皖美宝藏小城·非遗大巡游”活动。当日，“皖美如画·迎客天下——文旅消费季暨在安徽过大年”主场活动在此举办。来自安徽各地的民俗展演轮番登场，现场热闹非凡。中新社记者 储玮玮 摄 12月27日，在安徽合肥骆岗公园，全椒县带来的五马破曹表演亮相“皖美宝藏小城·非遗大巡游”活动。当日，“皖美如画·迎客天下——文旅消…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:28:44.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755669.shtml"
+    }
+   ],
+   "keywords": [
+    "安徽",
+    "徽合",
+    "合肥",
+    "非遗",
+    "遗巡",
+    "巡游",
+    "游点",
+    "点燃"
+   ]
+  },
+  {
+   "id": "t20",
+   "rank": 20,
+   "title": "河北唐山：传统面艺藏中式浪漫",
+   "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755666.shtml",
+   "summary": "12月27日，河北省唐山市路南区一花馍工作室，工作人员正在制作福袋花馍。据了解，花馍是中国的传统面食，此间工作人员选用天然果蔬汁液调色，在传统造型上融入现代审美，凭借揉、捏、剪、雕等精巧手法，塑造出花鸟、瑞兽以及吉祥纹样的面艺作品，兼具观赏性和食用性。中新网记者 韩冰 摄 12月27日，河北省唐山市路南区一花馍工作室，工作人员正在制作醒狮花馍。据了解，花馍是…",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:28:22.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755666.shtml"
+    }
+   ],
+   "keywords": [
+    "河北",
+    "北唐",
+    "唐山",
+    "传统",
+    "统面",
+    "面艺",
+    "艺藏",
+    "藏中"
+   ]
+  },
+  {
+   "id": "t21",
+   "rank": 21,
+   "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
+   "url": "https://www.ithome.com/1/048/274.htm",
+   "summary": "IT之家 12 月 28 日消息，微软首席执行官萨提亚 · 纳德拉昨日在 X 平台发表长文，将当前的 AI 热潮与文艺复兴相提并论。 纳德拉在文中援引了作家艾达 · 帕尔默（Ada Palmer）2025 年出版的著作《创造文艺复兴：黄金时代的迷思》。 纳德拉写道：“用帕尔默的话来说，文艺复兴这个给后人留下诸多璀璨瑰宝的时代，对当时的人来说却未必是‘黄金时代…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:25:07.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 98,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 14
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/274.htm"
+    }
+   ],
+   "keywords": [
+    "ceo",
+    "能否",
+    "否让",
+    "让人",
+    "人们",
+    "们过",
+    "过上",
+    "上更"
+   ]
+  },
+  {
+   "id": "t22",
+   "rank": 22,
+   "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+   "url": "https://www.ithome.com/1/048/268.htm",
+   "summary": "IT之家 12 月 28 日消息，据科技媒体 SammyGuru 昨天报道，三星可能将在 Galaxy Z Fold 9 和 Z Fold 9 Ultra 折叠屏手机上重新引入 S Pen 手写笔支持，三星笔记（Samsung Notes）应用近期的代码变动说明，三星正在为即将推出的机型适配手写输入功能。 该媒体拆解 4.4.51.9 版本的三星笔记后发现…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T22:47:55.000Z",
+   "heat": 54,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 12
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/268.htm"
+    }
+   ],
+   "keywords": [
+    "galaxy",
+    "fold",
+    "pen",
+    "消息",
+    "息称",
+    "称三",
+    "三星",
+    "系列"
+   ]
+  },
+  {
+   "id": "t23",
+   "rank": 23,
+   "title": "初代《刺猬索尼克》源代码流出，系列作品联合制作者中裕司证实游戏“曾计划提供音乐测试房间”但最终被砍",
+   "url": "https://www.ithome.com/1/048/273.htm",
+   "summary": "IT之家 12 月 28 日消息，知名游戏保存组织 The Hidden Palace 近期获得了备受关注的《刺猬索尼克》《刺猬索尼克 2》以及《Dr. Robotnik's Mean Bean Machine》三款游戏的源代码。随着这些长期受到玩家关注的经典游戏开发资料公开，粉丝开始深入挖掘其中隐藏的内容，包括此前长期存在于传闻中的角色精灵图。 而《索尼克…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:14:16.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 96,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/273.htm"
+    }
+   ],
+   "keywords": [
+    "初代",
+    "刺猬",
+    "猬索",
+    "索尼",
+    "尼克",
+    "源代",
+    "代码",
+    "码流"
+   ]
+  },
+  {
+   "id": "t24",
+   "rank": 24,
+   "title": "谷歌将于 2027 年 1 月停用 Gmail 网页版“检查其他账户的邮件”及“Gmailify”2 项功能",
+   "url": "https://www.ithome.com/1/048/269.htm",
+   "summary": "IT之家 12 月 28 日消息，谷歌宣布，将于 2027 年 1 月停止 Gmail 旗下“检查其他账户的邮件（Check mail from other accounts）”和 Gmailify 两项涉及第三方邮箱账号的功能。 其中，“检查其他账户的邮件”功能可以自动将其他邮箱账户收到的邮件导入 Gmail 网页版。该功能停用后，第三方邮箱仍会正常接收新…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T22:49:30.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 93,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 8
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/269.htm"
+    }
+   ],
+   "keywords": [
+    "2027",
+    "gmail",
+    "gmailify",
+    "谷歌",
+    "歌将",
+    "将于",
+    "月停",
+    "停用"
+   ]
+  },
+  {
+   "id": "t25",
+   "rank": 25,
+   "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+   "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+   "summary": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T22:38:00.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 90,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+    }
+   ],
+   "keywords": [
+    "trump",
+    "says",
+    "will",
+    "not",
+    "sign",
+    "bill",
+    "tightening",
+    "chip"
+   ]
+  },
+  {
+   "id": "t26",
+   "rank": 26,
+   "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+   "url": "https://www.ithome.com/1/048/271.htm",
+   "summary": "IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，未经授权的第三方访问了 Mistral AI 旗下 Vibe 助手的多个工作环境，被盗数据可能包括源代码、机密文件、历史对话记录及各类敏感凭据。 IT之家从原报道获悉，此次事件涉及 Vibe Code…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:04:19.000Z",
+   "heat": 52,
+   "factors": {
+    "recency": 95,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/271.htm"
+    }
+   ],
+   "keywords": [
+    "mistral",
+    "vibe",
+    "法国",
+    "新星",
+    "遭网",
+    "网络",
+    "络攻",
+    "攻击"
+   ]
+  },
+  {
+   "id": "t27",
+   "rank": 27,
+   "title": "FuriLabs 推出第四代 Linux 手机 FLX1X：升级 USB-C 3.1 接口、天玑 900 + 8G + 128G 售 550 美元",
+   "url": "https://www.ithome.com/1/048/270.htm",
+   "summary": "IT之家 12 月 28 日消息，FuriLabs 正式推出第四代 Linux 手机 FLX1X，新机接替此前售罄的 FLX1s+，在延续原有机身设计和核心配置的基础上，升级 USB-C 3.1 接口、Asahi Dragontrail 玻璃、立体声扬声器及机身结构，并首次推出限量白色版本。其中黑色版和限量白色版售价均为 550 美元（IT之家注：现汇率约合…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T22:58:11.000Z",
+   "heat": 52,
+   "factors": {
+    "recency": 94,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/270.htm"
+    }
+   ],
+   "keywords": [
+    "furilabs",
+    "linux",
+    "flx1x",
+    "usb-c",
+    "3.1",
+    "900",
+    "128g",
+    "550"
+   ]
+  },
+  {
+   "id": "t28",
+   "rank": 28,
+   "title": "北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
+   "url": "https://www.tmtpost.com/8254620.html",
+   "summary": "银企直连端口遭入侵，有企业出现百万元级损失；娃哈哈巢湖工厂关停，部分员工的补偿款已经到账；比亚迪追加投资地平线1亿美元，战略合作全面覆盖芯片、智驾等核心领域；SK海力士宣布完成HBM4E的研发并提前启动量产；业内辟谣“经营贷倒查十年”；今年前10个月全国上线微短剧近55万部，同比增幅约1600%；英国卫报警示2027全球经济五大风险",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T23:20:00.000Z",
+   "heat": 51,
+   "factors": {
+    "recency": 97,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 8
+   },
+   "sources": [
+    {
+     "id": "tmtpost",
+     "name": "钛媒体",
+     "url": "https://www.tmtpost.com/8254620.html"
+    }
+   ],
+   "keywords": [
+    "anthropic",
+    "300",
+    "2028",
+    "北京",
+    "京印",
+    "印发",
+    "十五",
+    "五五"
+   ]
+  },
+  {
+   "id": "t29",
+   "rank": 29,
+   "title": "Trump says he won't sign chips export control bill but it will become law without him",
+   "url": "https://www.koreatimes.co.kr/world/20261228/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him?utm_source=rss",
+   "summary": "WEST PALM BEACH, Fla. — New export controls that include tougher requirements for highly advanced computer chips leaving the U.S. will become law on Jan. 1, after President Donald…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T23:42:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20261228/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "trump",
+    "says",
+    "won't",
+    "sign",
+    "chips",
+    "export",
+    "control",
+    "bill"
+   ]
+  },
+  {
+   "id": "t30",
+   "rank": 30,
+   "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+   "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T21:11:34.000Z",
+   "heat": 49,
+   "factors": {
+    "recency": 79,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+    }
+   ],
+   "keywords": [
+    "russian",
+    "strikes",
+    "kill",
+    "least",
+    "ukraine",
+    "neighbouring",
+    "countries",
+    "report"
+   ]
+  },
+  {
+   "id": "t31",
+   "rank": 31,
    "title": "九号电动 N3 90 闪骑发布：2.3kW 高性能电机 + 最高车速 65km/h，首发 4299 元起",
    "url": "https://www.ithome.com/1/048/265.htm",
    "summary": "IT之家 12 月 27 日消息，九号电动今晚推出 N3 90 闪骑，九号闪骑系列自 2026 年推出以来，累计出货已突破 30 万台。 据官方介绍，新车搭载 2.3kW 高性能电机，最高车速可达 65km/h，具备 20 度爬坡能力；采用与 M1 同平台的高强度围栏式车架，扭转刚度达到 380N·m/deg，并通过 300 万次振动测试，进一步提升车辆结构…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-27T15:20:47.000Z",
-   "heat": 57,
+   "heat": 49,
    "factors": {
-    "recency": 76,
+    "recency": 53,
     "authority": 75,
     "coverage": 0,
     "signal": 52
@@ -73,119 +1098,17 @@
    ]
   },
   {
-   "id": "t2",
-   "rank": 2,
-   "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
-   "url": "https://www.ithome.com/1/048/266.htm",
-   "summary": "IT之家 12 月 28 日消息，Epic 今日送出的游戏是《纪念碑谷 3》，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 29 日公布。 领取链接：《纪念碑谷 3》 IT之家附《纪念碑谷 3》游戏简介： 在这款屡获殊荣的《纪念碑谷》系列游戏的最新作品中扬帆起航，开启冒险之旅。 踏上激动人心的新旅程，进入一个迷人的解谜世界。引导年轻的学徒…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T16:05:26.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 81,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/266.htm"
-    }
-   ],
-   "keywords": [
-    "epic",
-    "喜加",
-    "加一",
-    "纪念",
-    "念碑",
-    "碑谷",
-    "游戏",
-    "戏免"
-   ]
-  },
-  {
-   "id": "t3",
-   "rank": 3,
-   "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
-   "url": "https://www.ithome.com/1/048/264.htm",
-   "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。 这是自今年 9 月以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。 据每日经济新闻报道，12 月 27 日…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T15:20:24.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 76,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 40
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/264.htm"
-    }
-   ],
-   "keywords": [
-    "多家",
-    "家支",
-    "支付",
-    "付机",
-    "机构",
-    "构银",
-    "银企",
-    "企直"
-   ]
-  },
-  {
-   "id": "t4",
-   "rank": 4,
-   "title": "九号 N5 系列踏板电摩发布：最高车速 80km/h、续航 119 公里",
-   "url": "https://www.ithome.com/1/048/258.htm",
-   "summary": "IT之家 12 月 27 日消息，九号 N5 系列今晚发布，定位城市品质通勤踏板电摩，此前已在意大利米兰国际摩托车展亮相。 IT之家从官方介绍获悉，N5 系列搭载 CRS 复合刚性车架，配备 31 芯前减震、五级预载可调后减震，以及双通道阀式 ABS、TCS 牵引力控制系统。 动力方面，N5 125 远征版搭载 12 寸高性能电机，峰值功率 5.3kW，最高…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T14:24:17.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 71,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 48
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/258.htm"
-    }
-   ],
-   "keywords": [
-    "80km",
-    "119",
-    "九号",
-    "系列",
-    "列踏",
-    "踏板",
-    "板电",
-    "电摩"
-   ]
-  },
-  {
-   "id": "t5",
-   "rank": 5,
+   "id": "t32",
+   "rank": 32,
    "title": "2027 款九号 N3 系列电动摩托车发布，首发 4399 元起",
    "url": "https://www.ithome.com/1/048/219.htm",
    "summary": "IT之家 12 月 27 日消息，九号公司今日发布了 2027 款九号 N3 系列电摩，九号 N3 80 新品首发价 4399 元起，九号 N3 90 新品首发价 4899 元起，12 月 27 日 19:00 正式开启新品预约。 据介绍，新品最大功率 2300W，极速可达 55km/h，配备 40L 大座桶及 400mm × 400mm 大踏板，同时标配挂…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2026-12-27T10:56:42.000Z",
-   "heat": 54,
+   "heat": 48,
    "factors": {
-    "recency": 55,
+    "recency": 38,
     "authority": 75,
     "coverage": 0,
     "signal": 74
@@ -209,51 +1132,151 @@
    ]
   },
   {
-   "id": "t6",
-   "rank": 6,
-   "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
-   "url": "https://www.ithome.com/1/048/260.htm",
-   "summary": "IT之家 12 月 27 日消息，继 6 天前提出伯奇和斯温纳顿-戴尔猜想（BSD 猜想）弱形式的证明后，OpenAI 已于当地时间 12 月 25 日在其官方 GitHub 数学仓库中推送了新的预印本论文与配套文件，宣称证明了强 BSD 猜想（包含首项非零系数公式）以及更广泛的数域上阿贝尔簇的 BSD 猜想。 根据仓库更新日志，OpenAI 于 12 月…",
+   "id": "t33",
+   "rank": 33,
+   "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+   "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+   "summary": "",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T20:41:01.000Z",
+   "heat": 47,
+   "factors": {
+    "recency": 75,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+    }
+   ],
+   "keywords": [
+    "serbia's",
+    "student",
+    "movement",
+    "declares",
+    "victory",
+    "candidate",
+    "radomir",
+    "saicic"
+   ]
+  },
+  {
+   "id": "t34",
+   "rank": 34,
+   "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+   "url": "https://www.ithome.com/1/048/264.htm",
+   "summary": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。 这是自今年 9 月以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。 据每日经济新闻报道，12 月 27 日…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2026-12-27T14:42:08.000Z",
-   "heat": 53,
+   "publishedAt": "2026-12-27T15:20:24.000Z",
+   "heat": 46,
    "factors": {
-    "recency": 73,
+    "recency": 53,
     "authority": 75,
     "coverage": 0,
-    "signal": 38
+    "signal": 40
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/260.htm"
+     "url": "https://www.ithome.com/1/048/264.htm"
     }
    ],
    "keywords": [
-    "openai",
-    "bsd",
-    "再攻",
-    "攻数",
-    "数论",
-    "论核",
-    "核心",
-    "心难"
+    "多家",
+    "家支",
+    "支付",
+    "付机",
+    "机构",
+    "构银",
+    "银企",
+    "企直"
    ]
   },
   {
-   "id": "t7",
-   "rank": 7,
+   "id": "t35",
+   "rank": 35,
+   "title": "九号 N5 系列踏板电摩发布：最高车速 80km/h、续航 119 公里",
+   "url": "https://www.ithome.com/1/048/258.htm",
+   "summary": "IT之家 12 月 27 日消息，九号 N5 系列今晚发布，定位城市品质通勤踏板电摩，此前已在意大利米兰国际摩托车展亮相。 IT之家从官方介绍获悉，N5 系列搭载 CRS 复合刚性车架，配备 31 芯前减震、五级预载可调后减震，以及双通道阀式 ABS、TCS 牵引力控制系统。 动力方面，N5 125 远征版搭载 12 寸高性能电机，峰值功率 5.3kW，最高…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T14:24:17.000Z",
+   "heat": 46,
+   "factors": {
+    "recency": 49,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 48
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/048/258.htm"
+    }
+   ],
+   "keywords": [
+    "80km",
+    "119",
+    "九号",
+    "系列",
+    "列踏",
+    "踏板",
+    "板电",
+    "电摩"
+   ]
+  },
+  {
+   "id": "t36",
+   "rank": 36,
+   "title": "Inside the student movement reshaping Serbia",
+   "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+   "summary": "Serbians voted for a new president this Sunday, two months after a student-backed movement swept to victory in parliamentary elections. What is it that made their campaign work? Fo…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T19:06:15.000Z",
+   "heat": 44,
+   "factors": {
+    "recency": 65,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia"
+    }
+   ],
+   "keywords": [
+    "inside",
+    "the",
+    "student",
+    "movement",
+    "reshaping",
+    "serbia"
+   ]
+  },
+  {
+   "id": "t37",
+   "rank": 37,
    "title": "路边的野果怎么吃？听螳螂老师讲讲“野果子”",
    "url": "https://www.gcores.com/radios/223719",
    "summary": "本期时间轴制作：天行 聊了好几期的“重口味”，今天螳螂老师给大家解解腻~，讲讲那些长在路边、树下、山上的“野果子”。哪些能吃，哪些好吃，哪些吃了会中毒呢？ 再次提醒，无论节目里的那些果子听起来有多么香甜诱人，也不推荐大家真的在现实生活中去尝试，真的会中毒！",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-27T15:00:00.000Z",
-   "heat": 52,
+   "heat": 44,
    "factors": {
-    "recency": 78,
+    "recency": 56,
     "authority": 80,
     "coverage": 0,
     "signal": 22
@@ -277,187 +1300,17 @@
    ]
   },
   {
-   "id": "t8",
-   "rank": 8,
-   "title": "喀麦隆首都发生踩踏事件致21死31伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
-   "summary": "喀麦隆总理府当地时间27日发布通报说，26日晚，该国首都雅温得一座体育场在一场演唱会开始前发生踩踏事件，造成21人死亡、31人受伤。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T16:12:57.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 74,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml"
-    }
-   ],
-   "keywords": [
-    "喀麦",
-    "麦隆",
-    "隆首",
-    "首都",
-    "都发",
-    "发生",
-    "生踩",
-    "踩踏"
-   ]
-  },
-  {
-   "id": "t9",
-   "rank": 9,
-   "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755711.shtml",
-   "summary": "中国地震台网正式测定：12月27日23时54分在四川攀枝花市盐边县(北纬27.07度，东经101.36度)发生3.1级地震，震源深度9千米。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T16:10:41.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 74,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755711.shtml"
-    }
-   ],
-   "keywords": [
-    "3.1",
-    "四川",
-    "川攀",
-    "攀枝",
-    "枝花",
-    "花市",
-    "市盐",
-    "盐边"
-   ]
-  },
-  {
-   "id": "t10",
-   "rank": 10,
-   "title": "九号 M5 100 Mk2 电摩发布：极速 75km/h、7 英寸 TFT 彩屏",
-   "url": "https://www.ithome.com/1/048/253.htm",
-   "summary": "IT之家 12 月 27 日消息，九号 M5 100 Mk2 电摩今晚发布，围绕动力、底盘、智能及配置进行全面升级。 新车采用全新铜扁线电机工艺，额定功率提升至 4kW，最高车速达到 75km/h。制动升级，前 240mm 制动盘 + 对置四活塞辐射卡钳，后 220mm 制动盘 + 对置双活塞辐射卡钳，并标配前后双通道阀式 ABS。 智能方面，仪表升级为 7…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T14:00:28.000Z",
-   "heat": 51,
-   "factors": {
-    "recency": 69,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 38
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/253.htm"
-    }
-   ],
-   "keywords": [
-    "100",
-    "mk2",
-    "75km",
-    "tft",
-    "九号",
-    "电摩",
-    "摩发",
-    "发布"
-   ]
-  },
-  {
-   "id": "t11",
-   "rank": 11,
-   "title": "税务部门回应“个人所得税”App 更名“个人税费”：办税功能、办理流程等均不变",
-   "url": "https://www.ithome.com/1/048/251.htm",
-   "summary": "IT之家 12 月 27 日消息，12 月 26 日，“个人所得税”App 更新 2.3.8 版，更名为“个人税费”，引发关注。 12 月 27 日，税务部门发布 12366 热点问答称，本次仅修改视觉图标，办税功能、办理流程、登录方式均不变，全部历史办税缴费记录、申报和提交资料完整保留，不影响正常使用。 IT之家附官方问答如下： 问：“个人税费”是什么新的…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T13:34:43.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 67,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 34
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/251.htm"
-    }
-   ],
-   "keywords": [
-    "app",
-    "税务",
-    "务部",
-    "部门",
-    "门回",
-    "回应",
-    "个人",
-    "人所"
-   ]
-  },
-  {
-   "id": "t12",
-   "rank": 12,
-   "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
-   "url": "https://www.ithome.com/1/048/237.htm",
-   "summary": "IT之家 12 月 27 日消息，智元机器人今日发布预告，宣布将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”。 官方称： 她刚柔并济、身手矫健。 优雅于外，以优雅勾勒科技之美， 精密于内，以精密承载高阶智能。 她让具身智能不止被看见，更被感知。 这不止是一次新品发布， 更是一次对智能形态的探索， 一次…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T12:11:40.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 60,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 46
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/237.htm"
-    }
-   ],
-   "keywords": [
-    "nora",
-    "智元",
-    "元机",
-    "机器",
-    "器人",
-    "日首",
-    "首发",
-    "发超"
-   ]
-  },
-  {
-   "id": "t13",
-   "rank": 13,
+   "id": "t38",
+   "rank": 38,
    "title": "动画《机动战士高达RG XARX-ZERO》预告",
    "url": "https://www.ign.com.cn/jdzsgdtv/64967/dong-hua-ji-dong-zhan-shi-gao-da-rg-xarx-zero-yu-gao",
    "summary": "将于2027年4月播出 自太阳系外带来的三大赐福，令人类迎来空前的繁荣，将版图拓展至全太阳系。恒星间航行物体带来了三大赐福，分别为重力控制、超光速通讯，以及将意象化为实体的物质化技术，但发现后未及十年便走向失控，出现具攻击性的自我增殖系统。人们在这个未知的生态系统上看见了启示。历经3个月的攻防，战线在卫星轨道上僵持。人类被迫放弃地球，并将这一年订为A.A.（…",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-27T14:12:57.000Z",
-   "heat": 49,
+   "heat": 41,
    "factors": {
-    "recency": 74,
+    "recency": 54,
     "authority": 75,
     "coverage": 0,
     "signal": 18
@@ -481,892 +1334,17 @@
    ]
   },
   {
-   "id": "t14",
-   "rank": 14,
-   "title": "国内首台：海目星 Micro LED 晶圆无接触 EL 巨量检测设备发布，约 11 分钟全检单片 4 英寸晶圆",
-   "url": "https://www.ithome.com/1/048/255.htm",
-   "summary": "IT之家 12 月 27 日消息，海目星于 12 月 25 日宣布，Micro LED 晶圆无接触 EL 巨量检测设备正式发布，系国内首台。 据介绍，目前 Micro LED 晶圆来料（Micro LED 芯片）的良率普遍低于 99.9%。以单片 6 英寸晶圆可产出 600 万颗芯片计，仅来料环节就带来约 6000 颗缺陷芯片。 而一块 8K 全彩屏约需十余…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T14:08:37.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 70,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 26
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/255.htm"
-    }
-   ],
-   "keywords": [
-    "micro",
-    "led",
-    "国内",
-    "内首",
-    "首台",
-    "海目",
-    "目星",
-    "晶圆"
-   ]
-  },
-  {
-   "id": "t15",
-   "rank": 15,
-   "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
-   "url": "https://www.jiemian.com/article/15492863.html",
-   "summary": "12月27日，总台新闻频道《每周质量报告》栏目曝光了海口市南北通物流园存在消防安全隐患：该物流园违规改变仓储用途，违规开展产生可燃粉尘的作业活动，存在重大粉尘爆炸风险；企业应对检查弄虚作假，提前关停规避督查，安全主体责任严重落空；监管发现查处机制存在短板。节目播出后，海南省省长刘小明带队赴现场督查，对隐患排查整改工作提出明确要求。海口市第一时间部署核查处置…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T13:47:39.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 56,
-    "authority": 70,
-    "coverage": 57,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755704.shtml"
-    },
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15492863.html"
-    }
-   ],
-   "keywords": [
-    "海南",
-    "南省",
-    "省严",
-    "严查",
-    "查海",
-    "海口",
-    "口市",
-    "市南"
-   ]
-  },
-  {
-   "id": "t16",
-   "rank": 16,
-   "title": "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误",
-   "url": "https://www.ithome.com/1/048/223.htm",
-   "summary": "IT之家 12 月 27 日消息，据韩联社当地时间 12 月 27 日报道，韩国科学技术信息通信部今日表示，为减少面向公众推出的 AI 服务“全民 AI”自上线以来接连暴露的推理错误，SK 电讯（SKT）、KT 和 Kakao 三大参与企业已通过追加模型训练等方式展开全面整改。 该服务于韩国当地时间 12 月 15 日正式上线，但随后被发现存在无法准确理解提…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T11:33:15.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 57,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 46
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/223.htm"
-    }
-   ],
-   "keywords": [
-    "9.11",
-    "9.9",
-    "洗车",
-    "车建",
-    "建议",
-    "议走",
-    "走过",
-    "过去"
-   ]
-  },
-  {
-   "id": "t17",
-   "rank": 17,
-   "title": "Hasina faces arrest threat from Bangladeshi government",
-   "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-   "summary": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the bor…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T15:59:07.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 77,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government"
-    }
-   ],
-   "keywords": [
-    "hasina",
-    "faces",
-    "arrest",
-    "threat",
-    "from",
-    "bangladeshi",
-    "government"
-   ]
-  },
-  {
-   "id": "t18",
-   "rank": 18,
-   "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
-   "url": "https://www.ithome.com/1/048/226.htm",
-   "summary": "IT之家 12 月 27 日消息，在今晚举行的比亚迪智能化发布会上，比亚迪正式发布了天神之眼 C 城市领航（视觉版），即日起开启分批 OTA 推送，覆盖 300 万用户，并承诺终身免费。 天神之眼 C 城市领航（视觉版）即日起分批推送，首批覆盖钛 7、汉、宋 Pro、海豚、海狮 06，第二批于 2027 年 1 月底覆盖海鸥等车型，第三批于 2 月底开启，覆…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T11:52:59.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 59,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 38
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/226.htm"
-    }
-   ],
-   "keywords": [
-    "300",
-    "比亚",
-    "亚迪",
-    "迪发",
-    "发布",
-    "布天",
-    "天神",
-    "神之"
-   ]
-  },
-  {
-   "id": "t19",
-   "rank": 19,
-   "title": "今冬中国北方首船智利进口车厘子抵达天津港",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
-   "summary": "12月27日夜间，天津港迎来了2026-2027产季中国北方首船智利进口车厘子。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T15:56:04.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 72,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml"
-    }
-   ],
-   "keywords": [
-    "今冬",
-    "冬中",
-    "中国",
-    "国北",
-    "北方",
-    "方首",
-    "首船",
-    "船智"
-   ]
-  },
-  {
-   "id": "t20",
-   "rank": 20,
-   "title": "AI跑得快，影视业不必慌",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
-   "summary": "近日，美国人工智能公司OpenAI用一条AI自己“拍”的宣传片，发布了新一代旗舰模型GPT-6.3 Astra。随后几天，一批创作者用它制作的影像就出现在网上：《清明上河图》里的人物走街串巷，《流浪地球2》里的太空电梯被复刻，巴塞罗那圣家堂144年的建造过程被压缩成几十秒的视频。用代码也能“拍”片了，这对影视行业影响如何？",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T15:53:00.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 71,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml"
-    }
-   ],
-   "keywords": [
-    "跑得",
-    "得快",
-    "影视",
-    "视业",
-    "业不",
-    "不必",
-    "必慌"
-   ]
-  },
-  {
-   "id": "t21",
-   "rank": 21,
-   "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
-   "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-   "summary": "",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T15:41:04.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 75,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
-    }
-   ],
-   "keywords": [
-    "cameroon",
-    "least",
-    "killed",
-    "stadium",
-    "crush",
-    "before",
-    "french",
-    "rapper's"
-   ]
-  },
-  {
-   "id": "t22",
-   "rank": 22,
-   "title": "楼道堆物屡禁不止 该如何治理？",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755708.shtml",
-   "summary": "楼道堆物在不少小区是屡禁不止的老问题，有人图方便随手堆放，有人觉得习以为常。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T15:31:35.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 68,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 14
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755708.shtml"
-    }
-   ],
-   "keywords": [
-    "楼道",
-    "道堆",
-    "堆物",
-    "物屡",
-    "屡禁",
-    "禁不",
-    "不止",
-    "该如"
-   ]
-  },
-  {
-   "id": "t23",
-   "rank": 23,
-   "title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数",
-   "url": "https://www.ithome.com/1/048/261.htm",
-   "summary": "IT之家 12 月 27 日消息，12 月 26 日，今日宜休创始人王腾在社交平台回复网友时透露，品牌预计将于 2027 年 1 月推出一款主打护颈功能的枕头。 王腾表示，目前市面上一些热销枕头普遍偏软，有护颈需求的消费者可以等一等今日宜休的新品。关于价格，王腾称这款枕头的成本已经不止两位数，具体售价暂未公布。 IT之家注意到，今日宜休此前推出 ISHO R…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T15:01:45.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 75,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/261.htm"
-    }
-   ],
-   "keywords": [
-    "今日",
-    "日宜",
-    "宜休",
-    "休王",
-    "王腾",
-    "腾预",
-    "预告",
-    "告枕"
-   ]
-  },
-  {
-   "id": "t24",
-   "rank": 24,
-   "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
-   "url": "https://www.ithome.com/1/048/259.htm",
-   "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑。 他提到，现有业务里最重要的度量的标准就是手机发货。这两年其实手机由于内存涨价，大家整个市场都在下滑。自己过去的定的目标，就是手机重返一亿台到两亿台（发货）。 何刚表示，如果以当时的市场规模来说，两亿可能还是可以的，但是现…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T14:30:56.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 72,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 12
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/259.htm"
-    }
-   ],
-   "keywords": [
-    "2019",
-    "2.4",
-    "何刚",
-    "刚称",
-    "称华",
-    "华为",
-    "为手",
-    "手机"
-   ]
-  },
-  {
-   "id": "t25",
-   "rank": 25,
-   "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
-   "summary": "央视网消息：27日，中核集团江苏徐圩核能供热发电厂一期工程2号机组核岛建设全面启动，标志着该项目正式迈入双堆型、多机组并行建设新阶段。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T12:59:21.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 51,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 44
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml"
-    }
-   ],
-   "keywords": [
-    "启动",
-    "开通",
-    "开工",
-    "工建",
-    "建设",
-    "重大",
-    "大工",
-    "工程"
-   ]
-  },
-  {
-   "id": "t26",
-   "rank": 26,
-   "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
-   "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
-   "summary": "YHKT ENTERTAINMENT has opened sign-ups for the narrative-driven fantasy action RPG Bringer mobile tech alpha, …",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-27T16:38:43.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 87,
-    "authority": 60,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gematsu",
-     "name": "Gematsu",
-     "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027"
-    }
-   ],
-   "keywords": [
-    "bringer",
-    "mobile",
-    "tech",
-    "alpha",
-    "for",
-    "android",
-    "set",
-    "january"
-   ]
-  },
-  {
-   "id": "t27",
-   "rank": 27,
-   "title": "鲫鱼为什么不适合随意放流？一条鲫鱼背后的放生之问",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755707.shtml",
-   "summary": "一条鲫鱼背后的放生之问",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T15:07:43.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 65,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 14
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755707.shtml"
-    }
-   ],
-   "keywords": [
-    "鲫鱼",
-    "鱼为",
-    "为什",
-    "什么",
-    "么不",
-    "不适",
-    "适合",
-    "合随"
-   ]
-  },
-  {
-   "id": "t28",
-   "rank": 28,
-   "title": "上海警方通报女生索要动漫周边未果伤人",
-   "url": "https://www.jiemian.com/article/15492866.html",
-   "summary": "2026年12月27日16时许，青浦公安分局接报警称，国家会展中心一展台有人被划伤。民警迅速到场处置，当场控制嫌疑人周某（女，16岁）。经初步调查，来沪观展的周某因索要动漫周边产品未果，与展商工作人员侯某发生争执，后用随身携带的美工刻刀将侯某头面部表皮划伤。经送医治疗，伤者无大碍。目前，案件正在进一步办理中。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T14:21:02.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 60,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15492866.html"
-    }
-   ],
-   "keywords": [
-    "上海",
-    "海警",
-    "警方",
-    "方通",
-    "通报",
-    "报女",
-    "女生",
-    "生索"
-   ]
-  },
-  {
-   "id": "t29",
-   "rank": 29,
-   "title": "影驰 GeForce RTX 3070 Ti FIRE 显卡在售，3599 元",
-   "url": "https://www.ithome.com/1/048/256.htm",
-   "summary": "IT之家 12 月 27 日消息，影驰 (GALAX) 现已在电商平台上架 GeForce RTX 3070 Ti FIRE 显卡，到手价 3,599 元。 IT之家注意到，这也是 GeForce RTX 30 系列显卡中的第二款 FIRE 家族产品（首款是同样属于复产的 GeForce RTX 3060 FIRE Lite）。 该显卡 GPU 加速频率遵循…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T14:20:11.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 71,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 12
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/048/256.htm"
-    }
-   ],
-   "keywords": [
-    "geforce",
-    "rtx",
-    "3070",
-    "fire",
-    "3599",
-    "影驰",
-    "显卡",
-    "卡在"
-   ]
-  },
-  {
-   "id": "t30",
-   "rank": 30,
-   "title": "断崖式降温易导致心梗高发 医生提醒：警惕隐蔽症状，抓住4分钟急救窗口",
-   "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755706.shtml",
-   "summary": "近日，南京迎来断崖式降温。气温骤降容易引起人体血压波动、血管痉挛，心血管疾病风险随之上升，急性心肌梗死也进入全年发病高峰。记者了解到，近期东部战区空军医院急诊接诊了多例危重急性胸痛患者。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T14:18:58.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 60,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755706.shtml"
-    }
-   ],
-   "keywords": [
-    "断崖",
-    "崖式",
-    "式降",
-    "降温",
-    "温易",
-    "易导",
-    "导致",
-    "致心"
-   ]
-  },
-  {
-   "id": "t31",
-   "rank": 31,
-   "title": "全国首次亚成体中华鲟海洋放归活动在浙江舟山举行",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755693.shtml",
-   "summary": "中新网舟山12月27日电 (张斌 陈逸麟 刘韶宇)全国首次亚成体中华鲟海洋放归活动27日在浙江舟山朱家尖北岙码头举行，30尾人工繁育亚成体中华鲟被放归海洋。科研团队将开展长期跟踪监测，填补中华鲟海洋生活史研究空白。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T13:01:49.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 52,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755693.shtml"
-    }
-   ],
-   "keywords": [
-    "全国",
-    "国首",
-    "首次",
-    "次亚",
-    "亚成",
-    "成体",
-    "体中",
-    "中华"
-   ]
-  },
-  {
-   "id": "t32",
-   "rank": 32,
-   "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
-   "summary": "央视网消息(新闻联播)：国家医保局近日发布通知，建立新药首发价格形成机制，在价格政策、挂网服务上向高质量创新药品倾斜。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T13:00:21.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 52,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml"
-    }
-   ],
-   "keywords": [
-    "我国",
-    "国建",
-    "建立",
-    "立新",
-    "新药",
-    "药首",
-    "首发",
-    "发价"
-   ]
-  },
-  {
-   "id": "t33",
-   "rank": 33,
-   "title": "50名中美青年相聚春城 以文化为桥感知“七彩云南”",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755695.shtml",
-   "summary": "中新网昆明12月27日电 (时文枝)2026“七彩云南·滇韵流传”中美青年文化交流活动27日在昆明启动。7天时间，来自中美两国的50名青年将走进昆明市、玉溪市及楚雄彝族自治州等地参访，触摸滇韵文化鲜活脉络，感受“七彩云南”的魅力。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T13:05:41.000Z",
-   "heat": 45,
-   "factors": {
-    "recency": 52,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755695.shtml"
-    }
-   ],
-   "keywords": [
-    "名中",
-    "中美",
-    "美青",
-    "青年",
-    "年相",
-    "相聚",
-    "聚春",
-    "春城"
-   ]
-  },
-  {
-   "id": "t34",
-   "rank": 34,
-   "title": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
-   "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
-   "summary": "From a winter supermoon that lit up the night sky to solstice celebrations at Stonehenge and santas cropping up in unexpected places, FRANCE 24 looks back at some of the week’s mos…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T14:23:39.000Z",
-   "heat": 44,
-   "factors": {
-    "recency": 66,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town"
-    }
-   ],
-   "keywords": [
-    "the",
-    "week",
-    "pictures",
-    "solstice",
-    "stonehenge",
-    "winter",
-    "supermoon",
-    "and"
-   ]
-  },
-  {
-   "id": "t35",
-   "rank": 35,
-   "title": "France designates de Gaulle home a historic monument",
-   "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
-   "summary": "The former home of France's wartime leader Charles de Gaulle has been designated a historic monument and is set to remain in the family, the culture ministry announced Sunday.",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T14:21:48.000Z",
-   "heat": 44,
-   "factors": {
-    "recency": 66,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument"
-    }
-   ],
-   "keywords": [
-    "france",
-    "designates",
-    "gaulle",
-    "home",
-    "historic",
-    "monument"
-   ]
-  },
-  {
-   "id": "t36",
-   "rank": 36,
-   "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
-   "summary": "近日，美国开放人工智能研究中心Open AI发布一份调查报告，名字很文艺，叫《献给另一台机器的十四行诗》。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T13:46:02.000Z",
-   "heat": 44,
-   "factors": {
-    "recency": 56,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml"
-    }
-   ],
-   "keywords": [
-    "让智",
-    "智能",
-    "能体",
-    "体干",
-    "干活",
-    "它们",
-    "们却",
-    "却集"
-   ]
-  },
-  {
-   "id": "t37",
-   "rank": 37,
-   "title": "电影《复仇者联盟5》内地票房破10亿",
-   "url": "https://www.jiemian.com/article/15492842.html",
-   "summary": "",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T13:45:10.000Z",
-   "heat": 44,
-   "factors": {
-    "recency": 56,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15492842.html"
-    }
-   ],
-   "keywords": [
-    "电影",
-    "复仇",
-    "仇者",
-    "者联",
-    "联盟",
-    "内地",
-    "地票",
-    "票房"
-   ]
-  },
-  {
-   "id": "t38",
-   "rank": 38,
-   "title": "Ex PM Hasina to return to Bangladesh",
-   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-   "summary": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the bor…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T13:17:31.000Z",
-   "heat": 44,
-   "factors": {
-    "recency": 60,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
-    }
-   ],
-   "keywords": [
-    "hasina",
-    "return",
-    "bangladesh"
-   ]
-  },
-  {
    "id": "t39",
    "rank": 39,
-   "title": "Voting underway in Serbia",
-   "url": "https://www.france24.com/en/voting-underway-in-serbia",
-   "summary": "Serbians are heading to the polls this Sunday to elect a new president, two months after a student-backed movement swept to victory in parliamentary elections. Its candidate, chemi…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T13:16:36.000Z",
-   "heat": 44,
-   "factors": {
-    "recency": 60,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/voting-underway-in-serbia"
-    }
-   ],
-   "keywords": [
-    "voting",
-    "underway",
-    "serbia"
-   ]
-  },
-  {
-   "id": "t40",
-   "rank": 40,
    "title": "《科隆在场》先导预告：大环境变了，好游戏该怎么做？",
    "url": "https://www.gcores.com/videos/224067",
    "summary": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，身处一线的创作者们究竟在思考什么？ 2026年8月，机核团队带着这个问题走进德国科隆游戏展，以及同期由腾讯举办的 Worlds of Play 游戏艺术展，记录下了Remedy、Mundfish、GGG以及《影之刃零》《三角洲行动》《鸣潮》等海内外研发团队…",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-27T10:00:00.000Z",
-   "heat": 44,
+   "heat": 39,
    "factors": {
-    "recency": 56,
+    "recency": 41,
     "authority": 80,
     "coverage": 0,
     "signal": 22
@@ -1390,17 +1368,17 @@
    ]
   },
   {
-   "id": "t41",
-   "rank": 41,
-   "title": "Hezbollah commander killed near Beirut",
-   "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-   "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief…",
+   "id": "t40",
+   "rank": 40,
+   "title": "Hasina faces arrest threat from Bangladeshi government",
+   "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+   "summary": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the bor…",
    "category": "world",
    "lang": "en",
-   "publishedAt": "2026-12-27T13:36:18.000Z",
-   "heat": 43,
+   "publishedAt": "2026-12-27T15:59:07.000Z",
+   "heat": 38,
    "factors": {
-    "recency": 62,
+    "recency": 49,
     "authority": 85,
     "coverage": 0,
     "signal": 0
@@ -1409,29 +1387,157 @@
     {
      "id": "france24",
      "name": "France 24",
-     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+     "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government"
     }
    ],
    "keywords": [
-    "hezbollah",
-    "commander",
+    "hasina",
+    "faces",
+    "arrest",
+    "threat",
+    "from",
+    "bangladeshi",
+    "government"
+   ]
+  },
+  {
+   "id": "t41",
+   "rank": 41,
+   "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
+   "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+   "summary": "",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T15:41:04.000Z",
+   "heat": 38,
+   "factors": {
+    "recency": 48,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
+    }
+   ],
+   "keywords": [
+    "cameroon",
+    "least",
     "killed",
-    "near",
-    "beirut"
+    "stadium",
+    "crush",
+    "before",
+    "french",
+    "rapper's"
    ]
   },
   {
    "id": "t42",
    "rank": 42,
+   "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
+   "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
+   "summary": "YHKT ENTERTAINMENT has opened sign-ups for the narrative-driven fantasy action RPG Bringer mobile tech alpha, …",
+   "category": "game",
+   "lang": "en",
+   "publishedAt": "2026-12-27T16:38:43.000Z",
+   "heat": 37,
+   "factors": {
+    "recency": 63,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "gematsu",
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027"
+    }
+   ],
+   "keywords": [
+    "bringer",
+    "mobile",
+    "tech",
+    "alpha",
+    "for",
+    "android",
+    "set",
+    "january"
+   ]
+  },
+  {
+   "id": "t43",
+   "rank": 43,
+   "title": "Ex PM Hasina to return to Bangladesh",
+   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+   "summary": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the bor…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T13:17:31.000Z",
+   "heat": 37,
+   "factors": {
+    "recency": 39,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh"
+    }
+   ],
+   "keywords": [
+    "hasina",
+    "return",
+    "bangladesh"
+   ]
+  },
+  {
+   "id": "t44",
+   "rank": 44,
+   "title": "Voting underway in Serbia",
+   "url": "https://www.france24.com/en/voting-underway-in-serbia",
+   "summary": "Serbians are heading to the polls this Sunday to elect a new president, two months after a student-backed movement swept to victory in parliamentary elections. Its candidate, chemi…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T13:16:36.000Z",
+   "heat": 37,
+   "factors": {
+    "recency": 39,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/voting-underway-in-serbia"
+    }
+   ],
+   "keywords": [
+    "voting",
+    "underway",
+    "serbia"
+   ]
+  },
+  {
+   "id": "t45",
+   "rank": 45,
    "title": "El Nino to persist well into 2027",
    "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
    "summary": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenome…",
    "category": "world",
    "lang": "en",
    "publishedAt": "2026-12-27T11:17:39.000Z",
-   "heat": 43,
+   "heat": 37,
    "factors": {
-    "recency": 50,
+    "recency": 33,
     "authority": 85,
     "coverage": 0,
     "signal": 22
@@ -1452,114 +1558,83 @@
    ]
   },
   {
-   "id": "t43",
-   "rank": 43,
-   "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
-   "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-   "summary": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the i…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T13:15:52.000Z",
-   "heat": 42,
-   "factors": {
-    "recency": 60,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
-    }
-   ],
-   "keywords": [
-    "warship",
-    "spotted",
-    "off",
-    "cuba",
-    "cuban",
-    "president",
-    "promises",
-    "will"
-   ]
-  },
-  {
-   "id": "t44",
-   "rank": 44,
-   "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC",
-   "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "summary": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark …",
-   "category": "game",
-   "lang": "en",
-   "publishedAt": "2026-12-27T14:30:58.000Z",
-   "heat": 41,
-   "factors": {
-    "recency": 75,
-    "authority": 60,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "gematsu",
-     "name": "Gematsu",
-     "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
-    }
-   ],
-   "keywords": [
-    "dark",
-    "fairy-tale",
-    "adventure",
-    "game",
-    "ever",
-    "fables",
-    "announced",
-    "for"
-   ]
-  },
-  {
-   "id": "t45",
-   "rank": 45,
-   "title": "Serbia to choose a president",
-   "url": "https://www.france24.com/en/serbia-to-choose-a-president",
-   "summary": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T11:16:30.000Z",
-   "heat": 41,
-   "factors": {
-    "recency": 50,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/serbia-to-choose-a-president"
-    }
-   ],
-   "keywords": [
-    "serbia",
-    "choose",
-    "president"
-   ]
-  },
-  {
    "id": "t46",
    "rank": 46,
-   "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
-   "summary": "中新网12月27日电 近日，韩国出版行业一项调查再次引发外界对人工智能企业大规模采购图书、“吸血“实体书用于模型训练的关注。据韩媒报道，在有消息称一家韩国公司曾向美国人工智能企业Anthropic运送约166吨图书后，韩国出版协会于11月6日至15日紧急开展调查，并于12月23日公布结果。",
+   "title": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
+   "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
+   "summary": "From a winter supermoon that lit up the night sky to solstice celebrations at Stonehenge and santas cropping up in unexpected places, FRANCE 24 looks back at some of the week’s mos…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T14:23:39.000Z",
+   "heat": 36,
+   "factors": {
+    "recency": 43,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town"
+    }
+   ],
+   "keywords": [
+    "the",
+    "week",
+    "pictures",
+    "solstice",
+    "stonehenge",
+    "winter",
+    "supermoon",
+    "and"
+   ]
+  },
+  {
+   "id": "t47",
+   "rank": 47,
+   "title": "France designates de Gaulle home a historic monument",
+   "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
+   "summary": "The former home of France's wartime leader Charles de Gaulle has been designated a historic monument and is set to remain in the family, the culture ministry announced Sunday.",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T14:21:48.000Z",
+   "heat": 36,
+   "factors": {
+    "recency": 43,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument"
+    }
+   ],
+   "keywords": [
+    "france",
+    "designates",
+    "gaulle",
+    "home",
+    "historic",
+    "monument"
+   ]
+  },
+  {
+   "id": "t48",
+   "rank": 48,
+   "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+   "summary": "美国国会众议院日前通过《2026年联网汽车安全法案》，禁止来自中国以及其他被美方列为“外国对手”的相关汽车进入美国市场，禁令期限至少持续至2042年。澳大利亚经济学家史蒂夫·基恩12月26日在社交媒体上分析称，美国此举戳破了其“自由贸易”说辞背后的谎言：如今自由贸易对中国有利，美国反倒关上了自由贸易的大门。",
    "category": "world",
    "lang": "zh",
-   "publishedAt": "2026-12-27T11:04:28.000Z",
-   "heat": 40,
+   "publishedAt": "2026-12-27T12:52:43.000Z",
+   "heat": 36,
    "factors": {
-    "recency": 49,
+    "recency": 38,
     "authority": 75,
     "coverage": 0,
     "signal": 18
@@ -1568,32 +1643,94 @@
     {
      "id": "chinanews-world",
      "name": "中新网·国际",
-     "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml"
+     "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml"
     }
    ],
    "keywords": [
-    "美国",
-    "企业",
-    "吸血",
-    "实体",
-    "体书",
-    "书引",
-    "引争",
-    "争议"
+    "澳大",
+    "大利",
+    "利亚",
+    "亚学",
+    "学者",
+    "美众",
+    "众议",
+    "议院"
    ]
   },
   {
-   "id": "t47",
-   "rank": 47,
+   "id": "t49",
+   "rank": 49,
+   "title": "《雷曼：传奇再叙》评测",
+   "url": "https://www.ign.com.cn/rayman-legends-retold/64921/lei-man-chuan-qi-zai-xu-ping-ce",
+   "summary": "经典再度起飞 《雷曼：传奇再叙》在保留原作优秀关卡设计与流畅操作的基础上，全面升级了画面表现，并加入全新关卡、音乐舞台和飞龙玩法。虽然新增剧情不够出彩，但丰富的玩法变化与出色的关卡设计，依然让这款经典平台跳跃游戏焕发新生。",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-27T04:12:18.000Z",
+   "heat": 36,
+   "factors": {
+    "recency": 29,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 34
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/rayman-legends-retold/64921/lei-man-chuan-qi-zai-xu-ping-ce"
+    }
+   ],
+   "keywords": [
+    "雷曼",
+    "传奇",
+    "奇再",
+    "再叙",
+    "评测"
+   ]
+  },
+  {
+   "id": "t50",
+   "rank": 50,
+   "title": "Hezbollah commander killed near Beirut",
+   "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+   "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2026-12-27T13:36:18.000Z",
+   "heat": 35,
+   "factors": {
+    "recency": 40,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+    }
+   ],
+   "keywords": [
+    "hezbollah",
+    "commander",
+    "killed",
+    "near",
+    "beirut"
+   ]
+  },
+  {
+   "id": "t51",
+   "rank": 51,
    "title": "尼泊尔一直升机坠毁 机上4人全部遇难",
    "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755620.shtml",
    "summary": "中新社加德满都12月27日电(崔楠 郑怡雯)尼泊尔警方27日证实，一架直升机当天上午在该国中部多拉卡县坠毁，机上4人全部遇难。",
    "category": "world",
    "lang": "zh",
    "publishedAt": "2026-12-27T11:02:52.000Z",
-   "heat": 40,
+   "heat": 35,
    "factors": {
-    "recency": 49,
+    "recency": 33,
     "authority": 75,
     "coverage": 0,
     "signal": 22
@@ -1617,150 +1754,51 @@
    ]
   },
   {
-   "id": "t48",
-   "rank": 48,
-   "title": "《雷曼：传奇再叙》评测",
-   "url": "https://www.ign.com.cn/rayman-legends-retold/64921/lei-man-chuan-qi-zai-xu-ping-ce",
-   "summary": "经典再度起飞 《雷曼：传奇再叙》在保留原作优秀关卡设计与流畅操作的基础上，全面升级了画面表现，并加入全新关卡、音乐舞台和飞龙玩法。虽然新增剧情不够出彩，但丰富的玩法变化与出色的关卡设计，依然让这款经典平台跳跃游戏焕发新生。",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-27T04:12:18.000Z",
-   "heat": 40,
-   "factors": {
-    "recency": 39,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 34
-   },
-   "sources": [
-    {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/rayman-legends-retold/64921/lei-man-chuan-qi-zai-xu-ping-ce"
-    }
-   ],
-   "keywords": [
-    "雷曼",
-    "传奇",
-    "奇再",
-    "再叙",
-    "评测"
-   ]
-  },
-  {
-   "id": "t49",
-   "rank": 49,
-   "title": "Premier League: Manchester City put pressure on Arsenal in Boxing Day return",
-   "url": "https://www.france24.com/en/tv-shows/sports/20261227-premier-league-manchester-city-put-pressure-on-arsenal-in-boxing-day-return",
-   "summary": "For the grand return of England’s legendary December 26th matchday, the Premier League delivered a thrilling show, and Manchester City put pressure on league-leading Arsenal with a…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T11:11:36.000Z",
-   "heat": 38,
-   "factors": {
-    "recency": 50,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/sports/20261227-premier-league-manchester-city-put-pressure-on-arsenal-in-boxing-day-return"
-    }
-   ],
-   "keywords": [
-    "premier",
-    "league",
-    "manchester",
-    "city",
-    "put",
-    "pressure",
-    "arsenal",
-    "boxing"
-   ]
-  },
-  {
-   "id": "t50",
-   "rank": 50,
-   "title": "Bazar no more: Historic Paris department store BHV shuts for good",
-   "url": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-   "summary": "The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, will shut its doors…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T10:55:41.000Z",
-   "heat": 38,
-   "factors": {
-    "recency": 49,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good"
-    }
-   ],
-   "keywords": [
-    "bazar",
-    "more",
-    "historic",
-    "paris",
-    "department",
-    "store",
-    "bhv",
-    "shuts"
-   ]
-  },
-  {
-   "id": "t51",
-   "rank": 51,
-   "title": "Prague: Swimmers brave chilly Czech river for a traditional race",
-   "url": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
-   "summary": "Hundreds of people braved the chilly waters of Prague’s Vltava River on Saturday for an annual post-Christmas swimming race, marking its 80th edition. A total of 311 competitors, i…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2026-12-27T09:55:05.000Z",
-   "heat": 37,
-   "factors": {
-    "recency": 45,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race"
-    }
-   ],
-   "keywords": [
-    "prague",
-    "swimmers",
-    "brave",
-    "chilly",
-    "czech",
-    "river",
-    "for",
-    "traditional"
-   ]
-  },
-  {
    "id": "t52",
    "rank": 52,
+   "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC",
+   "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+   "summary": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark …",
+   "category": "game",
+   "lang": "en",
+   "publishedAt": "2026-12-27T14:30:58.000Z",
+   "heat": 34,
+   "factors": {
+    "recency": 55,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "gematsu",
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
+    }
+   ],
+   "keywords": [
+    "dark",
+    "fairy-tale",
+    "adventure",
+    "game",
+    "ever",
+    "fables",
+    "announced",
+    "for"
+   ]
+  },
+  {
+   "id": "t53",
+   "rank": 53,
    "title": "连送15天：Epic开启圣诞年末“喜加一”狂欢",
    "url": "https://www.gcores.com/articles/223780",
    "summary": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址： 【12月27日】 <《UNBEATABLE》> 【12月26日】 <《死亡循环》> 【12月25日】 <《星之海…",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-27T00:45:00.000Z",
-   "heat": 37,
+   "heat": 34,
    "factors": {
-    "recency": 32,
+    "recency": 24,
     "authority": 80,
     "coverage": 0,
     "signal": 30
@@ -1784,40 +1822,6 @@
    ]
   },
   {
-   "id": "t53",
-   "rank": 53,
-   "title": "IGN《怪镇奇旅》前瞻：来自《胡闹厨房》团队的双人合作新尝试",
-   "url": "https://www.ign.com.cn/stage-fright/64942/ignguai-zhen-qi-lu-qian-zhan-lai-zi-hu-nao-chu-fang-tuan-dui-de-shuang-ren-he-zuo-xin-chang-shi",
-   "summary": "疯狂的分屏体验",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-26T23:00:36.000Z",
-   "heat": 32,
-   "factors": {
-    "recency": 29,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 18
-   },
-   "sources": [
-    {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/stage-fright/64942/ignguai-zhen-qi-lu-qian-zhan-lai-zi-hu-nao-chu-fang-tuan-dui-de-shuang-ren-he-zuo-xin-chang-shi"
-    }
-   ],
-   "keywords": [
-    "ign",
-    "怪镇",
-    "镇奇",
-    "奇旅",
-    "前瞻",
-    "来自",
-    "胡闹",
-    "闹厨"
-   ]
-  },
-  {
    "id": "t54",
    "rank": 54,
    "title": "《逃离塔科夫》第二赛季“UNTAR”之手上线，《逃离塔科夫：竞技场》0.7.0跨年版本同步更新",
@@ -1826,9 +1830,9 @@
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-26T11:12:53.000Z",
-   "heat": 32,
+   "heat": 31,
    "factors": {
-    "recency": 16,
+    "recency": 13,
     "authority": 80,
     "coverage": 0,
     "signal": 34
@@ -1854,15 +1858,49 @@
   {
    "id": "t55",
    "rank": 55,
+   "title": "IGN《怪镇奇旅》前瞻：来自《胡闹厨房》团队的双人合作新尝试",
+   "url": "https://www.ign.com.cn/stage-fright/64942/ignguai-zhen-qi-lu-qian-zhan-lai-zi-hu-nao-chu-fang-tuan-dui-de-shuang-ren-he-zuo-xin-chang-shi",
+   "summary": "疯狂的分屏体验",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2026-12-26T23:00:36.000Z",
+   "heat": 30,
+   "factors": {
+    "recency": 22,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 18
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/stage-fright/64942/ignguai-zhen-qi-lu-qian-zhan-lai-zi-hu-nao-chu-fang-tuan-dui-de-shuang-ren-he-zuo-xin-chang-shi"
+    }
+   ],
+   "keywords": [
+    "ign",
+    "怪镇",
+    "镇奇",
+    "奇旅",
+    "前瞻",
+    "来自",
+    "胡闹",
+    "闹厨"
+   ]
+  },
+  {
+   "id": "t56",
+   "rank": 56,
    "title": "最后一期，核周报 12.26",
    "url": "https://www.gcores.com/radios/223718",
    "summary": "本期时间轴制作：西楼 本周要闻：《2026年中国游戏产业报告》发布；《命运：群星》将于27年2月22日停服；Team Cherry 官宣《空洞骑士：丝之歌》第二弹免费DLC「Steelslayer」；Xbox 与 Skydance 扩大合作，《光环》电影与《魔兽争霸》剧集宣布；《塞尔达传说》真人电影首支预告公开；白金工作室宣布Project G.G.开发暂停…",
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-26T15:00:00.000Z",
-   "heat": 31,
+   "heat": 29,
    "factors": {
-    "recency": 19,
+    "recency": 15,
     "authority": 80,
     "coverage": 0,
     "signal": 22
@@ -1884,40 +1922,6 @@
    ]
   },
   {
-   "id": "t56",
-   "rank": 56,
-   "title": "IGN《巫师 4》开发者访谈：君主、怪物与变质的牛奶",
-   "url": "https://www.ign.com.cn/the-witcher-4-polaris/64931/ignwu-shi-4-kai-fa-zhe-fang-tan-jun-zhu-guai-wu-yu-bian-zhi-de-niu-nai",
-   "summary": "我们从这款史诗RPG的最新预告中了解到的一切",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2026-12-25T23:03:37.000Z",
-   "heat": 28,
-   "factors": {
-    "recency": 10,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "ign-cn",
-     "name": "IGN 中国",
-     "url": "https://www.ign.com.cn/the-witcher-4-polaris/64931/ignwu-shi-4-kai-fa-zhe-fang-tan-jun-zhu-guai-wu-yu-bian-zhi-de-niu-nai"
-    }
-   ],
-   "keywords": [
-    "ign",
-    "巫师",
-    "开发",
-    "发者",
-    "者访",
-    "访谈",
-    "君主",
-    "怪物"
-   ]
-  },
-  {
    "id": "t57",
    "rank": 57,
    "title": "为什么没人做这些神作的重制版？【视频播客 音频版】",
@@ -1926,9 +1930,9 @@
    "category": "game",
    "lang": "zh",
    "publishedAt": "2026-12-26T04:00:00.000Z",
-   "heat": 27,
+   "heat": 26,
    "factors": {
-    "recency": 12,
+    "recency": 10,
     "authority": 80,
     "coverage": 0,
     "signal": 14
@@ -1960,9 +1964,9 @@
    "category": "game",
    "lang": "en",
    "publishedAt": "2026-12-26T16:00:21.000Z",
-   "heat": 22,
+   "heat": 20,
    "factors": {
-    "recency": 20,
+    "recency": 16,
     "authority": 60,
     "coverage": 0,
     "signal": 0
@@ -1994,9 +1998,9 @@
    "category": "game",
    "lang": "en",
    "publishedAt": "2026-12-26T01:27:49.000Z",
-   "heat": 21,
+   "heat": 20,
    "factors": {
-    "recency": 11,
+    "recency": 9,
     "authority": 60,
     "coverage": 0,
     "signal": 12
@@ -2026,9 +2030,9 @@
    "category": "game",
    "lang": "en",
    "publishedAt": "2026-12-26T04:29:04.000Z",
-   "heat": 19,
+   "heat": 18,
    "factors": {
-    "recency": 12,
+    "recency": 10,
     "authority": 60,
     "coverage": 0,
     "signal": 0
@@ -2054,116 +2058,116 @@
  ],
  "flashes": [
   {
-   "id": "t26",
+   "id": "t29",
+   "title": "Trump says he won't sign chips export control bill but it will become law without him",
+   "url": "https://www.koreatimes.co.kr/world/20261228/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him?utm_source=rss",
+   "category": "world",
+   "source": "Korea Times",
+   "publishedAt": "2026-12-27T23:42:03.000Z"
+  },
+  {
+   "id": "t9",
+   "title": "仅需 4 小时 08 分：今起京沪高铁可“一站直达”，1318 公里中途不停",
+   "url": "https://www.ithome.com/1/048/276.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-27T23:37:16.000Z"
+  },
+  {
+   "id": "t13",
+   "title": "今明天北京以晴为主气温有所回升 后天西部北部将迎弱降雪",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755726.shtml",
+   "category": "china",
+   "source": "中国新闻网",
+   "publishedAt": "2026-12-27T23:35:35.000Z"
+  },
+  {
+   "id": "t3",
+   "title": "IT早报 1228：华为何刚透露鸿蒙 HarmonyOS 出海已在布局；比亚迪发布天神之眼 C 城市领航（视觉版）；华为鸿蒙 PC 开放侧载...",
+   "url": "https://www.ithome.com/1/048/275.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-27T23:32:40.000Z"
+  },
+  {
+   "id": "t2",
+   "title": "年度词语、流行语陆续公布——触动你的2026记忆了吗？",
+   "url": "https://www.chinanews.com.cn/life/2026/12-28/10755725.shtml",
+   "category": "china",
+   "source": "中国新闻网",
+   "publishedAt": "2026-12-27T23:32:27.000Z"
+  },
+  {
+   "id": "t10",
+   "title": "“碎片化睡眠”正在悄悄伤害身体 教你几招拥有好睡眠",
+   "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755724.shtml",
+   "category": "china",
+   "source": "中国新闻网",
+   "publishedAt": "2026-12-27T23:31:45.000Z"
+  },
+  {
+   "id": "t4",
+   "title": "中国日均词元调用量超1200万亿",
+   "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755723.shtml",
+   "category": "china",
+   "source": "中国新闻网",
+   "publishedAt": "2026-12-27T23:29:17.000Z"
+  },
+  {
+   "id": "t21",
+   "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
+   "url": "https://www.ithome.com/1/048/274.htm",
+   "category": "tech",
+   "source": "IT之家",
+   "publishedAt": "2026-12-27T23:25:07.000Z"
+  },
+  {
+   "id": "t28",
+   "title": "北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌",
+   "url": "https://www.tmtpost.com/8254620.html",
+   "category": "tech",
+   "source": "钛媒体",
+   "publishedAt": "2026-12-27T23:20:00.000Z"
+  },
+  {
+   "id": "t17",
+   "title": "主创谈《霍格沃茨之遗》对剧版《哈利·波特》的影响",
+   "url": "https://www.ign.com.cn/harry-potter-the-series/64945/zhu-chuang-tan-huo-ge-wo-ci-zhi-yi-dui-ju-ban-ha-li-bo-te-de-ying-xiang",
+   "category": "game",
+   "source": "IGN 中国",
+   "publishedAt": "2026-12-27T23:01:19.000Z"
+  },
+  {
+   "id": "t25",
+   "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+   "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+   "category": "world",
+   "source": "France 24",
+   "publishedAt": "2026-12-27T22:38:00.000Z"
+  },
+  {
+   "id": "t30",
+   "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+   "category": "world",
+   "source": "France 24",
+   "publishedAt": "2026-12-27T21:11:34.000Z"
+  },
+  {
+   "id": "t33",
+   "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+   "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+   "category": "world",
+   "source": "France 24",
+   "publishedAt": "2026-12-27T20:41:01.000Z"
+  },
+  {
+   "id": "t42",
    "title": "Bringer ‘Mobile Tech Alpha’ for Android set for January 2027",
    "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
    "category": "game",
    "source": "Gematsu",
    "publishedAt": "2026-12-27T16:38:43.000Z"
-  },
-  {
-   "id": "t8",
-   "title": "喀麦隆首都发生踩踏事件致21死31伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
-   "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-27T16:12:57.000Z"
-  },
-  {
-   "id": "t9",
-   "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米",
-   "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755711.shtml",
-   "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-27T16:10:41.000Z"
-  },
-  {
-   "id": "t2",
-   "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
-   "url": "https://www.ithome.com/1/048/266.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-27T16:05:26.000Z"
-  },
-  {
-   "id": "t17",
-   "title": "Hasina faces arrest threat from Bangladeshi government",
-   "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-   "category": "world",
-   "source": "France 24",
-   "publishedAt": "2026-12-27T15:59:07.000Z"
-  },
-  {
-   "id": "t19",
-   "title": "今冬中国北方首船智利进口车厘子抵达天津港",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
-   "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-27T15:56:04.000Z"
-  },
-  {
-   "id": "t20",
-   "title": "AI跑得快，影视业不必慌",
-   "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
-   "category": "china",
-   "source": "中国新闻网",
-   "publishedAt": "2026-12-27T15:53:00.000Z"
-  },
-  {
-   "id": "t21",
-   "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
-   "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-   "category": "world",
-   "source": "France 24",
-   "publishedAt": "2026-12-27T15:41:04.000Z"
-  },
-  {
-   "id": "t1",
-   "title": "九号电动 N3 90 闪骑发布：2.3kW 高性能电机 + 最高车速 65km/h，首发 4299 元起",
-   "url": "https://www.ithome.com/1/048/265.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-27T15:20:47.000Z"
-  },
-  {
-   "id": "t3",
-   "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
-   "url": "https://www.ithome.com/1/048/264.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-27T15:20:24.000Z"
-  },
-  {
-   "id": "t23",
-   "title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数",
-   "url": "https://www.ithome.com/1/048/261.htm",
-   "category": "tech",
-   "source": "IT之家",
-   "publishedAt": "2026-12-27T15:01:45.000Z"
-  },
-  {
-   "id": "t7",
-   "title": "路边的野果怎么吃？听螳螂老师讲讲“野果子”",
-   "url": "https://www.gcores.com/radios/223719",
-   "category": "game",
-   "source": "机核 GCORES",
-   "publishedAt": "2026-12-27T15:00:00.000Z"
-  },
-  {
-   "id": "t44",
-   "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC",
-   "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "category": "game",
-   "source": "Gematsu",
-   "publishedAt": "2026-12-27T14:30:58.000Z"
-  },
-  {
-   "id": "t34",
-   "title": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
-   "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
-   "category": "world",
-   "source": "France 24",
-   "publishedAt": "2026-12-27T14:23:39.000Z"
   }
  ],
  "sourceStatus": [
@@ -2174,7 +2178,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 773,
+   "ms": 1725,
    "error": null
   },
   {
@@ -2184,7 +2188,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 742,
+   "ms": 1473,
    "error": null
   },
   {
@@ -2194,7 +2198,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 1384,
+   "ms": 2082,
    "error": null
   },
   {
@@ -2204,7 +2208,7 @@
    "lang": "zh",
    "ok": true,
    "count": 30,
-   "ms": 725,
+   "ms": 1473,
    "error": null
   },
   {
@@ -2214,7 +2218,7 @@
    "lang": "en",
    "ok": true,
    "count": 24,
-   "ms": 798,
+   "ms": 1463,
    "error": null
   },
   {
@@ -2224,7 +2228,7 @@
    "lang": "en",
    "ok": false,
    "count": 0,
-   "ms": 717,
+   "ms": 679,
    "error": "HTTP 403"
   },
   {
@@ -2232,10 +2236,10 @@
    "name": "Korea Times",
    "category": "world",
    "lang": "en",
-   "ok": false,
-   "count": 0,
-   "ms": 683,
-   "error": "窗口期内无内容"
+   "ok": true,
+   "count": 1,
+   "ms": 762,
+   "error": null
   },
   {
    "id": "ithome",
@@ -2244,7 +2248,7 @@
    "lang": "zh",
    "ok": true,
    "count": 60,
-   "ms": 474,
+   "ms": 592,
    "error": null
   },
   {
@@ -2254,7 +2258,7 @@
    "lang": "zh",
    "ok": true,
    "count": 2,
-   "ms": 1033,
+   "ms": 1263,
    "error": null
   },
   {
@@ -2264,7 +2268,7 @@
    "lang": "zh",
    "ok": false,
    "count": 0,
-   "ms": 1396,
+   "ms": 1542,
    "error": "HTTP 403"
   },
   {
@@ -2274,7 +2278,7 @@
    "lang": "zh",
    "ok": true,
    "count": 19,
-   "ms": 2223,
+   "ms": 2435,
    "error": null
   },
   {
@@ -2284,7 +2288,7 @@
    "lang": "en",
    "ok": false,
    "count": 0,
-   "ms": 100,
+   "ms": 105,
    "error": "窗口期内无内容"
   },
   {
@@ -2294,7 +2298,7 @@
    "lang": "zh",
    "ok": true,
    "count": 6,
-   "ms": 1215,
+   "ms": 1178,
    "error": null
   },
   {
@@ -2304,7 +2308,7 @@
    "lang": "zh",
    "ok": true,
    "count": 4,
-   "ms": 946,
+   "ms": 1501,
    "error": null
   },
   {
@@ -2314,7 +2318,7 @@
    "lang": "en",
    "ok": false,
    "count": 0,
-   "ms": 144,
+   "ms": 132,
    "error": "窗口期内无内容"
   },
   {
@@ -2324,7 +2328,7 @@
    "lang": "en",
    "ok": true,
    "count": 5,
-   "ms": 258,
+   "ms": 245,
    "error": null
   }
  ]
