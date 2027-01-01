@@ -1,10 +1,10 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-01T18:06:14+00:00",
+ "generatedAt": "2027-01-01T23:29:01+00:00",
  "stats": {
   "total": 60,
   "sources": 16,
-  "sourcesOk": 16,
+  "sourcesOk": 15,
   "categories": {
    "china": 15,
    "world": 15,
@@ -17,15 +17,705 @@
   {
    "id": "t1",
    "rank": 1,
-   "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-   "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
-   "summary": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2027-01-01T18:02:14.000Z",
-   "heat": 56,
+   "title": "美媒称美以对伊朗境内多个目标发动了袭击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758803.shtml",
+   "summary": "新华社快讯：据美国阿克西奥斯新闻网站1月1日报道，美国和以色列官员称，美以军队当天对伊朗境内多个目标发动了袭击。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:57:28.000Z",
+   "heat": 65,
+   "factors": {
+    "recency": 94,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758803.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15513905.html"
+    }
+   ],
+   "keywords": [
+    "美媒",
+    "媒称",
+    "称美",
+    "美以",
+    "以对",
+    "对伊",
+    "伊朗",
+    "朗境"
+   ]
+  },
+  {
+   "id": "t2",
+   "rank": 2,
+   "title": "伊朗首都德黑兰传出爆炸声",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml",
+   "summary": "新华社快讯：新华社记者2日凌晨在伊朗首都德黑兰听见爆炸声。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:54:27.000Z",
+   "heat": 65,
+   "factors": {
+    "recency": 93,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15513893.html"
+    }
+   ],
+   "keywords": [
+    "伊朗",
+    "朗首",
+    "首都",
+    "都德",
+    "德黑",
+    "黑兰",
+    "兰传",
+    "传出"
+   ]
+  },
+  {
+   "id": "t3",
+   "rank": 3,
+   "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml",
+   "summary": "央视记者当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。(央视记者 许弢)",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:49:47.000Z",
+   "heat": 65,
+   "factors": {
+    "recency": 93,
+    "authority": 80,
+    "coverage": 57,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml"
+    },
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15513883.html"
+    }
+   ],
+   "keywords": [
+    "消息",
+    "息人",
+    "人士",
+    "士称",
+    "称特",
+    "特朗",
+    "朗普",
+    "普下"
+   ]
+  },
+  {
+   "id": "t4",
+   "rank": 4,
+   "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
+   "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
+   "summary": "作为新版医保目录最受关注的创新疗法之一——CAR#8209;T，也就是嵌合抗原受体T细胞治疗药品也首次被纳入国家基本医保。昨天，多名接受治疗的患者拿到了CAR-T医保治疗“账单”，曾经百万元级的“天价抗癌药”实现临床可及。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T23:09:43.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 96,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml"
+    }
+   ],
+   "keywords": [
+    "百万",
+    "万抗",
+    "抗癌",
+    "癌针",
+    "有了",
+    "了医",
+    "医保",
+    "保报"
+   ]
+  },
+  {
+   "id": "t5",
+   "rank": 5,
+   "title": "广西来宾一男子参加丧事伤人致死后潜逃，警方通报：嫌犯已投案",
+   "url": "https://www.jiemian.com/article/15513907.html",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:59:40.000Z",
+   "heat": 59,
+   "factors": {
+    "recency": 94,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 36
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15513907.html"
+    }
+   ],
+   "keywords": [
+    "广西",
+    "西来",
+    "来宾",
+    "宾一",
+    "一男",
+    "男子",
+    "子参",
+    "参加"
+   ]
+  },
+  {
+   "id": "t6",
+   "rank": 6,
+   "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
+   "summary": "中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T23:01:04.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 95,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml"
+    }
+   ],
+   "keywords": [
+    "美国",
+    "国纽",
+    "纽约",
+    "约曼",
+    "曼哈",
+    "哈顿",
+    "顿一",
+    "一货"
+   ]
+  },
+  {
+   "id": "t7",
+   "rank": 7,
+   "title": "《塞尔达传说》真人电影首支预告解析：林克还是哑巴吗？加侬多夫成队友了？",
+   "url": "https://www.ign.com.cn/the-legend-of-zelda-3/64994/sai-er-da-chuan-shuo-zhen-ren-dian-ying-shou-zhi-yu-gao-jie-xi-lin-ke-huan-shi-ya-ba-ma-jia-nong-duo",
+   "summary": "梳理预告片中的角色、设定和地点",
+   "category": "game",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T23:00:23.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 97,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ign-cn",
+     "name": "IGN 中国",
+     "url": "https://www.ign.com.cn/the-legend-of-zelda-3/64994/sai-er-da-chuan-shuo-zhen-ren-dian-ying-shou-zhi-yu-gao-jie-xi-lin-ke-huan-shi-ya-ba-ma-jia-nong-duo"
+    }
+   ],
+   "keywords": [
+    "塞尔",
+    "尔达",
+    "达传",
+    "传说",
+    "真人",
+    "人电",
+    "电影",
+    "影首"
+   ]
+  },
+  {
+   "id": "t8",
+   "rank": 8,
+   "title": "法国遭遇冬季风暴袭击 导致交通受阻40万户家庭停电",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758795.shtml",
+   "summary": "中新社巴黎1月1日电 (记者 李洋)冬季风暴“埃里克”当地时间1日袭击法国，导致多个地区交通受阻，民众的元旦假期出行受到干扰。风暴还造成全法40万户家庭停电。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:59:54.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 94,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758795.shtml"
+    }
+   ],
+   "keywords": [
+    "法国",
+    "国遭",
+    "遭遇",
+    "遇冬",
+    "冬季",
+    "季风",
+    "风暴",
+    "暴袭"
+   ]
+  },
+  {
+   "id": "t9",
+   "rank": 9,
+   "title": "印尼中苏拉威西省洪灾致5人遇难 约12人失踪",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758794.shtml",
+   "summary": "中新社雅加达1月1日电 (记者 李志全)印度尼西亚中苏拉威西省帕里吉莫乌通县发生洪灾。截至1月1日，灾害已造成5人遇难，约12人失踪。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:59:28.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 94,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758794.shtml"
+    }
+   ],
+   "keywords": [
+    "印尼",
+    "尼中",
+    "中苏",
+    "苏拉",
+    "拉威",
+    "威西",
+    "西省",
+    "省洪"
+   ]
+  },
+  {
+   "id": "t10",
+   "rank": 10,
+   "title": "2027伦敦元旦大巡游举行 华社方阵展亮眼风景",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758796.shtml",
+   "summary": "中新社伦敦1月1日电 (记者 欧阳开宇)2027年元旦，伦敦市中心锣鼓喧天，一年一度的伦敦元旦大巡游热闹上演，以多彩演出共迎新年。伦敦华埠商会组织的华人方阵亮相巡游队伍，这也是商会连续第十年参与这项城市盛事。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:58:56.000Z",
+   "heat": 58,
+   "factors": {
+    "recency": 94,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758796.shtml"
+    }
+   ],
+   "keywords": [
+    "2027",
+    "伦敦",
+    "敦元",
+    "元旦",
+    "旦大",
+    "大巡",
+    "巡游",
+    "游举"
+   ]
+  },
+  {
+   "id": "t11",
+   "rank": 11,
+   "title": "消息称以色列试图刺杀伊朗最高领袖",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
+   "summary": "当地时间2日凌晨，据以色列12频道援引消息人士报道，以色列试图刺杀伊朗最高领袖穆杰塔巴·哈梅内伊。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T23:26:12.000Z",
+   "heat": 57,
    "factors": {
     "recency": 99,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml"
+    }
+   ],
+   "keywords": [
+    "消息",
+    "息称",
+    "称以",
+    "以色",
+    "色列",
+    "列试",
+    "试图",
+    "图刺"
+   ]
+  },
+  {
+   "id": "t12",
+   "rank": 12,
+   "title": "1月2日新闻早报",
+   "url": "https://www.chinanews.com.cn/iframe/2027/01-02/10758806.shtml",
+   "summary": "",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T23:13:21.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 12
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/iframe/2027/01-02/10758806.shtml"
+    }
+   ],
+   "keywords": [
+    "日新",
+    "新闻",
+    "闻早",
+    "早报"
+   ]
+  },
+  {
+   "id": "t13",
+   "rank": 13,
+   "title": "运营超 17 年，NCSoft 经典游戏《永恒之塔》北美服将于 1 月 19 日停运",
+   "url": "https://www.ithome.com/1/050/847.htm",
+   "summary": "IT之家 1 月 2 日消息，游戏发行商 NCSoft 宣布，将于 1 月 19 日关闭 MMORPG《永恒之塔（Aion）》北美服务器，欧洲及韩国服务器仍将运营。 公开信息显示，《永恒之塔》是一款采用 CryEngine 引擎开发的大型多人在线角色扮演游戏，最早于 2008 年 11 月在韩国推出，随后于 2009 年 9 月同步登陆北美和欧洲市场，如今已…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T23:00:31.000Z",
+   "heat": 57,
+   "factors": {
+    "recency": 96,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/050/847.htm"
+    }
+   ],
+   "keywords": [
+    "ncsoft",
+    "运营",
+    "营超",
+    "经典",
+    "典游",
+    "游戏",
+    "永恒",
+    "恒之"
+   ]
+  },
+  {
+   "id": "t14",
+   "rank": 14,
+   "title": "伊朗武装部队已向敌方目标发射导弹",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
+   "summary": "当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。(总台记者 李健南)",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T23:15:01.000Z",
+   "heat": 56,
+   "factors": {
+    "recency": 97,
+    "authority": 80,
+    "coverage": 0,
+    "signal": 10
+   },
+   "sources": [
+    {
+     "id": "chinanews",
+     "name": "中国新闻网",
+     "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml"
+    }
+   ],
+   "keywords": [
+    "伊朗",
+    "朗武",
+    "武装",
+    "装部",
+    "部队",
+    "队已",
+    "已向",
+    "向敌"
+   ]
+  },
+  {
+   "id": "t15",
+   "rank": 15,
+   "title": "青海海南州兴海县发生4.2级地震，震源深度10千米",
+   "url": "https://www.jiemian.com/article/15513878.html",
+   "summary": "中国地震台网正式测定：01月02日05时47分在青海海南州兴海县（北纬35.35度，东经99.51度）发生4.2级地震，震源深度10千米。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:49:14.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 93,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15513878.html"
+    }
+   ],
+   "keywords": [
+    "4.2",
+    "青海",
+    "海海",
+    "海南",
+    "南州",
+    "州兴",
+    "兴海",
+    "海县"
+   ]
+  },
+  {
+   "id": "t16",
+   "rank": 16,
+   "title": "台湾宜兰县海域发生4.0级地震，震源深度52千米",
+   "url": "https://www.jiemian.com/article/15513865.html",
+   "summary": "中国地震台网正式测定：01月02日04时49分在台湾宜兰县海域（北纬24.18度，东经122.65度）发生4.0级地震，震源深度52千米。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:49:08.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 93,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15513865.html"
+    }
+   ],
+   "keywords": [
+    "4.0",
+    "台湾",
+    "湾宜",
+    "宜兰",
+    "兰县",
+    "县海",
+    "海域",
+    "域发"
+   ]
+  },
+  {
+   "id": "t17",
+   "rank": 17,
+   "title": "新疆阿克苏地区沙雅县发生3.2级地震，震源深度16千米",
+   "url": "https://www.jiemian.com/article/15513850.html",
+   "summary": "中国地震台网正式测定：01月02日03时43分在新疆阿克苏地区沙雅县（北纬41.09度，东经83.60度）发生3.2级地震，震源深度16千米。",
+   "category": "china",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:48:51.000Z",
+   "heat": 55,
+   "factors": {
+    "recency": 92,
+    "authority": 70,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "jiemian",
+     "name": "界面新闻",
+     "url": "https://www.jiemian.com/article/15513850.html"
+    }
+   ],
+   "keywords": [
+    "3.2",
+    "新疆",
+    "疆阿",
+    "阿克",
+    "克苏",
+    "苏地",
+    "地区",
+    "区沙"
+   ]
+  },
+  {
+   "id": "t18",
+   "rank": 18,
+   "title": "玛莎拉蒂在迪拜推出全球首个品牌私人住宅岛：融入经典赛车设计元素，出入全靠专属游艇",
+   "url": "https://www.ithome.com/1/050/848.htm",
+   "summary": "IT之家 1 月 2 日消息，据外媒 Autoevolution 今日报道，玛莎拉蒂与高端房地产开发商 Samana Collecta 合作，在迪拜推出全球首个以品牌为核心打造的私人岛屿住宅项目 Maserati Island。该岛位于迪拜 The World Islands 群岛中的 Spain Island，岛上禁止汽车通行，住户需要乘坐专属豪华游艇往返…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T23:09:44.000Z",
+   "heat": 53,
+   "factors": {
+    "recency": 98,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/050/848.htm"
+    }
+   ],
+   "keywords": [
+    "玛莎",
+    "莎拉",
+    "拉蒂",
+    "蒂在",
+    "在迪",
+    "迪拜",
+    "拜推",
+    "推出"
+   ]
+  },
+  {
+   "id": "t19",
+   "rank": 19,
+   "title": "三星安卓笔记本来了：桌面版 One UI 设计图曝光，任务栏集成快捷功能、手机内容跨平台流转",
+   "url": "https://www.ithome.com/1/050/846.htm",
+   "summary": "IT之家 1 月 2 日消息，外媒 SammyGuru 昨日（1 月 1 日）发文，透露三星正开发代号为 Origin 的 Android 笔记本电脑，并曝光了相应产品的界面设计图，揭示了三星 One UI 在大屏桌面平台上的效果。 从界面设计来看，三星 OneUI 桌面平台任务栏集成了应用搜索、应用启动器、固定应用及最近使用的应用，这种交互方式暗示该机可能…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T22:49:40.000Z",
+   "heat": 52,
+   "factors": {
+    "recency": 95,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/050/846.htm"
+    }
+   ],
+   "keywords": [
+    "one",
+    "三星",
+    "星安",
+    "安卓",
+    "卓笔",
+    "笔记",
+    "记本",
+    "本来"
+   ]
+  },
+  {
+   "id": "t20",
+   "rank": 20,
+   "title": "20 injured in New Year's Eve fireworks blast in France",
+   "url": "https://www.koreatimes.co.kr/world/20270102/20-injured-in-new-years-eve-fireworks-blast-in-france?utm_source=rss",
+   "summary": "PARIS — Twenty people were injured in an explosion as New Year's Eve fireworks were being set off in a small town north of Paris, local authorities said. Six people were seriously…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2027-01-01T23:27:03.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 100,
+    "authority": 60,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "koreatimes",
+     "name": "Korea Times",
+     "url": "https://www.koreatimes.co.kr/world/20270102/20-injured-in-new-years-eve-fireworks-blast-in-france?utm_source=rss"
+    }
+   ],
+   "keywords": [
+    "injured",
+    "new",
+    "year's",
+    "eve",
+    "fireworks",
+    "blast",
+    "france"
+   ]
+  },
+  {
+   "id": "t21",
+   "rank": 21,
+   "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+   "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+   "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2027-01-01T21:31:53.000Z",
+   "heat": 50,
+   "factors": {
+    "recency": 83,
     "authority": 85,
     "coverage": 0,
     "signal": 0
@@ -34,169 +724,31 @@
     {
      "id": "france24",
      "name": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
     }
    ],
    "keywords": [
-    "least",
-    "dead",
-    "indian",
-    "kashmir",
-    "after",
-    "himalayan",
-    "avalanche",
-    "goes"
+    "congo",
+    "and",
+    "rebel",
+    "alliance",
+    "agree",
+    "month-long",
+    "ceasefire"
    ]
   },
   {
-   "id": "t2",
-   "rank": 2,
-   "title": "抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中",
-   "url": "https://www.ithome.com/1/050/837.htm",
-   "summary": "IT之家 1 月 1 日消息，距离正式发售还有半个月，如龙工作室新作《异于天堂》（STRANGER THAN HEAVEN）实体版已出现偷跑案例，有玩家称自己已经拿到游戏光盘并开始游玩。 居住在法国北部的玩家 CaptainCookWW 于 2026 年 12 月 31 日在 X 上发帖称，他已经提前拿到了《异于天堂》的 PS5 实体版，并成功玩上了游戏。…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T14:46:09.000Z",
-   "heat": 56,
-   "factors": {
-    "recency": 77,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 46
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/837.htm"
-    }
-   ],
-   "keywords": [
-    "99.99",
-    "抢先",
-    "先全",
-    "全球",
-    "的人",
-    "距发",
-    "发售",
-    "售还"
-   ]
-  },
-  {
-   "id": "t3",
-   "rank": 3,
-   "title": "《哈利·波特》新剧观后闲聊，核市奇谭Vol.133",
-   "url": "https://www.gcores.com/radios/224007",
-   "summary": "本期时间轴制作：老斧子 本期我们聊了《哈利·波特》新剧的观后感（有前两集剧情剧透），以及自己印象深刻的改编作品！最后也推荐了最近看的其他作品。祝大家新年快乐！",
-   "category": "game",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T15:00:00.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 81,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 30
-   },
-   "sources": [
-    {
-     "id": "gcores",
-     "name": "机核 GCORES",
-     "url": "https://www.gcores.com/radios/224007"
-    }
-   ],
-   "keywords": [
-    "vol.133",
-    "哈利",
-    "波特",
-    "新剧",
-    "剧观",
-    "观后",
-    "后闲",
-    "闲聊"
-   ]
-  },
-  {
-   "id": "t4",
-   "rank": 4,
-   "title": "2027年1月全国自然灾害风险形势发布 部分地区雪灾风险高",
-   "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758687.shtml",
-   "summary": "中新网1月1日电 据应急管理部微信公众号消息，近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T11:02:24.000Z",
-   "heat": 55,
-   "factors": {
-    "recency": 45,
-    "authority": 75,
-    "coverage": 57,
-    "signal": 48
-   },
-   "sources": [
-    {
-     "id": "chinanews-china",
-     "name": "中新网·国内",
-     "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758687.shtml"
-    },
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15513716.html"
-    }
-   ],
-   "keywords": [
-    "2027",
-    "月全",
-    "全国",
-    "国自",
-    "自然",
-    "然灾",
-    "灾害",
-    "害风"
-   ]
-  },
-  {
-   "id": "t5",
-   "rank": 5,
-   "title": "Uk enforces \"smoke-free generation\" law",
-   "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-   "summary": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2027-01-01T16:48:56.000Z",
-   "heat": 54,
-   "factors": {
-    "recency": 89,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 8
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law"
-    }
-   ],
-   "keywords": [
-    "enforces",
-    "smoke-free",
-    "generation",
-    "law"
-   ]
-  },
-  {
-   "id": "t6",
-   "rank": 6,
+   "id": "t22",
+   "rank": 22,
    "title": "全球冠军：比亚迪汽车 2026 年销售超 460 万辆创历史新高，海外年销量首次突破 180 万辆同比增长 76.5%",
    "url": "https://www.ithome.com/1/050/791.htm",
    "summary": "IT之家 1 月 1 日消息，比亚迪集团品牌及公关处总经理李云飞刚刚宣布，比亚迪 2026 年全年销售 4605774 辆同比增长 0.073%，其中乘用车销售 4531885 辆，乘用车及皮卡海外销售 1852552 辆同比增长 76.5%，比亚迪蝉联“中国的冠军，世界的冠军”。 具体来看，比亚迪 12 月销售 483860 辆，同比增长 15.1%，其中…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2027-01-01T09:17:28.000Z",
-   "heat": 54,
+   "heat": 48,
    "factors": {
-    "recency": 51,
+    "recency": 35,
     "authority": 75,
     "coverage": 0,
     "signal": 78
@@ -220,225 +772,119 @@
    ]
   },
   {
-   "id": "t7",
-   "rank": 7,
-   "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
-   "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
-   "summary": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。",
-   "category": "china",
+   "id": "t23",
+   "rank": 23,
+   "title": "《哈利·波特》新剧观后闲聊，核市奇谭Vol.133",
+   "url": "https://www.gcores.com/radios/224007",
+   "summary": "本期时间轴制作：老斧子 本期我们聊了《哈利·波特》新剧的观后感（有前两集剧情剧透），以及自己印象深刻的改编作品！最后也推荐了最近看的其他作品。祝大家新年快乐！",
+   "category": "game",
    "lang": "zh",
-   "publishedAt": "2027-01-01T15:48:13.000Z",
-   "heat": 53,
+   "publishedAt": "2027-01-01T15:00:00.000Z",
+   "heat": 46,
    "factors": {
-    "recency": 77,
+    "recency": 57,
     "authority": 80,
     "coverage": 0,
-    "signal": 26
+    "signal": 30
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml"
+     "id": "gcores",
+     "name": "机核 GCORES",
+     "url": "https://www.gcores.com/radios/224007"
     }
    ],
    "keywords": [
-    "2027",
-    "最大",
-    "大回",
-    "回撤",
-    "撤约",
-    "年金",
-    "金价",
-    "价怎"
+    "vol.133",
+    "哈利",
+    "波特",
+    "新剧",
+    "剧观",
+    "观后",
+    "后闲",
+    "闲聊"
    ]
   },
   {
-   "id": "t8",
-   "rank": 8,
-   "title": "两名中国游客在尼泊尔费瓦湖落水 一人遇难",
-   "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758778.shtml",
-   "summary": "中新社加德满都1月1日电 (记者 崔楠)中国驻尼泊尔大使馆1月1日向中新社记者证实，当天凌晨5时许，两名中国游客在尼泊尔博克拉费瓦湖自行划船返回酒店途中不慎落水，其中一人遇难。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:41:43.000Z",
-   "heat": 53,
-   "factors": {
-    "recency": 60,
-    "authority": 80,
-    "coverage": 57,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758778.shtml"
-    },
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15513823.html"
-    }
-   ],
-   "keywords": [
-    "两名",
-    "名中",
-    "中国",
-    "国游",
-    "游客",
-    "客在",
-    "在尼",
-    "尼泊"
-   ]
-  },
-  {
-   "id": "t9",
-   "rank": 9,
-   "title": "Russia, Ukraine accuse each other of ceasefire violations",
-   "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-   "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six ci…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2027-01-01T16:50:24.000Z",
-   "heat": 52,
-   "factors": {
-    "recency": 89,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"
-    }
-   ],
-   "keywords": [
-    "russia",
-    "ukraine",
-    "accuse",
-    "each",
-    "other",
-    "ceasefire",
-    "violations"
-   ]
-  },
-  {
-   "id": "t10",
-   "rank": 10,
-   "title": "Macron delivers his final New Year's address ahead of departure this spring",
-   "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-   "summary": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2027-01-01T16:41:20.000Z",
-   "heat": 52,
-   "factors": {
-    "recency": 88,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring"
-    }
-   ],
-   "keywords": [
-    "macron",
-    "delivers",
-    "his",
-    "final",
-    "new",
-    "year's",
-    "address",
-    "ahead"
-   ]
-  },
-  {
-   "id": "t11",
-   "rank": 11,
-   "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
-   "url": "https://www.ithome.com/1/050/843.htm",
-   "summary": "IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。 ▲ 奕境汽车品牌总经理曾清林据其微博内容，他认为 L3 标准让智驾能力的评价不再只依赖企业自己的讲述、一段视频或某个特定场景下…",
+   "id": "t24",
+   "rank": 24,
+   "title": "抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中",
+   "url": "https://www.ithome.com/1/050/837.htm",
+   "summary": "IT之家 1 月 1 日消息，距离正式发售还有半个月，如龙工作室新作《异于天堂》（STRANGER THAN HEAVEN）实体版已出现偷跑案例，有玩家称自己已经拿到游戏光盘并开始游玩。 居住在法国北部的玩家 CaptainCookWW 于 2026 年 12 月 31 日在 X 上发帖称，他已经提前拿到了《异于天堂》的 PS5 实体版，并成功玩上了游戏。…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2027-01-01T15:34:59.000Z",
-   "heat": 52,
+   "publishedAt": "2027-01-01T14:46:09.000Z",
+   "heat": 46,
    "factors": {
-    "recency": 82,
+    "recency": 51,
     "authority": 75,
     "coverage": 0,
-    "signal": 20
+    "signal": 46
    },
    "sources": [
     {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/843.htm"
+     "url": "https://www.ithome.com/1/050/837.htm"
     }
    ],
    "keywords": [
-    "奕境",
-    "境总",
-    "总经",
-    "经理",
-    "理曾",
-    "曾清",
-    "清林",
-    "林谈"
+    "99.99",
+    "抢先",
+    "先全",
+    "全球",
+    "的人",
+    "距发",
+    "发售",
+    "售还"
    ]
   },
   {
-   "id": "t12",
-   "rank": 12,
-   "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
-   "url": "https://www.ithome.com/1/050/840.htm",
-   "summary": "IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。他估算，能够处…",
+   "id": "t25",
+   "rank": 25,
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
    "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T15:15:51.000Z",
-   "heat": 52,
+   "lang": "en",
+   "publishedAt": "2027-01-01T19:01:50.000Z",
+   "heat": 44,
    "factors": {
-    "recency": 80,
+    "recency": 71,
     "authority": 75,
     "coverage": 0,
-    "signal": 22
+    "signal": 0
    },
    "sources": [
     {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/840.htm"
+     "id": "arstechnica",
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
     }
    ],
    "keywords": [
-    "辅助",
-    "助攻",
-    "攻击",
-    "个月",
-    "月增",
-    "网安",
-    "安团",
-    "团队"
+    "exotic",
+    "quantum",
+    "vortexes",
+    "can",
+    "modeled",
+    "with",
+    "soap",
+    "bubbles"
    ]
   },
   {
-   "id": "t13",
-   "rank": 13,
+   "id": "t26",
+   "rank": 26,
    "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
    "url": "https://www.ithome.com/1/050/831.htm",
    "summary": "IT之家 1 月 1 日消息，外媒 Videocardz 刚刚曝光了华硕 (ASUS) 玩家国度 (ROG) 2027 款幻 Air (Zephyrus G) 轻薄游戏笔记本电脑的规格。 此次爆料涉及英特尔处理器的 16\" 机型、AMD 处理器的 14\" 机型，尚不清楚华硕是否会在 CES 2027 上发布其它版本。 ▲ 引自：VideoCardz总的来看…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2027-01-01T14:17:06.000Z",
-   "heat": 52,
+   "heat": 43,
    "factors": {
-    "recency": 74,
+    "recency": 50,
     "authority": 75,
     "coverage": 0,
     "signal": 34
@@ -462,50 +908,149 @@
    ]
   },
   {
-   "id": "t14",
-   "rank": 14,
-   "title": "Bacterial debris can reset cells' internal clocks",
-   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
-   "summary": "Different cells respond differently, and we don't know what mediates the effect.",
-   "category": "tech",
+   "id": "t27",
+   "rank": 27,
+   "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+   "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+   "summary": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least…",
+   "category": "world",
    "lang": "en",
-   "publishedAt": "2027-01-01T17:01:02.000Z",
-   "heat": 51,
+   "publishedAt": "2027-01-01T18:02:14.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 92,
-    "authority": 75,
+    "recency": 61,
+    "authority": 85,
     "coverage": 0,
     "signal": 0
    },
    "sources": [
     {
-     "id": "arstechnica",
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
     }
    ],
    "keywords": [
-    "bacterial",
-    "debris",
-    "can",
-    "reset",
-    "cells'",
-    "internal",
-    "clocks"
+    "least",
+    "dead",
+    "indian",
+    "kashmir",
+    "after",
+    "himalayan",
+    "avalanche",
+    "goes"
    ]
   },
   {
-   "id": "t15",
-   "rank": 15,
+   "id": "t28",
+   "rank": 28,
+   "title": "Uk enforces \"smoke-free generation\" law",
+   "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+   "summary": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2027-01-01T16:48:56.000Z",
+   "heat": 42,
+   "factors": {
+    "recency": 54,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 8
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law"
+    }
+   ],
+   "keywords": [
+    "enforces",
+    "smoke-free",
+    "generation",
+    "law"
+   ]
+  },
+  {
+   "id": "t29",
+   "rank": 29,
+   "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+   "url": "https://www.ithome.com/1/050/843.htm",
+   "summary": "IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。 ▲ 奕境汽车品牌总经理曾清林据其微博内容，他认为 L3 标准让智驾能力的评价不再只依赖企业自己的讲述、一段视频或某个特定场景下…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T15:34:59.000Z",
+   "heat": 42,
+   "factors": {
+    "recency": 55,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/050/843.htm"
+    }
+   ],
+   "keywords": [
+    "奕境",
+    "境总",
+    "总经",
+    "经理",
+    "理曾",
+    "曾清",
+    "清林",
+    "林谈"
+   ]
+  },
+  {
+   "id": "t30",
+   "rank": 30,
+   "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+   "url": "https://www.ithome.com/1/050/840.htm",
+   "summary": "IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。他估算，能够处…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T15:15:51.000Z",
+   "heat": 42,
+   "factors": {
+    "recency": 53,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 22
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/050/840.htm"
+    }
+   ],
+   "keywords": [
+    "辅助",
+    "助攻",
+    "攻击",
+    "个月",
+    "月增",
+    "网安",
+    "安团",
+    "团队"
+   ]
+  },
+  {
+   "id": "t31",
+   "rank": 31,
    "title": "2026 年汽车销量 / 交付榜出炉：比亚迪 460 万辆再夺冠，零跑狂飙增长 68% 新势力一哥",
    "url": "https://www.ithome.com/1/050/835.htm",
    "summary": "IT之家 1 月 1 日消息，2027 年第一天，一大批汽车厂商 / 品牌已经公布了 2026 全年汽车销量 / 交付数据，IT之家为大家汇总榜单如下（截至发稿，官方未公布全年数据的不计入统计）： 从目前数据来看，比亚迪再次夺冠，成为 2026 年全年国产车企销量冠军，2026 年全球总销量达 460 万辆，海外保持高速增长。 零跑汽车成为 2026 年国产…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2027-01-01T14:28:54.000Z",
-   "heat": 51,
+   "heat": 42,
    "factors": {
-    "recency": 76,
+    "recency": 50,
     "authority": 75,
     "coverage": 0,
     "signal": 26
@@ -529,219 +1074,17 @@
    ]
   },
   {
-   "id": "t16",
-   "rank": 16,
-   "title": "Twenty injured in New Year's Eve fireworks blast in France",
-   "url": "https://www.koreatimes.co.kr/world/20270102/twenty-injured-in-new-years-eve-fireworks-blast-in-france?utm_source=rss",
-   "summary": "Paris — Twenty people were injured in an explosion as New Year's Eve fireworks were being set off in a small town north of Paris, local authorities said. Six people were seriously…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2027-01-01T18:02:04.000Z",
-   "heat": 50,
-   "factors": {
-    "recency": 99,
-    "authority": 60,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "koreatimes",
-     "name": "Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20270102/twenty-injured-in-new-years-eve-fireworks-blast-in-france?utm_source=rss"
-    }
-   ],
-   "keywords": [
-    "twenty",
-    "injured",
-    "new",
-    "year's",
-    "eve",
-    "fireworks",
-    "blast",
-    "france"
-   ]
-  },
-  {
-   "id": "t17",
-   "rank": 17,
-   "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
-   "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
-   "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
-   "category": "tech",
-   "lang": "en",
-   "publishedAt": "2027-01-01T16:21:15.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 87,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "arstechnica",
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
-    }
-   ],
-   "keywords": [
-    "meet",
-    "the",
-    "nsa's",
-    "top",
-    "secret",
-    "hidden",
-    "figures",
-    "queens"
-   ]
-  },
-  {
-   "id": "t18",
-   "rank": 18,
-   "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
-   "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
-   "summary": "中新社西安1月1日电 (记者 张一辰)2027西安斯诺克大师挑战赛1日在陕西省体育馆开赛。奥沙利文、特鲁姆普、塞尔比、威廉姆斯、威尔逊等顶尖选手齐聚古城，在新年首日上演巅峰对决。胜负之外，亦展现出斯诺克在东方市场的发展态势，以及中国西部城市打造体育赛事名片的探索。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T15:59:34.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 78,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml"
-    }
-   ],
-   "keywords": [
-    "长安",
-    "安一",
-    "一杆",
-    "杆启",
-    "启新",
-    "新岁",
-    "斯诺",
-    "诺克"
-   ]
-  },
-  {
-   "id": "t19",
-   "rank": 19,
-   "title": "习言道｜2027，一起出发",
-   "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml",
-   "summary": "伴随着习近平主席的新年贺词，2026年“十五五”开局良好，2027年新程再启。这一年，航母官兵在远海大洋刷新纪录，飞行员逐梦蓝天，居民搬进新居，骑手在“小哥驿站”喝上热水，新农人把粮食种好……你的2026，收获了怎样的改变？2027，又怀抱着怎样的期待？",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T14:47:18.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 68,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml"
-    }
-   ],
-   "keywords": [
-    "2027",
-    "习言",
-    "言道",
-    "一起",
-    "起出",
-    "出发"
-   ]
-  },
-  {
-   "id": "t20",
-   "rank": 20,
-   "title": "米哈游 UE5 奇幻游戏新作《源初之结》再释实机片段，暗藏《山海经》九尾狐彩蛋",
-   "url": "https://www.ithome.com/1/050/829.htm",
-   "summary": "IT之家 1 月 1 日消息，米哈游今日发布了《源初之结》“幽梦河域”一隅的实机视频，时长很短，官方文案仅描述“水木成景，生灵成章”，并注明“本视频由实机录制，游戏正在积极开发中”。 评论区有用户指出，米哈游暗示的“小彩蛋”似乎是科隆首曝预告片里出现过的九尾狐。 在 2026 年 8 月科隆游戏展的全球首曝 PV 中，其 PC 宣传视频中出现的神话意象成为玩…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T14:00:03.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 73,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 20
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/829.htm"
-    }
-   ],
-   "keywords": [
-    "ue5",
-    "米哈",
-    "哈游",
-    "奇幻",
-    "幻游",
-    "游戏",
-    "戏新",
-    "新作"
-   ]
-  },
-  {
-   "id": "t21",
-   "rank": 21,
-   "title": "长城汽车 2026 全年销量 131.1 万辆：海外同比增长 34.39%，12 月销售 13.5 万辆同比增长 8.56%",
-   "url": "https://www.ithome.com/1/050/823.htm",
-   "summary": "IT之家 1 月 1 日消息，长城汽车今日宣布，2026 年 12 月销售新车 134,637 辆，同比增长 8.56%；全年累计销售 1,311,397 辆。 从全年节奏看，12 月的正增长未能扭转年内的累计下滑：2025 年长城汽车全年销量为 1,323,672 辆，按此推算 2026 年同比微降约 0.9%。 官方海报显示，长城汽车 2026 年全年海…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:39:32.000Z",
-   "heat": 49,
-   "factors": {
-    "recency": 71,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 26
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/823.htm"
-    }
-   ],
-   "keywords": [
-    "2026",
-    "131.1",
-    "34.39",
-    "13.5",
-    "8.56",
-    "长城",
-    "城汽",
-    "汽车"
-   ]
-  },
-  {
-   "id": "t22",
-   "rank": 22,
+   "id": "t32",
+   "rank": 32,
    "title": "2026 年零新增：苹果 CarPlay Ultra 上线 19 个月仍仅限阿斯顿・马丁",
    "url": "https://www.ithome.com/1/050/814.htm",
    "summary": "IT之家 1 月 1 日消息，据 MacRumors 网站 1 月 1 日报道，苹果 CarPlay Ultra 在 2026 年全年未新增任何搭载品牌或车型，截至发稿仍仅限阿斯顿・马丁部分车型。 IT之家注意到，CarPlay Ultra 于 2025 年 5 月 15 日上线，至 2026 年 12 月底仍只有阿斯顿・马丁一家汽车制造商搭载，跨度已超过…",
    "category": "tech",
    "lang": "zh",
    "publishedAt": "2027-01-01T12:23:17.000Z",
-   "heat": 49,
+   "heat": 42,
    "factors": {
-    "recency": 64,
+    "recency": 43,
     "authority": 75,
     "coverage": 0,
     "signal": 38
@@ -765,119 +1108,250 @@
    ]
   },
   {
-   "id": "t23",
-   "rank": 23,
-   "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
-   "url": "https://www.ithome.com/1/050/845.htm",
-   "summary": "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场。 AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM…",
+   "id": "t33",
+   "rank": 33,
+   "title": "海外出口暴涨 157%：吉利汽车集团 2026 年销量 312 万辆创历史新高，2027 年目标 350 万辆",
+   "url": "https://www.ithome.com/1/050/795.htm",
+   "summary": "IT之家 1 月 1 日消息，吉利汽车集团 2026 年全年累计销量 3120533 辆创历史新高，同比增长 3%；同期海外出口累计 1080242 辆，同比增长 157%；新能源累计销量 1959603 辆，同比增长 16%，两项均创历史新高。 另外，吉利汽车集团 2027 年度销量目标为 350 万辆，较 2026 年实际销量高出约 38 万辆。 吉利汽…",
    "category": "tech",
    "lang": "zh",
-   "publishedAt": "2027-01-01T15:44:37.000Z",
-   "heat": 48,
+   "publishedAt": "2027-01-01T09:36:47.000Z",
+   "heat": 42,
    "factors": {
-    "recency": 83,
+    "recency": 36,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 52
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/050/795.htm"
+    }
+   ],
+   "keywords": [
+    "157",
+    "2026",
+    "312",
+    "2027",
+    "350",
+    "海外",
+    "外出",
+    "出口"
+   ]
+  },
+  {
+   "id": "t34",
+   "rank": 34,
+   "title": "长城汽车 2026 全年销量 131.1 万辆：海外同比增长 34.39%，12 月销售 13.5 万辆同比增长 8.56%",
+   "url": "https://www.ithome.com/1/050/823.htm",
+   "summary": "IT之家 1 月 1 日消息，长城汽车今日宣布，2026 年 12 月销售新车 134,637 辆，同比增长 8.56%；全年累计销售 1,311,397 辆。 从全年节奏看，12 月的正增长未能扭转年内的累计下滑：2025 年长城汽车全年销量为 1,323,672 辆，按此推算 2026 年同比微降约 0.9%。 官方海报显示，长城汽车 2026 年全年海…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T13:39:32.000Z",
+   "heat": 41,
+   "factors": {
+    "recency": 47,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 26
+   },
+   "sources": [
+    {
+     "id": "ithome",
+     "name": "IT之家",
+     "url": "https://www.ithome.com/1/050/823.htm"
+    }
+   ],
+   "keywords": [
+    "2026",
+    "131.1",
+    "34.39",
+    "13.5",
+    "8.56",
+    "长城",
+    "城汽",
+    "汽车"
+   ]
+  },
+  {
+   "id": "t35",
+   "rank": 35,
+   "title": "Bacterial debris can reset cells' internal clocks",
+   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+   "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+   "category": "tech",
+   "lang": "en",
+   "publishedAt": "2027-01-01T17:01:02.000Z",
+   "heat": 40,
+   "factors": {
+    "recency": 61,
     "authority": 75,
     "coverage": 0,
     "signal": 0
    },
    "sources": [
     {
+     "id": "arstechnica",
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
+    }
+   ],
+   "keywords": [
+    "bacterial",
+    "debris",
+    "can",
+    "reset",
+    "cells'",
+    "internal",
+    "clocks"
+   ]
+  },
+  {
+   "id": "t36",
+   "rank": 36,
+   "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+   "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+   "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrik…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2027-01-01T16:50:24.000Z",
+   "heat": 40,
+   "factors": {
+    "recency": 54,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+    }
+   ],
+   "keywords": [
+    "russia",
+    "ukraine",
+    "accuse",
+    "each",
+    "other",
+    "violations",
+    "fragile",
+    "new"
+   ]
+  },
+  {
+   "id": "t37",
+   "rank": 37,
+   "title": "Macron delivers his final New Year's address ahead of departure this spring",
+   "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
+   "summary": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2027-01-01T16:41:20.000Z",
+   "heat": 40,
+   "factors": {
+    "recency": 54,
+    "authority": 85,
+    "coverage": 0,
+    "signal": 0
+   },
+   "sources": [
+    {
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring"
+    }
+   ],
+   "keywords": [
+    "macron",
+    "delivers",
+    "his",
+    "final",
+    "new",
+    "year's",
+    "address",
+    "ahead"
+   ]
+  },
+  {
+   "id": "t38",
+   "rank": 38,
+   "title": "米哈游 UE5 奇幻游戏新作《源初之结》再释实机片段，暗藏《山海经》九尾狐彩蛋",
+   "url": "https://www.ithome.com/1/050/829.htm",
+   "summary": "IT之家 1 月 1 日消息，米哈游今日发布了《源初之结》“幽梦河域”一隅的实机视频，时长很短，官方文案仅描述“水木成景，生灵成章”，并注明“本视频由实机录制，游戏正在积极开发中”。 评论区有用户指出，米哈游暗示的“小彩蛋”似乎是科隆首曝预告片里出现过的九尾狐。 在 2026 年 8 月科隆游戏展的全球首曝 PV 中，其 PC 宣传视频中出现的神话意象成为玩…",
+   "category": "tech",
+   "lang": "zh",
+   "publishedAt": "2027-01-01T14:00:03.000Z",
+   "heat": 40,
+   "factors": {
+    "recency": 49,
+    "authority": 75,
+    "coverage": 0,
+    "signal": 20
+   },
+   "sources": [
+    {
      "id": "ithome",
      "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/845.htm"
+     "url": "https://www.ithome.com/1/050/829.htm"
     }
    ],
    "keywords": [
-    "ddr5",
-    "amd",
-    "am4",
-    "2027",
-    "cpu",
-    "太贵",
-    "宣布",
-    "布让"
+    "ue5",
+    "米哈",
+    "哈游",
+    "奇幻",
+    "幻游",
+    "游戏",
+    "戏新",
+    "新作"
    ]
   },
   {
-   "id": "t24",
-   "rank": 24,
-   "title": "军属电子凭证让优待服务和实惠触手可及",
-   "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
-   "summary": "为贯彻落实《中华人民共和国军人地位和权益保障法》有关要求，从今天(1月1日)开始，正式启用军人家属证。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T15:39:40.000Z",
-   "heat": 48,
+   "id": "t39",
+   "rank": 39,
+   "title": "14 killed in Israeli strikes on Gaza",
+   "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+   "summary": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reporte…",
+   "category": "world",
+   "lang": "en",
+   "publishedAt": "2027-01-01T11:43:12.000Z",
+   "heat": 38,
    "factors": {
-    "recency": 75,
-    "authority": 80,
+    "recency": 35,
+    "authority": 85,
     "coverage": 0,
-    "signal": 10
+    "signal": 22
    },
    "sources": [
     {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml"
+     "id": "france24",
+     "name": "France 24",
+     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
     }
    ],
    "keywords": [
-    "军属",
-    "属电",
-    "电子",
-    "子凭",
-    "凭证",
-    "证让",
-    "让优",
-    "优待"
+    "killed",
+    "israeli",
+    "strikes",
+    "gaza"
    ]
   },
   {
-   "id": "t25",
-   "rank": 25,
-   "title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
-   "summary": "据美国方面1月1日消息，美国总统特朗普2026年12月31日晚在佛罗里达州海湖庄园表示，美方在古巴问题上不排除任何选项，包括向古巴派遣地面部队。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T15:32:54.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 74,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml"
-    }
-   ],
-   "keywords": [
-    "特朗",
-    "朗普",
-    "普称",
-    "称在",
-    "在古",
-    "古巴",
-    "巴问",
-    "问题"
-   ]
-  },
-  {
-   "id": "t26",
-   "rank": 26,
+   "id": "t40",
+   "rank": 40,
    "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
    "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
    "summary": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebr…",
    "category": "world",
    "lang": "en",
    "publishedAt": "2027-01-01T15:08:50.000Z",
-   "heat": 48,
+   "heat": 37,
    "factors": {
-    "recency": 76,
+    "recency": 47,
     "authority": 85,
     "coverage": 0,
     "signal": 0
@@ -898,482 +1372,6 @@
     "crans-montana",
     "bar",
     "fire"
-   ]
-  },
-  {
-   "id": "t27",
-   "rank": 27,
-   "title": "Trump escalates trade war with Canada over vehicle tariffs",
-   "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-   "summary": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump has ordered a new round of duties on Canadian vehicles, and…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2027-01-01T15:07:29.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 76,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
-    }
-   ],
-   "keywords": [
-    "trump",
-    "escalates",
-    "trade",
-    "war",
-    "with",
-    "canada",
-    "over",
-    "vehicle"
-   ]
-  },
-  {
-   "id": "t28",
-   "rank": 28,
-   "title": "米其林承认遭遇网络安全事件：已着手隔离受影响系统，争取尽快恢复正常运营",
-   "url": "https://www.ithome.com/1/050/839.htm",
-   "summary": "IT之家 1 月 1 日消息，法国轮胎制造商米其林集团于当地时间 1 月 1 日发布公告，宣布公司目前正遭遇网络安全事件，部分信息系统已受到影响。 米其林表示，在检测到该事件后，集团立即调动相关团队，隔离受影响的系统并采取必要的防护措施。 米其林警告，这些防护措施可能导致部分运行环境和应用程序出现中断，进而影响公司提供的服务。目前，相关团队正全力减少事件对客…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T14:52:17.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 78,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/839.htm"
-    }
-   ],
-   "keywords": [
-    "米其",
-    "其林",
-    "林承",
-    "承认",
-    "认遭",
-    "遭遇",
-    "遇网",
-    "网络"
-   ]
-  },
-  {
-   "id": "t29",
-   "rank": 29,
-   "title": "2027 年我国首台开工核电机组：三门核电 6 号机组浇筑核岛第一罐混凝土，采用华龙一号",
-   "url": "https://www.ithome.com/1/050/838.htm",
-   "summary": "IT之家 1 月 1 日消息，中核集团今日宣布，三门核电 6 号机组浇筑核岛第一罐混凝土（FCD），标志着三门核电三期工程建设全面铺开。 该机组由中国核电投资控股，采用我国完全自主知识产权的三代核电“华龙一号”技术。据中核集团介绍，6 号机组是 2027 年我国首台开工建设的核电机组。 中核集团称，“华龙一号”是该集团落实国家“双碳”战略的重要成果，已成为当…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T14:48:33.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 77,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 12
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/838.htm"
-    }
-   ],
-   "keywords": [
-    "2027",
-    "年我",
-    "我国",
-    "国首",
-    "首台",
-    "台开",
-    "开工",
-    "工核"
-   ]
-  },
-  {
-   "id": "t30",
-   "rank": 30,
-   "title": "全国统一军人家属证今日启用：电子证件形式制发，线上即可申领",
-   "url": "https://www.ithome.com/1/050/836.htm",
-   "summary": "IT之家 1 月 1 日消息，据央视新闻 1 月 1 日报道，退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作的通知》。《通知》确定，自 2027 年 1 月 1 日起，正式启用军人家属证。 据官方介绍，军人家属证以电子证件形式制发，是证明军人家属身份的有效凭证。符合条件的军人家属可根据需要自愿申领，并…",
-   "category": "tech",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T14:30:13.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 76,
-    "authority": 75,
-    "coverage": 0,
-    "signal": 10
-   },
-   "sources": [
-    {
-     "id": "ithome",
-     "name": "IT之家",
-     "url": "https://www.ithome.com/1/050/836.htm"
-    }
-   ],
-   "keywords": [
-    "全国",
-    "国统",
-    "统一",
-    "一军",
-    "军人",
-    "人家",
-    "家属",
-    "属证"
-   ]
-  },
-  {
-   "id": "t31",
-   "rank": 31,
-   "title": "云南算力聚合平台上线 助力AI产业发展",
-   "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml",
-   "summary": "中新网昆明1月1日电 (李茜茜 姚鸿杰)云南省昆明市五华区委宣传部1日消息，“算聚五华·词联万千”云枢算力聚合平台暨词元超市上线仪式于2026年12月31日在云南五华跨境数字产业园举行。该平台的正式投用，标志着五华区集约算力供给体系建设取得阶段性成果，也意味着云南省面向南亚东南亚的算力服务、词元交易与创新应用示范建设迈入落地实施阶段。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:28:02.000Z",
-   "heat": 48,
-   "factors": {
-    "recency": 59,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml"
-    }
-   ],
-   "keywords": [
-    "云南",
-    "南算",
-    "算力",
-    "力聚",
-    "聚合",
-    "合平",
-    "平台",
-    "台上"
-   ]
-  },
-  {
-   "id": "t32",
-   "rank": 32,
-   "title": "France hit with travel disruptions as Storm Éric leaves 400,000 without power",
-   "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-   "summary": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. National grid…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2027-01-01T14:39:32.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 73,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
-    }
-   ],
-   "keywords": [
-    "france",
-    "hit",
-    "with",
-    "travel",
-    "disruptions",
-    "storm",
-    "ric",
-    "leaves"
-   ]
-  },
-  {
-   "id": "t33",
-   "rank": 33,
-   "title": "特朗普回应是否向古巴派地面部队",
-   "url": "https://www.jiemian.com/article/15513832.html",
-   "summary": "据美国有线电视新闻网（CNN）记者今天（1月1日）在社交媒体平台发文称，美国总统特朗普在当地时间2026年12月31日的海湖庄园晚宴期间谈及古巴问题时表示“所有选项都摆在桌面上”。据这名记者称，她当时问特朗普“是否认为可以在不派遣地面部队的情况下实现其所谓‘自由古巴’的目标”。特朗普对此回应称：“所有选项都摆在桌面上。”（CCTV国际时讯）",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:57:26.000Z",
-   "heat": 47,
-   "factors": {
-    "recency": 62,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 36
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15513832.html"
-    }
-   ],
-   "keywords": [
-    "特朗",
-    "朗普",
-    "普回",
-    "回应",
-    "应是",
-    "是否",
-    "否向",
-    "向古"
-   ]
-  },
-  {
-   "id": "t34",
-   "rank": 34,
-   "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
-   "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-   "summary": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intellig…",
-   "category": "world",
-   "lang": "en",
-   "publishedAt": "2027-01-01T14:33:31.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 72,
-    "authority": 85,
-    "coverage": 0,
-    "signal": 0
-   },
-   "sources": [
-    {
-     "id": "france24",
-     "name": "France 24",
-     "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models"
-    }
-   ],
-   "keywords": [
-    "just",
-    "how",
-    "dangerous",
-    "the",
-    "theft",
-    "google",
-    "most",
-    "advanced"
-   ]
-  },
-  {
-   "id": "t35",
-   "rank": 35,
-   "title": "2026年，习近平总书记带领我们开局起步",
-   "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml",
-   "summary": "时代滚滚向前，正是砥砺实干、勇毅担当，让一个个关键时刻化为镌刻征程的历史坐标。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:56:26.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 62,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml"
-    }
-   ],
-   "keywords": [
-    "2026",
-    "习近",
-    "近平",
-    "平总",
-    "总书",
-    "书记",
-    "记带",
-    "带领"
-   ]
-  },
-  {
-   "id": "t36",
-   "rank": 36,
-   "title": "中欧班列（合肥）累计开行超6600列",
-   "url": "https://www.chinanews.com.cn/ydyl/2027/01-01/10758776.shtml",
-   "summary": "中新社合肥1月1日电 (记者 赵强)合肥国际内陆港发展有限公司2027年1月1日发布消息称，截至当日，中欧班列(合肥)累计开行超6600列(自然列，即实际发车趟数)，通达23个国家的192个国际站点；货源结构持续向高附加值产品优化。",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:56:06.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 62,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/ydyl/2027/01-01/10758776.shtml"
-    }
-   ],
-   "keywords": [
-    "6600",
-    "中欧",
-    "欧班",
-    "班列",
-    "合肥",
-    "累计",
-    "计开",
-    "开行"
-   ]
-  },
-  {
-   "id": "t37",
-   "rank": 37,
-   "title": "厦金“小三通”客运航线2026年客流量超217万人次 创25年来单年最高纪录",
-   "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758764.shtml",
-   "summary": "资料图为2026年6月11日，搭乘厦金“小三通”前往金门的旅客在厦门五通客运码头办理相关手续。中新社记者 张斌 摄 图为2026年6月11日，厦门五通客运码头搭乘“小三通”前往金门的旅客排队等候登船。中新社记者 张斌 摄",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:51:10.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 61,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 20
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758764.shtml"
-    }
-   ],
-   "keywords": [
-    "2026",
-    "217",
-    "厦金",
-    "小三",
-    "三通",
-    "客运",
-    "运航",
-    "航线"
-   ]
-  },
-  {
-   "id": "t38",
-   "rank": 38,
-   "title": "四川乐山：大佛景区婚姻登记处启用 11对新人集体领证",
-   "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758759.shtml",
-   "summary": "1月1日，11对新人来到四川省乐山市市中区嘉定坊，在乐山大佛景区婚姻登记处集体领取结婚证。当天，该登记处正式对外开放。图为工作人员正在为一对新人办理婚姻登记。中新社记者 刘忠俊 摄 1月1日，11对新人来到四川省乐山市市中区嘉定坊，在乐山大佛景区婚姻登记处集体领取结婚证。当天，该登记处正式对外开放。图为工作人员将结婚证颁发给新人。中新社记者 刘忠俊 摄 1月…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:48:19.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 61,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758759.shtml"
-    }
-   ],
-   "keywords": [
-    "四川",
-    "川乐",
-    "乐山",
-    "大佛",
-    "佛景",
-    "景区",
-    "区婚",
-    "婚姻"
-   ]
-  },
-  {
-   "id": "t39",
-   "rank": 39,
-   "title": "上海新能源车牌新政落地 个人免费申领专用牌照延续至2027年底",
-   "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758749.shtml",
-   "summary": "2027年1月1日，在上海荟聚中心，市民与新能源车销售人员交流。 中新社记者 殷立勤 摄 2027年1月1日，市民在上海荟聚中心了解新能源车相关信息。中新社记者 殷立勤 摄 2027年1月1日，市民在上海荟聚中心了解新能源车相关信息。中新社记者 殷立勤 摄 2027年1月1日，市民在上海荟聚中心了解新能源车相关信息。 中新社记者 殷立勤 摄 2027年1月1…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T13:39:11.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 60,
-    "authority": 80,
-    "coverage": 0,
-    "signal": 22
-   },
-   "sources": [
-    {
-     "id": "chinanews",
-     "name": "中国新闻网",
-     "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758749.shtml"
-    }
-   ],
-   "keywords": [
-    "2027",
-    "上海",
-    "海新",
-    "新能",
-    "能源",
-    "源车",
-    "车牌",
-    "牌新"
-   ]
-  },
-  {
-   "id": "t40",
-   "rank": 40,
-   "title": "涉地方选举“缺票”案，韩国投票系统供应商被查",
-   "url": "https://www.jiemian.com/article/15513759.html",
-   "summary": "韩国电子投票系统制造商Miru Systems公司被卷入2026年6月韩国地方选举“选票短缺”事件的调查中。据法新社1月1日报道，一个特别检察组正在调查韩国中央选举管理委员会相关违规和腐败嫌疑，Miru Systems是被查的多家企业之一，但目前尚未受到指控。Miru Systems1999年创立于韩国，生产选票打印机、电子计票机、选举结果传输机等选举相关软…",
-   "category": "china",
-   "lang": "zh",
-   "publishedAt": "2027-01-01T12:39:32.000Z",
-   "heat": 46,
-   "factors": {
-    "recency": 54,
-    "authority": 70,
-    "coverage": 0,
-    "signal": 44
-   },
-   "sources": [
-    {
-     "id": "jiemian",
-     "name": "界面新闻",
-     "url": "https://www.jiemian.com/article/15513759.html"
-    }
-   ],
-   "keywords": [
-    "涉地",
-    "地方",
-    "方选",
-    "选举",
-    "缺票",
-    "韩国",
-    "国投",
-    "投票"
    ]
   }
  ]
